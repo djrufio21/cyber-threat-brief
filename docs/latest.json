@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T21:03:55+00:00",
+ "generated": "2026-11-29T02:18:02+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -359,6 +359,47 @@
    "name": "APAC Watch",
    "stories": [
     {
+     "title": "Countdown to Q-Day: The day hackers could unlock the world's secrets is coming. Is India ready?",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPMFNvb2FHV0V2OV9PRjBpbWlMOWhrY000d1ZqQnJxekI0TDhHUGR5OHgzRmxGNlVXVk1VV0h2V2hpaFI2Z0h0WllTNGlkdGpkT000bUpJNDNmWTZMdW1uOElrRTlOSTVwb3k1d0tUNk51VnlOa21IT0k1ZzQzNXRscUZJLUdUMDBQeWNWN2xMRFJMRnJaZ2ZFOEJtZ2ZOcFcxQURzdnVtUG1wWkpkTXgzWG1hN2l0R2F2dnA4QUZtMGhPdGdZbEdXLU5NUWF6dW4zczMtM3lBaV9tRko4VGExcUZRQm1McVh6aUNmaE1sZEpOTG5hTWtEZDZqWVJRYXBBcVFwaktn0gGLAkFVX3lxTE1qb1RFeDZ3MlAweEFXMmlqMklpSUt4X3ctWE5NSGpqYkhzSUZKVWxJN0NlM09ITHVjbFFJcldxSGhtZEpPU2xKRUFXQmVrRkp2RXhwRFh0N2RzTVBRcWpRcGdDX1ZmNnhST0Q4MldtdDZ6N0swY0NuWHpWMUg4d0FITXZyR3FCRTdRaDBPWnJVZGlQM0VPR3NiZEtkVGl6THdMUWs1d1VHbXRseE96c0tEM1Y2RzlnTmVRU05vUDdBd3FPS0drZVpZcm55NzRxVmIxWXJ4Rjd3RVk5NTdaWUtYbG1uQjBXa0dWdkNkZHhIX2MtS2NqeEdWRjhVNnJLTEQ2NUhwZkJVMUY4TQ?oc=5",
+     "source": "The Economic Times",
+     "published": "2026-11-29T00:38:05+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Hackers Steal Military Files and 19GB of Government Documents in Southeast Asia",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5URzAzOGVNd1dDdjRnS1pSNmtqTVoxcGlGVnZhdmpxTEdtQjB2THVydW52SDFmSGhQLWR1bDZVcGJ1S3lLeGZ0Nk8ycGpsNjd1SXZjTlpiZTfSAV5BVV95cUxNUm8zRHBjd1RjeFhuakxHRFVzQ0wtQ09ubGxQaFh2bThsS0dqTzdwNmd2Mkd5Z2RXWG1kNzhxM1kyS2x1UnZ1cWpBcHNjUzZKcVJ3UEl1TC1zaTVsWTd3?oc=5",
+     "source": "GBHackers News",
+     "published": "2026-11-28T21:48:53+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Extortion attacks in Vietnam have surged.",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JdFZaT3Rsc0xrWkozMWlWVDYzZGJaWFNvMzUtUmVvdVlwR0Z5c2EzdjhlQ3dOUnFIclhRNmZrRjlUMmVXTl8xVkNzRW5PMEEzQnhIZkthRkVVSUlnTkV5ZmRwZkYySER0STdjZEFRejNPY0R4?oc=5",
+     "source": "Vietnam.vn",
+     "published": "2026-11-28T18:37:31+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Ransomware",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
      "title": "Babushahi Global Updates|Nov 28| Afghanistan School Blast Kills 7, 100 Injured | US-Iran Tensions Escalate Over Naval Blockade | Iran Warns of ‘More Surprises’ | Hackers Breach US Air Force Cloud Platform | INDIA Bloc Opposes Delimitation Bill | Presiden",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMZ0JpWWs5VTJ6eVVtOGxYZFV6eGxEcXFyaU5MZXQtOGtzWGdwY3dMTnBqX1IzQ1h5c2dmaEo4NnZ5V0tOVFFLV0J6NFNqbGJuZ2otdFF6UlRYSVNDSWc?oc=5",
@@ -404,10 +445,27 @@
       "Breach"
      ],
      "also": [
-      "Firstpost",
+      "Pakistan Observer",
+      "NewsBytes",
+      "شبكة تواصل الإخبارية",
       "Sambad English",
-      "Free Press Journal"
+      "Free Press Journal",
+      "The Straits Times"
      ]
+    },
+    {
+     "title": "Malaysia faces rising cyber threats to national security and infrastructure",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOa3pkMnRic0wyd1JGWGtYMlpRX0VDbkllNUp5bWR6T0huMGQ3RGxzRkYxNzVpdXpzNjdDeldjeUlNM3ZieGNrc21Bb3NYNmJfTGNLQVRVY2RJanI5eXVTYlBpa19mRktIQ0ZSdXhMWk9FLS1MVnlkM1I0dHVYSHdNM1ROeHZUVnY2T1FLWU9rRmdMb1VCQTY3dEdjaVVUZ2xGdVhxLQ?oc=5",
+     "source": "Beinsure",
+     "published": "2026-11-28T12:24:50+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
     },
     {
      "title": "South Korea: Hackers steal personal data of over 113,000 postal service customers.",
@@ -428,15 +486,17 @@
      ]
     },
     {
-     "title": "Hackers Steal Military Files and 19GB of Government Documents in Southeast Asia",
+     "title": "Indonesian immmigration denies leak of 90 million passport records",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5URzAzOGVNd1dDdjRnS1pSNmtqTVoxcGlGVnZhdmpxTEdtQjB2THVydW52SDFmSGhQLWR1bDZVcGJ1S3lLeGZ0Nk8ycGpsNjd1SXZjTlpiZTfSAV5BVV95cUxNUm8zRHBjd1RjeFhuakxHRFVzQ0wtQ09ubGxQaFh2bThsS0dqTzdwNmd2Mkd5Z2RXWG1kNzhxM1kyS2x1UnZ1cWpBcHNjUzZKcVJ3UEl1TC1zaTVsWTd3?oc=5",
-     "source": "GBHackers News",
-     "published": "2026-11-28T09:16:07+00:00",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd0cyS205aVVDeEJtRXk5Um5Sc0d2T0c4RmVJSE9GbEc0dW5QZVRrMkJ3SVNOT0VXYlJaaGtOc0RGbnNZOEZNLXhjRUdjd0RuWWlUeHRmNlBHSEQ3UDdCVzZ5Y29JYV95bW1YLTFfM2VpVHYzY3pSRWNibThtR2xkT0ZEY0t0ekJLZVJrRTk3TlVRZ2owMlV0VU1TeFZiem9PU1RCTDUyR0JqUDFo0gGsAUFVX3lxTE93RzJLbTlpVUN4Qm1FeTlSblJzR3ZPRzhGZUlIT0ZsRzR1blBlVGsyQndJU05PRVdiUlpoa05zREZuc1k4Rk0teGNFR2N3RG5ZaVR4dGY2UEdIRDdQN0JXNnljb0lhX3ltbVgtMV8zZWlUdjNjelJFY2JtOG1HbGRPRkRjS3R6QktlUmtFOTdOVVFnajAyVXRVTVN4VmJ6b09TVEJMNTJHQmpQMWg?oc=5",
+     "source": "ANTARA News",
+     "published": "2026-11-28T09:40:17+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
-     "tags": [],
+     "tags": [
+      "Breach"
+     ],
      "also": []
     },
     {
@@ -462,35 +522,6 @@
      "extra": "",
      "tags": [
       "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "India Inc tightens third-party vendor checks over data breach liability ahead of DPDP Act deadline",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNy1mcVNpQjRtLXQ3Z2ludDZVN0RHRk52S0VxS2FXZzFUdnlfTjB1YzZtOVRia3lqNEJnZ09yRnVGLWlDdXpzNE52dnhRckdqZXNTWTAxR2dmd0drMGoxdDh4eXZHOWhPc3B5VVZ5ZElpUlkteHpNdllsOVZIM0VfMUNHRzh1ckFXcHF0OXc4QTZYMHNGSV9JZGVkZVdtYUVjNWtWbE5YOEVfLVlNRnRWOVdoMzfSAboBQVVfeXFMT1Q3YW9Oa3pQMnM1M21yQ2QxOGE2OVZiQm9hOXV0VnFBM0N1WFFsM0x4MVFPbzNHNVM1U0dKTHBRUWJsMXJhSHpOeU5ZUGwtX3RzZGNWc0pFUTI4bV9OMUtMMEQ4Qjl2bU5BM3dNNHBRYW41eHhwVl9GX0VMcnN5b3dad2FMTUxfQUFxR0plcGFGWVJObGdTS2x3aGtuOEt4cWdERVU1QUhyOUhZaDg1YUxFN1FscnBlYm13?oc=5",
-     "source": "Livemint",
-     "published": "2026-11-28T00:45:25+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Veeam vs Rubrik vs Commvault for Australian Ransomware Recovery",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN2VHUWxhNXRlY3VaNkM1WkNiNkxmTk9FUlR3b3h6OWJwdjdqSWtoT2xXZDJJaUZmdnAtR1pXM3pvUzRJZ1pCUm1VQ29lZ0dOcnBHZ1hDUnlpbUxMRi1TenMzV29lelFkZWo0N05XeXhhal9YQ1llUVBPVzZ1eWR5RnJnZ1pMZDRoYWp2dS1WdlRvbktrLVREVExjVGV6YWI0WlNwajh3?oc=5",
-     "source": "JournalArta",
-     "published": "2026-11-28T00:06:33+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Ransomware"
      ],
      "also": []
     }
