@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T02:18:02+00:00",
+ "generated": "2026-11-29T10:39:29+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -316,6 +316,18 @@
    "name": "Breaking Threats",
    "stories": [
     {
+     "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+     "subtitle": "",
+     "link": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+     "source": "SecurityWeek",
+     "published": "2026-11-29T08:30:58+00:00",
+     "date_only": false,
+     "summary": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
      "title": "College Board confirms data breach after unauthorized password changes",
      "subtitle": "",
      "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
@@ -340,24 +352,91 @@
      "extra": "",
      "tags": [],
      "also": []
-    },
-    {
-     "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-     "source": "The Hacker News",
-     "published": "2026-11-28T08:08:11+00:00",
-     "date_only": false,
-     "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly…",
-     "extra": "",
-     "tags": [],
-     "also": []
     }
    ]
   },
   {
    "name": "APAC Watch",
    "stories": [
+    {
+     "title": "South Korea Postal Service Hit by Cyberattack, Personal Data of 1.13 Lakh Customers Exposed",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV0xDQ045X2paN04zWWpsWTktR3dQLVB6dXlSdjhzLTdzN2EzWTFMLVRDRkgtaENHWktXVk4zVThjdnFmbDctSmtsTFAwem1qX3dINTlfSmwxTWNpS05KbTZUVmdETzFVRm5ReWRvZmYxSGpJdFlEc1Qzc3ppWnJfNTh6RE1tVzB4RXhvbWJnZjJLekFCSEdVUGNOTUtGQWZyTGVmeng4RklKbUc2Z193NHZFN2dIdW1HRUZ4cEEtNkxBQS02T2c?oc=5",
+     "source": "Dainik Jagran MP CG",
+     "published": "2026-11-29T09:39:21+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": [
+      "International Business Times, Singapore Edition",
+      "SunOnline International",
+      "Beinsure",
+      "Pakistan Observer",
+      "Vietnam.vn",
+      "شبكة تواصل الإخبارية"
+     ]
+    },
+    {
+     "title": "South Korea's KEPCO Data Breach: 1.52 Million Customers' Personal Data Sold on Dark Web for $400",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14bjJKeFM5Zzh1M0oyeUhIdGx2dkIybG82TVYta0RmRDFla0lITWxBbXo4QjV3RG9UU1FNTWtWVjdHQTg1b1UyeEd5OUhoajgtdml3b0NBVF9tdlVXZGhoZDlKUDJPdkhsU2xUVmN1eEQtWjBMd1E?oc=5",
+     "source": "BigGo Finance",
+     "published": "2026-11-29T09:25:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "South Korea's AhnLab Finds Remote-Access Malware in Genuine Installers for Q-Dir and DesktopOK",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xQjJVZlhTRW0xS083MG1hbDNXWW5hMkc2NjhYTi02bEZqZkRLd3dwRWZNZndCV3FnaHpGSEJnNnQ4MUNiem05ZV9RZXJvMDFfNTNpejM2VnhZd1d6NWRpNVBaVld4UEtXVE9jNGpOWms2SGNGM0E?oc=5",
+     "source": "BigGo Finance",
+     "published": "2026-11-29T07:35:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Ransomware Attacks Surge as Hackers Target South Korea",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTGZ4OHlWeUtYV0M4VjRKQk1haVAyVFluQ1BMOTl3dlpOWUhIM1hoTS1BV2xLOGpxMlY5MWgzRzhtb2RjVjJuTHlxQ1VUY3RFbU03UlRXZmd0bmR2cjFkWVJUdDRabk5mYXpfclI0X3ppakdCR3JNeGJQRWpKT280MjVVWFdiSnpo?oc=5",
+     "source": "조선일보",
+     "published": "2026-11-29T05:06:48+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Ransomware",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "How North Korea built the world’s best army of hackers",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5HM1NlNi03Rnk3VHl3ajlPZTNtbG9oczdsQS1pRmZkeks0ZGZUTlJwZ0ZjTkpVdFE3Und2SFdsVXhOMDVoanZGU0p2OFBoQjFfQXpGNC1lSUlxODcwa2FPOGNhSjRoQ1FTS0pCaXJqMFQxS2dSdEdodw?oc=5",
+     "source": "Yahoo News Singapore",
+     "published": "2026-11-29T05:00:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
     {
      "title": "Countdown to Q-Day: The day hackers could unlock the world's secrets is coming. Is India ready?",
      "subtitle": "",
@@ -402,7 +481,7 @@
     {
      "title": "Babushahi Global Updates|Nov 28| Afghanistan School Blast Kills 7, 100 Injured | US-Iran Tensions Escalate Over Naval Blockade | Iran Warns of ‘More Surprises’ | Hackers Breach US Air Force Cloud Platform | INDIA Bloc Opposes Delimitation Bill | Presiden",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMZ0JpWWs5VTJ6eVVtOGxYZFV6eGxEcXFyaU5MZXQtOGtzWGdwY3dMTnBqX1IzQ1h5c2dmaEo4NnZ5V0tOVFFLV0J6NFNqbGJuZ2otdFF6UlRYSVNDSWc?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPYjVycDJTQ3d1RmttYWRuT2FZLUYyNW9mSFhPMGEtRGloT0phc3Vhb3BhQzlqZFNHdmxoaExiYTFTRjdQdjEzcmdEaDd6eURILVBrZi10bUNRWXpfS2R4ZEY3Sk55UWhvdUJTSGtKQURwQjhYN1FTYkxqUnpLd0F4ejNpVktaSUpRQnNuYy16bkJsSlFVT0Voc0tUQnBBUzRJUTNOa1FCYVBHX25iazlHTUxuT2tZSGptR2p5VWw5MTBSSVBaMVRoWTctWktuamhlcEhXLTRrUkRnYmY3ejVZNWpWX25DdFhCYklJbFJHbzAyN1dfci1ScFZ4T2pSUmlRS0U2X015ZFNDWGFzdGtrbnpfMzJ2RG9LbkJkb2s5MXZnYVliNjRwcXNlZTN4Tk10X0Z1Y2FqMWx2bUs2cHV5VnlWOVIwb28tY0NNdWQ3UnBKZFRkV3RfQU9VbGhReXBFa3hlMjJBZnJ4TmtZRlA5UVlXcmNpWVUtVldPSnZ0Q1dhT3F5WHh4MkVITDRqdUxEdjNodTdxVEdxcDQxNUE5UXRKMEdtNHJmR2dPR2JzbWp4V293M1g4c2F0eXZ3MEdHcEF0V0hCZWRSTkw0VGh2MTRxWmw?oc=5",
      "source": "Babushahi.com",
      "published": "2026-11-28T13:25:00+00:00",
      "date_only": false,
@@ -412,9 +491,7 @@
       "Breach",
       "APAC"
      ],
-     "also": [
-      "Hindustan Times"
-     ]
+     "also": []
     },
     {
      "title": "Indonesia Denies Reports Of 90 Million Passport Data Breach",
@@ -432,28 +509,6 @@
      "also": []
     },
     {
-     "title": "Korea Post cyberattack exposes personal data of at least 113,855 customers",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90R1FaZlAwRnpnbERLRTRYYUZDNE5oN2VSb0pnRkoySHluZHo5cThtb0RzaG1ZV2QxaW52RUlPNC1PeEJ4SWJXeVZfaG5oMEh4R012ZzNHMHU0UTFOQU9OMVBEeFBRZGFFSGdfS0RaMnh1WEstazREQzU4OA?oc=5",
-     "source": "Beinsure",
-     "published": "2026-11-28T12:54:52+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC",
-      "Breach"
-     ],
-     "also": [
-      "Pakistan Observer",
-      "NewsBytes",
-      "شبكة تواصل الإخبارية",
-      "Sambad English",
-      "Free Press Journal",
-      "The Straits Times"
-     ]
-    },
-    {
      "title": "Malaysia faces rising cyber threats to national security and infrastructure",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOa3pkMnRic0wyd1JGWGtYMlpRX0VDbkllNUp5bWR6T0huMGQ3RGxzRkYxNzVpdXpzNjdDeldjeUlNM3ZieGNrc21Bb3NYNmJfTGNLQVRVY2RJanI5eXVTYlBpa19mRktIQ0ZSdXhMWk9FLS1MVnlkM1I0dHVYSHdNM1ROeHZUVnY2T1FLWU9rRmdMb1VCQTY3dEdjaVVUZ2xGdVhxLQ?oc=5",
@@ -468,55 +523,11 @@
      "also": []
     },
     {
-     "title": "South Korea: Hackers steal personal data of over 113,000 postal service customers.",
+     "title": "Korea Post cyberattack exposes data of over 113,000 mail recipients",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRUVqV0hUdmlIdnUxd2o0MWt4S0xrNmxNbW03UHphVXVwUVM5SzRjakoxZEs2ZE9CSnZzRjRRS2U3VlhfcEFSTmtUMk5pcmJVQlJJYzNjSDhIQW9YNFRiWDNYWUN6VENDTmM0OUNGajdiaEwtRGwtbGlWdnpWR0hWVnF0aVNqNTNBdTlxQWpYdmtqQnozRnZEeUd6QlVweUZiU1JINF93?oc=5",
-     "source": "Vietnam.vn",
-     "published": "2026-11-28T10:51:20+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC",
-      "Breach"
-     ],
-     "also": [
-      "Latest news from Azerbaijan",
-      "Telangana Today"
-     ]
-    },
-    {
-     "title": "Indonesian immmigration denies leak of 90 million passport records",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd0cyS205aVVDeEJtRXk5Um5Sc0d2T0c4RmVJSE9GbEc0dW5QZVRrMkJ3SVNOT0VXYlJaaGtOc0RGbnNZOEZNLXhjRUdjd0RuWWlUeHRmNlBHSEQ3UDdCVzZ5Y29JYV95bW1YLTFfM2VpVHYzY3pSRWNibThtR2xkT0ZEY0t0ekJLZVJrRTk3TlVRZ2owMlV0VU1TeFZiem9PU1RCTDUyR0JqUDFo0gGsAUFVX3lxTE93RzJLbTlpVUN4Qm1FeTlSblJzR3ZPRzhGZUlIT0ZsRzR1blBlVGsyQndJU05PRVdiUlpoa05zREZuc1k4Rk0teGNFR2N3RG5ZaVR4dGY2UEdIRDdQN0JXNnljb0lhX3ltbVgtMV8zZWlUdjNjelJFY2JtOG1HbGRPRkRjS3R6QktlUmtFOTdOVVFnajAyVXRVTVN4VmJ6b09TVEJMNTJHQmpQMWg?oc=5",
-     "source": "ANTARA News",
-     "published": "2026-11-28T09:40:17+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": []
-    },
-    {
-     "title": "Hackers access delivery records of at least 113,855 South Korean postal customers",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMDFGTHJ6dHpjYWxxeGtpZFV3aExIaVoxU2xZdU1ORldLSW1HRl9mTGFOa1RScmJJa2s0UFdEeTVvOS1DM0tUejBhNDJkM1hzenhhV2FodFZqOU5SdmM2UHp3SzJkMDRfdmMtbmRhUjZtT0I0R3BuTVdtRkhXcy03el9ZMFlmdHlVTHdUTldqbVVKY00tV3VzaGhRMXA4NklrMEVsYU51THI3by1DbzM2bVNKMlgzRUVIdDh1QThMQW1WNWRoRFE?oc=5",
-     "source": "Anadolu Ajansı",
-     "published": "2026-11-28T07:27:34+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Suspected Vietnam-linked hackers hit Southeast Asian governments, SOCRadar says",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcHhPOXZ0OW9GVU5KQm0yOTVHUWlETGdjQWJlejBBSDdOcGM0VDhTbDFuM1pMbjF4ZjFFTk1IaS1FUTh3TmU5dDVRMFRUOE0yWVJ2OHJaTnZhOWcyU09PZzBKenkyNmszd2x3b0wxQkZnZlRVUkNacWJuejJ5bVVnbGV5WXN3X3hpUHVMRGcwN0JGekRSWUtBS2lWd2NvZ1NfaWVrTEVKMHRidUMwVnc?oc=5",
-     "source": "Cryptopolitan",
-     "published": "2026-11-28T03:50:19+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeTBMaEVxTHdqT3JOYzhPeVlaS1hvdXRycXZVYm44M1ZRVU1FZm5QeG54WTRfdzFPSkoxRTVFRmJiVTVQQWdPU3BOTFd5eDV0RmlNYzNobW93T1pjSDg3NUlsenViejIwQXVLOWVmc3Q4QklzdXdJbXdWeVo2N3YtNkhZTTlSaEFpN2VMLUVFZXA4UGlhaXQ0RDUtSW9nNG9CbjlDbXdiVDZFVnFLY2dwN0NBbw?oc=5",
+     "source": "NewsBytes",
+     "published": "2026-11-28T11:31:37+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -678,18 +689,6 @@
      "link": "https://www.hkcert.org/security-bulletin/mongodb-multiple-vulnerabilities_20261127",
      "source": "HKCERT",
      "published": "2026-11-27T03:00:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Drupal Security Restriction Bypass Vulnerability",
-     "subtitle": "",
-     "link": "https://www.hkcert.org/security-bulletin/drupal-security-restriction-bypass-vulnerability_20261126",
-     "source": "HKCERT",
-     "published": "2026-11-26T03:00:00+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
