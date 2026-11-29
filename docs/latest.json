@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T10:39:29+00:00",
+ "generated": "2026-11-29T19:25:37+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -316,6 +316,37 @@
    "name": "Breaking Threats",
    "stories": [
     {
+     "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+     "source": "BleepingComputer",
+     "published": "2026-11-29T15:16:42+00:00",
+     "date_only": false,
+     "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": [
+      "CyberSecurityNews"
+     ]
+    },
+    {
+     "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+     "source": "BleepingComputer",
+     "published": "2026-11-29T14:20:29+00:00",
+     "date_only": false,
+     "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly…",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
      "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
      "subtitle": "",
      "link": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
@@ -326,38 +357,36 @@
      "extra": "",
      "tags": [],
      "also": []
-    },
-    {
-     "title": "College Board confirms data breach after unauthorized password changes",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-     "source": "BleepingComputer",
-     "published": "2026-11-28T17:45:59+00:00",
-     "date_only": false,
-     "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application…",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": []
-    },
-    {
-     "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-     "source": "BleepingComputer",
-     "published": "2026-11-28T15:32:49+00:00",
-     "date_only": false,
-     "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
-     "extra": "",
-     "tags": [],
-     "also": []
     }
    ]
   },
   {
    "name": "APAC Watch",
    "stories": [
+    {
+     "title": "Cyberattacks Disrupt UK, South Korean and US Systems",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92RzlWYWg2NTVRV0dZMll6QVdIUXp6Y2kya3c3eE1JMDE0TWpSM1hRdGhNTjQ5WXN0N1JDcVZsNVdHR21oNTJjNjBMMERzeXlwSTRWNlJBalBISFY4QnBmbHFUUl9TbmNhbWc?oc=5",
+     "source": "cwibc.co.id",
+     "published": "2026-11-29T12:59:39+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Indian Organizations Face 3,619 Weekly Cyberattacks: Report",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb1JoeENoZ0JjOGhoWHhXa0l1NXhjN0dSOE5FRVdhOTBQc09UTlBMUlBBT2RJaW1pWnhnbEJiOEczS3k2SVpHQldEVWtSamxmSzRaNXprUEFCZjdCSXI0RERibjlWam9pSXpvaTVQVnVaYTZJOXBxbFluZ2hkMFNTWFZCMnpiV1lxRGdrYTJ6Z2dpR3JKcUJUenMySGhFaVE?oc=5",
+     "source": "IndiaWest",
+     "published": "2026-11-29T12:52:26+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
     {
      "title": "South Korea Postal Service Hit by Cyberattack, Personal Data of 1.13 Lakh Customers Exposed",
      "subtitle": "",
@@ -372,11 +401,7 @@
      ],
      "also": [
       "International Business Times, Singapore Edition",
-      "SunOnline International",
-      "Beinsure",
-      "Pakistan Observer",
-      "Vietnam.vn",
-      "شبكة تواصل الإخبارية"
+      "SunOnline International"
      ]
     },
     {
@@ -390,6 +415,20 @@
      "extra": "",
      "tags": [
       "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "North Korea’s Hacker Army: 3 Groups, 10 People Sanctioned",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPS2Nkb3N1dmNJZGljbFpBd0dROEstR1NEQzdmSE1JNGdUZFIyc3BZeUdHempnM0lKVThYa0N4OWZZcjZpQ0tfZVBSTVVaSkdXLUpVc3NmZmdpV3VxYURYUTRsZm9Vb3NZc2JBSm9DWWRxUHp3c0JocDNVT1J4b2N0OG1IRHdRUU0?oc=5",
+     "source": "shattered.io",
+     "published": "2026-11-29T08:20:09+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
       "APAC"
      ],
      "also": []
@@ -426,9 +465,9 @@
     {
      "title": "How North Korea built the world’s best army of hackers",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5HM1NlNi03Rnk3VHl3ajlPZTNtbG9oczdsQS1pRmZkeks0ZGZUTlJwZ0ZjTkpVdFE3Und2SFdsVXhOMDVoanZGU0p2OFBoQjFfQXpGNC1lSUlxODcwa2FPOGNhSjRoQ1FTS0pCaXJqMFQxS2dSdEdodw?oc=5",
-     "source": "Yahoo News Singapore",
-     "published": "2026-11-29T05:00:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd0VGVDV1LTJ2R1g1RW5UdnBPMGdObzhXc2lCd09nLWpaX0hyZWc4MlMwV05BUk1VLURqbjhaY3kyczZOWDB4UUlvaHRxU1JLSVZZMG54UHZMTWRaeV8tRjBQaU5KZWZEc1dGUzRlX3IzTUhoemZMc09pV3cwUnhCTmlCLUtkVWha?oc=5",
+     "source": "CNN",
+     "published": "2026-11-29T05:00:15+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -461,79 +500,6 @@
      "summary": "",
      "extra": "",
      "tags": [],
-     "also": []
-    },
-    {
-     "title": "Extortion attacks in Vietnam have surged.",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JdFZaT3Rsc0xrWkozMWlWVDYzZGJaWFNvMzUtUmVvdVlwR0Z5c2EzdjhlQ3dOUnFIclhRNmZrRjlUMmVXTl8xVkNzRW5PMEEzQnhIZkthRkVVSUlnTkV5ZmRwZkYySER0STdjZEFRejNPY0R4?oc=5",
-     "source": "Vietnam.vn",
-     "published": "2026-11-28T18:37:31+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Ransomware",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Babushahi Global Updates|Nov 28| Afghanistan School Blast Kills 7, 100 Injured | US-Iran Tensions Escalate Over Naval Blockade | Iran Warns of ‘More Surprises’ | Hackers Breach US Air Force Cloud Platform | INDIA Bloc Opposes Delimitation Bill | Presiden",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPYjVycDJTQ3d1RmttYWRuT2FZLUYyNW9mSFhPMGEtRGloT0phc3Vhb3BhQzlqZFNHdmxoaExiYTFTRjdQdjEzcmdEaDd6eURILVBrZi10bUNRWXpfS2R4ZEY3Sk55UWhvdUJTSGtKQURwQjhYN1FTYkxqUnpLd0F4ejNpVktaSUpRQnNuYy16bkJsSlFVT0Voc0tUQnBBUzRJUTNOa1FCYVBHX25iazlHTUxuT2tZSGptR2p5VWw5MTBSSVBaMVRoWTctWktuamhlcEhXLTRrUkRnYmY3ejVZNWpWX25DdFhCYklJbFJHbzAyN1dfci1ScFZ4T2pSUmlRS0U2X015ZFNDWGFzdGtrbnpfMzJ2RG9LbkJkb2s5MXZnYVliNjRwcXNlZTN4Tk10X0Z1Y2FqMWx2bUs2cHV5VnlWOVIwb28tY0NNdWQ3UnBKZFRkV3RfQU9VbGhReXBFa3hlMjJBZnJ4TmtZRlA5UVlXcmNpWVUtVldPSnZ0Q1dhT3F5WHh4MkVITDRqdUxEdjNodTdxVEdxcDQxNUE5UXRKMEdtNHJmR2dPR2JzbWp4V293M1g4c2F0eXZ3MEdHcEF0V0hCZWRSTkw0VGh2MTRxWmw?oc=5",
-     "source": "Babushahi.com",
-     "published": "2026-11-28T13:25:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Indonesia Denies Reports Of 90 Million Passport Data Breach",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcHl3S2NrLU9tUEtlbXEwUVBzS1VJWnBETVJDZzFWZUphSkh5aDY3MEhPaUo2VlBvR0YzcTZTLUhsVFZfTXdpRVh1RXo5U0RtMXZoUUJBY0taNFRCZksybFJfeGM1WDJfZ21pZlBseVpXR3BlR0EybGtnMU9VSUJzenNWNVp1cHBvSWxfeVQwNk1CYkEyUE5RVnFlODBWQUE3NU1RbDQ4QQ?oc=5",
-     "source": "BusinessToday Malaysia",
-     "published": "2026-11-28T13:20:46+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Malaysia faces rising cyber threats to national security and infrastructure",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOa3pkMnRic0wyd1JGWGtYMlpRX0VDbkllNUp5bWR6T0huMGQ3RGxzRkYxNzVpdXpzNjdDeldjeUlNM3ZieGNrc21Bb3NYNmJfTGNLQVRVY2RJanI5eXVTYlBpa19mRktIQ0ZSdXhMWk9FLS1MVnlkM1I0dHVYSHdNM1ROeHZUVnY2T1FLWU9rRmdMb1VCQTY3dEdjaVVUZ2xGdVhxLQ?oc=5",
-     "source": "Beinsure",
-     "published": "2026-11-28T12:24:50+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Korea Post cyberattack exposes data of over 113,000 mail recipients",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeTBMaEVxTHdqT3JOYzhPeVlaS1hvdXRycXZVYm44M1ZRVU1FZm5QeG54WTRfdzFPSkoxRTVFRmJiVTVQQWdPU3BOTFd5eDV0RmlNYzNobW93T1pjSDg3NUlsenViejIwQXVLOWVmc3Q4QklzdXdJbXdWeVo2N3YtNkhZTTlSaEFpN2VMLUVFZXA4UGlhaXQ0RDUtSW9nNG9CbjlDbXdiVDZFVnFLY2dwN0NBbw?oc=5",
-     "source": "NewsBytes",
-     "published": "2026-11-28T11:31:37+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
      "also": []
     }
    ]
