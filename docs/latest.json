@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T02:01:36+00:00",
+ "generated": "2026-11-30T11:53:31+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -316,6 +316,113 @@
    "name": "Breaking Threats",
    "stories": [
     {
+     "title": "Com group leader gets 14.5 years for blackmailing young girls",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+     "source": "BleepingComputer",
+     "published": "2026-11-30T11:24:10+00:00",
+     "date_only": false,
+     "summary": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+     "source": "The Hacker News",
+     "published": "2026-11-30T10:43:14+00:00",
+     "date_only": false,
+     "summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "RuneScape dev discloses breach, warns players to change passwords",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+     "source": "BleepingComputer",
+     "published": "2026-11-30T10:10:14+00:00",
+     "date_only": false,
+     "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
+     "title": "Boston Scientific Data Breach Exposes 177,000 People",
+     "subtitle": "",
+     "link": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
+     "source": "SecurityWeek",
+     "published": "2026-11-30T10:02:45+00:00",
+     "date_only": false,
+     "summary": "The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack. The post Boston Scientific Data Breach Exposes 177,000 People appeared first on SecurityWeek .",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "Phishing"
+     ],
+     "also": []
+    },
+    {
+     "title": "easyDNS data breach exposes customer personal info, AWS keys",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+     "source": "BleepingComputer",
+     "published": "2026-11-30T08:53:56+00:00",
+     "date_only": false,
+     "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
+     "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+     "source": "The Hacker News",
+     "published": "2026-11-30T08:51:11+00:00",
+     "date_only": false,
+     "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment…",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": []
+    },
+    {
+     "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
+     "subtitle": "",
+     "link": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
+     "source": "SecurityWeek",
+     "published": "2026-11-30T08:22:53+00:00",
+     "date_only": false,
+     "summary": "The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack. The post UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack appeared first on SecurityWeek .",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+     "source": "The Hacker News",
+     "published": "2026-11-30T05:46:07+00:00",
+     "date_only": false,
+     "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The…",
+     "extra": "",
+     "tags": [
+      "Telecom"
+     ],
+     "also": []
+    },
+    {
      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
      "subtitle": "",
      "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
@@ -329,10 +436,12 @@
       "APAC"
      ],
      "also": [
+      "Techgenyz",
+      "GBHackers News",
+      "CyberSecurityNews",
       "The420",
       "ShiftDelete.Net",
-      "Business Upturn",
-      "CyberSecurityNews"
+      "Business Upturn"
      ]
     },
     {
@@ -348,18 +457,6 @@
       "Breach"
      ],
      "also": []
-    },
-    {
-     "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
-     "source": "SecurityWeek",
-     "published": "2026-11-29T08:30:58+00:00",
-     "date_only": false,
-     "summary": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on…",
-     "extra": "",
-     "tags": [],
-     "also": []
     }
    ]
   },
@@ -367,11 +464,66 @@
    "name": "APAC Watch",
    "stories": [
     {
-     "title": "South Korea's Korea Exchange Discloses Hack of Listing Disclosure System; Personal Data of 138 People Leaked",
+     "title": "Philippines SEC weighs higher cybersecurity spending after data breach",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55cWpxU1o3TjJhMGlycHV6UnRwSXU5d0JoeTVaajR1emQtQTVvc1pYRnNYWEl1WmlOTWJLaTc3ZnU2YmN0bGNpYTMwV0RlVWQ1WUd6UXhhUHFNampEX3U2a2liNTE1ZjBkeE90Q2t0S3d3UVNfVGc?oc=5",
-     "source": "BigGo Finance",
-     "published": "2026-11-30T00:56:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVzdRTDFZcl9pNUY2dUNNQl83Mm0yc3lKSG90YVdPYS0xaS1qVGNFSFNHNmlSSGR3elVSSTluQjZCUzI0LUt6c1Bnbm80RGtCbWowRFc2OEFJNXRhNXh0VjBmSy1SYlZBbGh2bE5zakZueXd5Y01mc1Vkdi1TTXpjUFQ5eXpyZnIyZGh2aGtUdXVmMjdSWUd6d3AyQlJuWHM?oc=5",
+     "source": "Traders Union",
+     "published": "2026-11-30T11:13:31+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Cyberattack exposes personal data of 138 people on South Korean exchange platform",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9XUk5QbldjTU54U0RPb25NX3R0ZkdlSjI5T0YtQ0NFeE9CQkE0aGx5N2sxM2tvMDJ5Ni1WTDQzZFZlR1RPb2lHT1phTm0?oc=5",
+     "source": "سانا",
+     "published": "2026-11-30T10:21:16+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Check Point: Indian Financial Services Face 4,122 Weekly Cyberattacks",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRGVoOFk4OXdpZlR4TzVjYW1WbjZISEcyTXFvTFRSNHdYdzNKMXlnM1BobmxsbjNEdXBlUGczcXpUTk0tUzFNcjhiOXJOM2wxZjN5LWhlQkRsV1ZWUTRkcVp6cEctRXIwQ2h5cms4YVZvbGdmeTkyQmpGcG9Va291VU51SjYtRkRSZ1JoN1JZS0RfaGdjQVI3V2930gGaAUFVX3lxTFBEZWg4WTg5d2lmVHhPNWNhbVZuNkhIRzJNcW9MVFI0d1h3M0oxeWczUGhubGxuM0R1cGVQZzNxelROTS1TMU1yOGI5ck4zbDFmM3ktaGVCRGxXVlZRNGRxWnpwRy1FcjBDaHlyazhhVm9sZ2Z5OTJCakZwb1Vrb3VVTnVKNi1GRFJnUmg3UllLRF9oZ2NBUjdXb3c?oc=5",
+     "source": "SMEStreet",
+     "published": "2026-11-30T10:14:37+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [],
+     "also": [
+      "Technuter"
+     ]
+    },
+    {
+     "title": "India's free government software has a security flaw that could expose your data to hackers: Why updating i...",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNam5EN09uTGFILVYtOGFwR0JFR0U5TDVzcGlyRy1ORFJCd2xKVTd1Ny1GampiWWVHbGNaMFBBT20xYWxhTUlYU2N4VENHQVBieHVqZzlPenFZNHpOM2VaSXJVbDRiZzJJX3F4WnFuckJNZjlXN1Y0emVrYmg1NXIxMzFFZmZkcjZFSVVzZzhaVlRzYnFOUG41eE5LQVVzX21PR2tyTFVDUU9mMUctNkZqMDFIOVZoU3hHUHMydjhZYVp3b2s4bk9rRG9ta3NyeWU4SkNULU5UbDFNdVZBZlAxVmx5dXdZV2pmWXJ3WkZ6TGVKUHBmLVhHSmFnUjJnUdIBgwJBVV95cUxQRUNaLUF0MFZ6cjNxbnQ2ak9vZlJVR2dxZngyNEJLT1g4STI1UVp5LWlLMU1vdGxNYmRDV3duYWVUd2FHQndrcmRFVThtNXZKcUNnSmdPZEdyS3ZBSGtzTFJoQks4Q1VqVGtsLVVLYjBKdnltZ0ZITzdPTGJhS2ZiSzJkbWF1OG1wMWxSZ2Q2dGs0YUc3bnEwdzB0MVNZV1BIZDZOUnN6bmFDX1NOcWtyd05POHNiWkhQUjl1UzVncHZMaS1ndzM4RjNnenM4TzFZMUpiNGpuemN2VnRSTjBuMERWQUxJQVFJcWg5QnZuQ01fT2VOYmlCdThudmxwd1ZsaEdn?oc=5",
+     "source": "Firstpost",
+     "published": "2026-11-30T09:27:41+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "South Korea’s Stock Exchange Reports Data Breach Affecting 138 Individuals",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JaVZhb20xdWs1SFNOMG1RbFpiWkRTQjR5LVhleF9OVjczY01Gd3d1bm1YWks5WTU5UDV3QThKVTZLa0RVMlZqYzRnT2FQVzlOSzVrejViUG1ERzVtaGxHbHVDQWxHWGhJYlAyTjhVZw?oc=5",
+     "source": "The420",
+     "published": "2026-11-30T07:46:21+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -380,8 +532,82 @@
       "APAC"
      ],
      "also": [
-      "SunOnline International"
+      "BigGo Finance"
      ]
+    },
+    {
+     "title": "Cyberattack disrupts Shinhan Bank's online banking service in Vietnam",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR21USW4zdUI0amw4S0FaYmV0cXNubi1PR0hEdEs5ajBwanp5djItYUVaVlJHX2Zuby11N1B0MUt5LUdmWXgxb05KYUtPYWlPZEZvREN6UHBBU3NISXEzTWxfXzBYUmxaVDFTUEUxS3dvRTBKWnFRdC1semUwR2RLa2NBU0lpLVNKdTFmVDhpa0hBMlI20gGUAUFVX3lxTE1HbVRJbjN1QjRqbDhLQVpiZXRxc25uLU9HSER0SzlqMHBqenl2Mi1hRVpWUkdfZm5vLXU3UHQxS3ktR2ZZeDFvTkphS09haU9kRm9EQ3pQcEFTc0hJcTNNbF9fMFhSbFpUMVNQRTFLd29FMEpacVF0LWx6ZTBHZEtrY0FTSWktU0p1MWZUOGlrSEEyUjY?oc=5",
+     "source": "Chosunbiz",
+     "published": "2026-11-30T07:44:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Korea Exchange listing disclosure system hit by cyberattack, exposing 138 people's data",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1wQklYbWdMREl0d0RDMGFiTGNkcXFqc21FMEd4M2tmM3Vfc2dPYW45MVpkWE4zTVpBajdTQmE1VVN5aUVGeWZpcUhXdXh1VnFZNkE4ZjJtMA?oc=5",
+     "source": "The Korea Herald",
+     "published": "2026-11-30T05:19:08+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Nuclear Power Plants in Japan Face Data Breach Risk From Smartphone Location Data",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOVBrZ1FreU5GZm1PakxTWnNuaFFqQk1QMWZ0ZFJERy1ZTlhHV0lSRGZjdUtIbmI5TnFXWlF6RUZhTGo1ckc3VlJ3aGcxMVdPSzJoalVFcVhISEkxSmhscXRSNEhXdXVBU0VDeE1fR2g1bkZqNEVFUHEzTFF1aUM0Y2Y4bzRLRkVDcC1ka3NzckdnaVdYeTJiWGxMYVlDTGpzU01iMEhOZ2NQaE5DeWRn?oc=5",
+     "source": "news.lavx.hu",
+     "published": "2026-11-30T04:07:29+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "South Korea's KT SkyLife Reports 70,000 Customer Mobile Numbers Leaked in External Hack",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FaDRtb05hOVV5MnZQNlRDZXlZNTRKZkFMNjdSYUstT3NlcWUzbDFKVWF0dEh0R00yZjR1RGN5SW5STWlCNGdydDhDWG1vX29KNFZ2VjIzeU9PNEJFblNuWHZGblpYWE8yU0ZSTFhUc1daQTFJcmc?oc=5",
+     "source": "BigGo Finance",
+     "published": "2026-11-30T02:56:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Ransomware Attacks Double in Philippines as Hackers Turn to AI",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pWURtbHVST0RaVWZvb3Y4V3B1bllyRzRLcGVGbWwzQWZsSjFfRUZ5YmZubkozT1hRY0kydVZvbmdfMFdTS1k1SmxDODR1ZkVodWkxUTV3Vmt0NV8yUEszTnduaWlsbmNSUVFDM3VxeGU?oc=5",
+     "source": "The420",
+     "published": "2026-11-30T02:44:59+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Ransomware",
+      "AI",
+      "APAC"
+     ],
+     "also": []
     },
     {
      "title": "South Korea confirms data breach affecting 113,855 postal customers",
@@ -389,24 +615,6 @@
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOC05NHNvOERnZ0tZMXU1ZkZRRmpkeGxYN2hQQnZSc1p6MHMtWWtRSWJXZkdVMldPVmtQaDZRcll1X3VjTGZBUWpjQ1Y5NDhuSXhLVzdWT0xqMWdULWhoTko0bWdwTUEzcGhHZTlyZ3ViM24yNmtMclR3dmt3aFVpRVFsRWw3MjY0MFhPb0hFbDRId1hWalVEa2xaa3JSMUlnMUVZYtIBqgFBVV95cUxQbW1xOE03elp4X1o1QjFOWWlZZEVreV93cnJzMGYzWHJTYmtMaDVjZ1Z4bUVpRGNCeE1UYTlzZ28zUzRGR2ttT3h1QjRvaWw5UWJPaWRJb1phWWc2eGw3RTFYS3lkYXhOSkppd0sxajgySTNnZXNDc1pyaUloQV9obGhGXzZ1SkkxT1R0QnZOcjRuSjdaSjRGQktJQkRMZVZwVXJzenFjck9sdw?oc=5",
      "source": "upi",
      "published": "2026-11-29T23:27:16+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": [
-      "Dainik Jagran MP CG",
-      "International Business Times, Singapore Edition"
-     ]
-    },
-    {
-     "title": "KEPCO, Post Office Breaches Put South Korea’s 10% Data Fine Cap in Focus",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91UlhncU1hU3NHbS1ZSjRFY0Y3aXJZWFN6WlFBanBxSGZRVGxFX3Vid0kxalYxUElsUVhNZURYYjdLMXRTdVpzUFB2STRHNVZlT1haWU55Z0I?oc=5",
-     "source": "파이낸셜뉴스",
-     "published": "2026-11-29T23:00:00+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -432,99 +640,15 @@
      "also": []
     },
     {
-     "title": "Cyberattacks Disrupt UK, South Korean and US Systems",
+     "title": "Japanese companies hit by surge in cyber attacks",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92RzlWYWg2NTVRV0dZMll6QVdIUXp6Y2kya3c3eE1JMDE0TWpSM1hRdGhNTjQ5WXN0N1JDcVZsNVdHR21oNTJjNjBMMERzeXlwSTRWNlJBalBISFY4QnBmbHFUUl9TbmNhbWc?oc=5",
-     "source": "cwibc.co.id",
-     "published": "2026-11-29T12:59:39+00:00",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNenZyU096dS04YXBWLW9QdlRMMTJsR1I5eTdvQThiWVcwZkdPNk5nNXBqVkVrVzFST2xQUHh5bEs2MzlzdDlHSHlRbDlnWm1DcmJ6VDNKTHczdHhsbWZtRDRZM0pmY19sRkhfbjJkajEtWW1sTDlueGFHWjFhTG1veGhSd3I?oc=5",
+     "source": "Financial Times",
+     "published": "2026-11-29T21:00:03+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
      "tags": [],
-     "also": []
-    },
-    {
-     "title": "Indian Organizations Face 3,619 Weekly Cyberattacks: Report",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb1JoeENoZ0JjOGhoWHhXa0l1NXhjN0dSOE5FRVdhOTBQc09UTlBMUlBBT2RJaW1pWnhnbEJiOEczS3k2SVpHQldEVWtSamxmSzRaNXprUEFCZjdCSXI0RERibjlWam9pSXpvaTVQVnVaYTZJOXBxbFluZ2hkMFNTWFZCMnpiV1lxRGdrYTJ6Z2dpR3JKcUJUenMySGhFaVE?oc=5",
-     "source": "IndiaWest",
-     "published": "2026-11-29T12:52:26+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "South Korea's KEPCO Data Breach: 1.52 Million Customers' Personal Data Sold on Dark Web for $400",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14bjJKeFM5Zzh1M0oyeUhIdGx2dkIybG82TVYta0RmRDFla0lITWxBbXo4QjV3RG9UU1FNTWtWVjdHQTg1b1UyeEd5OUhoajgtdml3b0NBVF9tdlVXZGhoZDlKUDJPdkhsU2xUVmN1eEQtWjBMd1E?oc=5",
-     "source": "BigGo Finance",
-     "published": "2026-11-29T09:25:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "North Korea’s Hacker Army: 3 Groups, 10 People Sanctioned",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPS2Nkb3N1dmNJZGljbFpBd0dROEstR1NEQzdmSE1JNGdUZFIyc3BZeUdHempnM0lKVThYa0N4OWZZcjZpQ0tfZVBSTVVaSkdXLUpVc3NmZmdpV3VxYURYUTRsZm9Vb3NZc2JBSm9DWWRxUHp3c0JocDNVT1J4b2N0OG1IRHdRUU0?oc=5",
-     "source": "shattered.io",
-     "published": "2026-11-29T08:20:09+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "South Korea's AhnLab Finds Remote-Access Malware in Genuine Installers for Q-Dir and DesktopOK",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xQjJVZlhTRW0xS083MG1hbDNXWW5hMkc2NjhYTi02bEZqZkRLd3dwRWZNZndCV3FnaHpGSEJnNnQ4MUNiem05ZV9RZXJvMDFfNTNpejM2VnhZd1d6NWRpNVBaVld4UEtXVE9jNGpOWms2SGNGM0E?oc=5",
-     "source": "BigGo Finance",
-     "published": "2026-11-29T07:35:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Ransomware Attacks Surge as Hackers Target South Korea",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTGZ4OHlWeUtYV0M4VjRKQk1haVAyVFluQ1BMOTl3dlpOWUhIM1hoTS1BV2xLOGpxMlY5MWgzRzhtb2RjVjJuTHlxQ1VUY3RFbU03UlRXZmd0bmR2cjFkWVJUdDRabk5mYXpfclI0X3ppakdCR3JNeGJQRWpKT280MjVVWFdiSnpo?oc=5",
-     "source": "조선일보",
-     "published": "2026-11-29T05:06:48+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Ransomware",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "How North Korea built the world’s best army of hackers",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd0VGVDV1LTJ2R1g1RW5UdnBPMGdObzhXc2lCd09nLWpaX0hyZWc4MlMwV05BUk1VLURqbjhaY3kyczZOWDB4UUlvaHRxU1JLSVZZMG54UHZMTWRaeV8tRjBQaU5KZWZEc1dGUzRlX3IzTUhoemZMc09pV3cwUnhCTmlCLUtkVWha?oc=5",
-     "source": "CNN",
-     "published": "2026-11-29T05:00:15+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
      "also": []
     }
    ]
@@ -672,18 +796,6 @@
      "tags": [
       "Exploited"
      ],
-     "also": []
-    },
-    {
-     "title": "MongoDB Multiple Vulnerabilities",
-     "subtitle": "",
-     "link": "https://www.hkcert.org/security-bulletin/mongodb-multiple-vulnerabilities_20261127",
-     "source": "HKCERT",
-     "published": "2026-11-27T03:00:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
      "also": []
     }
    ]
