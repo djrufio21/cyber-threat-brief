@@ -1,9 +1,60 @@
 {
- "generated": "2026-12-04T19:15:58+00:00",
+ "generated": "2026-12-05T01:55:11+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
    "stories": [
+    {
+     "title": "CVE-2026-139934: Microsoft Azure API Management (APIM)",
+     "subtitle": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+     "source": "CISA KEV",
+     "published": "2026-12-04T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative…",
+     "extra": "US federal patch deadline 7 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Microsoft",
+     "product": "Azure API Management (APIM)",
+     "cve": "CVE-2026-139934",
+     "also": []
+    },
+    {
+     "title": "CVE-2026-80325: Ping Identity PingIDM",
+     "subtitle": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
+     "source": "CISA KEV",
+     "published": "2026-12-04T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user…",
+     "extra": "US federal patch deadline 7 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Ping Identity",
+     "product": "PingIDM",
+     "cve": "CVE-2026-80325",
+     "also": []
+    },
+    {
+     "title": "CVE-2026-80326: Ping Identity PingIDM",
+     "subtitle": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
+     "source": "CISA KEV",
+     "published": "2026-12-04T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated…",
+     "extra": "US federal patch deadline 7 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Ping Identity",
+     "product": "PingIDM",
+     "cve": "CVE-2026-80326",
+     "also": []
+    },
     {
      "title": "CVE-2026-87887: Acronis Acronis Backup",
      "subtitle": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
@@ -54,63 +105,64 @@
      "product": "HTTP File Server (HFS)",
      "cve": "CVE-2026-61500",
      "also": []
-    },
-    {
-     "title": "CVE-2026-120705: OSGeo GeoServer",
-     "subtitle": "OSGeo GeoServer XML Injection Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705",
-     "source": "CISA KEV",
-     "published": "2026-11-27T00:00:00+00:00",
-     "date_only": true,
-     "summary": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a…",
-     "extra": "US federal patch deadline 30 Nov",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "OSGeo",
-     "product": "GeoServer",
-     "cve": "CVE-2026-120705",
-     "also": []
-    },
-    {
-     "title": "CVE-2026-129243: OSGeo GeoServer",
-     "subtitle": "OSGeo GeoServer Incorrect Authorization Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243",
-     "source": "CISA KEV",
-     "published": "2026-11-27T00:00:00+00:00",
-     "date_only": true,
-     "summary": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service…",
-     "extra": "US federal patch deadline 30 Nov",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "OSGeo",
-     "product": "GeoServer",
-     "cve": "CVE-2026-129243",
-     "also": []
-    },
-    {
-     "title": "CVE-2026-136716: Drupal Core",
-     "subtitle": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
-     "source": "CISA KEV",
-     "published": "2026-11-27T00:00:00+00:00",
-     "date_only": true,
-     "summary": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual…",
-     "extra": "US federal patch deadline 30 Nov",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "Drupal",
-     "product": "Core",
-     "cve": "CVE-2026-136716",
-     "also": []
     }
    ]
   },
   {
    "name": "Breaking Threats",
    "stories": [
+    {
+     "title": "G.SKILL website hacked to distribute malware in software downloads",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+     "source": "BleepingComputer",
+     "published": "2026-12-04T21:56:42+00:00",
+     "date_only": false,
+     "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+     "subtitle": "",
+     "link": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+     "source": "The Record",
+     "published": "2026-12-04T21:00:00+00:00",
+     "date_only": false,
+     "summary": "The ABA said its website has been subject to 'a high volume of AI-powered malicious activity\" since November 24, and has no time frame for restoration.",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": []
+    },
+    {
+     "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+     "subtitle": "",
+     "link": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+     "source": "Dark Reading",
+     "published": "2026-12-04T20:39:25+00:00",
+     "date_only": false,
+     "summary": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+     "source": "BleepingComputer",
+     "published": "2026-12-04T19:18:19+00:00",
+     "date_only": false,
+     "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+     "extra": "",
+     "tags": [
+      "Exploited"
+     ],
+     "also": []
+    },
     {
      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
      "subtitle": "",
@@ -273,18 +325,6 @@
      "also": []
     },
     {
-     "title": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
-     "subtitle": "",
-     "link": "https://therecord.media/cryptography-google-chrome-security",
-     "source": "The Record",
-     "published": "2026-12-04T14:00:00+00:00",
-     "date_only": false,
-     "summary": "Google announced that the Chrome web browser will stop trusting certificates issued using one of the internet’s most widely used cryptographic algorithms, amid broader concerns about new unconfirmed cryptographic vulnerabilities.",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
      "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
      "subtitle": "",
      "link": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
@@ -408,52 +448,58 @@
       "Exploited"
      ],
      "also": []
-    },
-    {
-     "title": "UK Advances Targeted Ransomware Payment Ban",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
-     "source": "SecurityWeek",
-     "published": "2026-12-04T10:42:06+00:00",
-     "date_only": false,
-     "summary": "Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks. The post UK Advances Targeted Ransomware Payment Ban appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [
-      "Ransomware"
-     ],
-     "also": []
-    },
-    {
-     "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-     "source": "BleepingComputer",
-     "published": "2026-12-04T09:44:22+00:00",
-     "date_only": false,
-     "summary": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
-     "source": "SecurityWeek",
-     "published": "2026-12-04T08:54:17+00:00",
-     "date_only": false,
-     "summary": "This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million. The post F5 Bets $700 Million on AI Agent Security With Zenity Deal appeared first on…",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
     }
    ]
   },
   {
    "name": "APAC Watch",
    "stories": [
+    {
+     "title": "Op-Ed: Major retail hack of Woolworths in Australia: Are hackers going for the major markets?",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUGRfdEtLcnhSYUt3cFhOOW1rLXNRb0lPNXFkUGVnS0FPdDZXaXhhZG9mUkFLbm1LRHo1dkswdlpMazRITmVmcFdQcTZaNnlwZHg3RW1Kb1kweVVNZDBMV2xaejktdDQwazRlR0pfRHBmcUNFYkxIcFpHYkVYZVkzQ2lOeVg2NU1rTjAwMjZzY0tROU5mTXZKa2tDMUJ3WjBEVjhyUnRiMTdkVWNVNE9GUEg5SlMxVEotT0M2YVpHQVRkbG55VTJTVzR3?oc=5",
+     "source": "Digital Journal",
+     "published": "2026-12-05T00:22:40+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Woolworths New Zealand customers unaffected by ‘Australia’s largest data breach’",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZ2VzUEx2a0lVQXV4MFk3TXdTQ2U5U0s5SS1XbTg0OHhfMXpLWkFYSHQ2Nm5IanU3NjMwS2pscjRaNzZhcEk5UkYyVy00ZFdJcU1WcWRNS2ZTdVRjSnpaaF9JcXFpRmpGSHYzamtXTnZTMTNDQ2FxcUItSDl4ZmNrMUNBakFyS2xsbEZyRjRoWkFHc2ZfVldEbHpMME5feDVycUJ3bEdTT0xUd2ZoSHE1SnowV3dCQWcwa19XUHEzREoyWGRzQlcxTVBWWHNCeXZVeFBlV1ZTb2w?oc=5",
+     "source": "NZ Herald",
+     "published": "2026-12-04T22:13:34+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": [
+      "BigGo Finance",
+      "ABC News & Headlines – Australian Broadcasting Corporation"
+     ]
+    },
+    {
+     "title": "Why we block SINGAPORE -Chinese Hackers in Singapore Target Australian News sites like Sydney Times",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNW5mVjhwV3hhWURLLURFcHRVRTJ4cnJ5eUtfeUMzUHQzWWJrT0ljTDlrV1NJM0VDUmxLbFY1WXFiNUdnLUw1SHN1VmdWejVzUVRMb21BMnBfQi1wUTdLbjdRZE5walFyWEJOMVNEZlF6RjNyekdGd2NGaldYNFNnVDRkR1FTY2ZQWkcxOEZnSmJ4aGZoc0sxTlM5dV9qek1WLWt6b1ZZaWp2bVVJVkV4N0VadXBjdnF2S0hmd2hDQ3pMcFgtM1JWaWphaTZUZ2JhaHZHZzhGcFNobmFhWWNJRk1xNURFaE0?oc=5",
+     "source": "Sydney Times",
+     "published": "2026-12-04T21:14:51+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
     {
      "title": "Australia's Woolworths says millions of customer records exposed in cyberattack",
      "subtitle": "",
@@ -481,13 +527,25 @@
      "summary": "",
      "extra": "",
      "tags": [
-      "APAC",
-      "Breach"
+      "APAC"
      ],
      "also": [
-      "Beinsure",
-      "BigGo Finance"
+      "Beinsure"
      ]
+    },
+    {
+     "title": "Japan's Tokyo government childcare support gift program hit by cyberattack; ¥87.34 million in e-gifts fraudulently obtained",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92QWEydTh6Q0ZyNFB5OUlpdmhNcUMzUzRQajNacDhxbjRpeS1pUWdEbnlGUzlReERHcl9la1duTjhLSEJ5cjBxcWx4WlZ4REx0UE0yNWdvTVpidXJhd25UQ2xHQW4tQmNjQXMtQzJGc3p6MjZpMUE?oc=5",
+     "source": "BigGo Finance",
+     "published": "2026-12-04T11:55:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
     },
     {
      "title": "Australia: Monash IVF data breach exposes sensitive fertility information",
@@ -502,8 +560,22 @@
       "Breach",
       "APAC"
      ],
+     "also": []
+    },
+    {
+     "title": "Australian retailer Woolworths hit by major data breach",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNmtObmNTTGFWLWo5eERuY1RJS3VJT0RONlFWWm5UeE9ieFlLNzFYUzhVT25vVG9DVXBxRFpJT2ZSNC1yaEVuQlVhVnFHS2lmOEQzRHdhdVlmMkJNZzYzU1Q5MFBJaktMSEVJUUtzWHhDakxwRGZRbDMtdzBWRWp6N093?oc=5",
+     "source": "Latest news from Azerbaijan",
+     "published": "2026-12-04T09:07:31+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
      "also": [
-      "The Straits Times"
+      "The Sun Malaysia"
      ]
     },
     {
@@ -521,20 +593,33 @@
      "also": []
     },
     {
-     "title": "Australian supermarket giant Woolworths reports data breach",
+     "title": "Ransomware Attacks in Malaysia Double in 2026",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQWVSeS1yOENmSnZWa3pzOU50ZG5HTk8xUEFhTERraURoai1EX2JjWWhXNWdFdHNGMThadEVfa0VfRE5JelVVenZkejBieWgyR3Z0eHVDc0xJVkptemcyTVNlem5rVG9WeDNmUmliTEFleEVjZVJfZ0VxT1R3d2JkMmc4ZjlPUzlhTnJv?oc=5",
-     "source": "The Sun Malaysia",
-     "published": "2026-12-04T07:09:15+00:00",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vN25XRFl6YXAwYkZPN2FabUZYaUNtOXFwM2c1WlZGandleGxlTVloU0cxcE5ad1A2amFqN0FFbE4xb3h4Y2tpM1lWUkRVQkVSTEVKUnRVckpPdXdLVGlhTDVZMGwyVk9ybUxHRWZLNA?oc=5",
+     "source": "www.techbarrista.com",
+     "published": "2026-12-04T07:00:00+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
      "tags": [
-      "Breach"
+      "Ransomware",
+      "APAC"
      ],
-     "also": [
-      "ABC News & Headlines – Australian Broadcasting Corporation"
-     ]
+     "also": []
+    },
+    {
+     "title": "Woolworths investigating mass cyberattack in Australia",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSVpuLWlIR2RDcXVMV1BTbnZjaUNFMlNEOWs4QURMOUhJYnZhdUdBNUVZa3VsV1EwNEF5WloxamNQdlB6RlpqWmFtYjV4MDBfc21JY3ZCT2gtcHZqM201RnQtM1BQYnZkSGFJUVQtRDlIUVA4ejRxb3JnNEZnakYzQjdFSWFkOEV0V3ZJa1JWcTBCeDk3WHhrNGZQODNQd9IBWkFVX3lxTFB2ZUNVX3hnUWZUUnZsWWJRWVpxaEY2SlRsd0JrMW1LMmFtUkVXZmE5bWFaTE5KU2xLdTFQODFlbUFmcUwya01HSFJJRU9vaXJnRG1yMUd2SENqZw?oc=5",
+     "source": "MLex",
+     "published": "2026-12-04T05:50:30+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
     },
     {
      "title": "Woolworths database of 14 million Australian shoppers hacked",
@@ -558,36 +643,6 @@
      "summary": "",
      "extra": "",
      "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "South Korea's Hanwha Life reports data breach affecting 288 customers and agents",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQRE4wb2RNZkpTdmRram1DaFRTWG1XZTNsaTdkRXZaSFQzejJVSWVWR3Y1NVlqb1hoWjV1NGU3Q0w5NFlCeXFTRUxKMEVZekhIb3I5dS1xT3pMZEs3UzNXR0hUeG81QXc3czVnUFpNVUpMcG5vM28tTnpHRUl1XzFwVnEtV3lHeXJuN2xFOFpsejE0S3Nob0kzcF9rTXRSVGx3WmpIT3pNRjRCSS1UOWFBc0R0WGM4TjJNaHlWUTdsajFIWjlwS21JQ0FVcTY5MmRsbWlBUVpjVXNaMXkxQlJ4VzVqempiZHB3X0FHOHV5ZTE2UQ?oc=5",
-     "source": "Asia Insurance Review",
-     "published": "2026-12-04T00:03:39+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "85,000 Clients Affected as Singapore Brokerage UOB-Kay Hian Reports Data Breach",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZFZzQU5TVTdMa2VTMlRBRGoyQ2V1YTU3MW1RempSdTliNkNwZS1sVF9MVHl1d0M1dG9QOUU0YzdfMENXWG1rekNPRG4tOG1mWGYwUnl4VzVPeDBGS1kxUGY4cUREazVuYjZDRmJ3M20zLVczOU9wX2Z2bDljSEh6UW93UGprNU1CWldONGt3c0dzR0lBS2h6cVdhV2FjVTUzcENkeTNZNzRUOVVfRWFWamI1dVVkRTTSAcQBQVVfeXFMTTI3Q0I0T3BZc0VCeC1RTjdFdHJwLU50RExGb29hQ3F0TVNReWxESkx0X0hoT0JLeWFTNmVaczk2LWtyM19tZndqT3dLNVlGc0RIeDdCQWVmZGNSQ3ktQUdNVjlHeWtONlFRblpYR2VHUDdPa1B4RjdDUU5NaWh2LWJDbjhCSVd4bHFYZVhHdEY0Q2dBMnBXVVFaeHliYTE2dVdOMW9UUHVJTVRRZmZUcXI4ajhLUmtKNjF6TnJMWVd4YkhuSQ?oc=5",
-     "source": "Analytics Insight",
-     "published": "2026-12-03T20:30:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
       "APAC"
      ],
      "also": []
@@ -777,6 +832,20 @@
    "name": "Government Advisories",
    "stories": [
     {
+     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+     "subtitle": "",
+     "link": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+     "source": "CISA",
+     "published": "2026-12-04T12:00:00+00:00",
+     "date_only": false,
+     "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource…",
+     "extra": "",
+     "tags": [
+      "Exploited"
+     ],
+     "also": []
+    },
+    {
      "title": "Android Multiple Vulnerabilities",
      "subtitle": "",
      "link": "https://www.hkcert.org/security-bulletin/android-multiple-vulnerabilities_20261204",
@@ -810,20 +879,6 @@
      "summary": "",
      "extra": "",
      "tags": [],
-     "also": []
-    },
-    {
-     "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-     "subtitle": "",
-     "link": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
-     "source": "CISA",
-     "published": "2026-12-03T12:00:00+00:00",
-     "date_only": false,
-     "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of vulnerability is a…",
-     "extra": "",
-     "tags": [
-      "Exploited"
-     ],
      "also": []
     },
     {
