@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T01:55:11+00:00",
+ "generated": "2026-12-05T10:54:42+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -112,6 +112,32 @@
    "name": "Breaking Threats",
    "stories": [
     {
+     "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+     "source": "The Hacker News",
+     "published": "2026-12-05T05:55:22+00:00",
+     "date_only": false,
+     "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+     "source": "The Hacker News",
+     "published": "2026-12-05T05:51:09+00:00",
+     "date_only": false,
+     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities…",
+     "extra": "",
+     "tags": [
+      "Exploited"
+     ],
+     "also": []
+    },
+    {
      "title": "G.SKILL website hacked to distribute malware in software downloads",
      "subtitle": "",
      "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
@@ -173,9 +199,7 @@
      "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
      "extra": "",
      "tags": [],
-     "also": [
-      "The Hacker News"
-     ]
+     "also": []
     },
     {
      "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
@@ -201,12 +225,9 @@
      "summary": "DoorDash said cybercriminals stole names, phone numbers and addresses of customers but did not gain access to “full” bank account details, payment card information or passwords.",
      "extra": "",
      "tags": [
-      "AI",
-      "APAC"
+      "AI"
      ],
-     "also": [
-      "Lokmat Times"
-     ]
+     "also": []
     },
     {
      "title": "November's Outages Are a Resilience Wake-up Call",
@@ -422,32 +443,6 @@
       "AI"
      ],
      "also": []
-    },
-    {
-     "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
-     "source": "SecurityWeek",
-     "published": "2026-12-04T10:51:24+00:00",
-     "date_only": false,
-     "summary": "Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it. The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Hackers now exploiting critical Veeam flaws patched in August",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-     "source": "BleepingComputer",
-     "published": "2026-12-04T10:50:25+00:00",
-     "date_only": false,
-     "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
-     "extra": "",
-     "tags": [
-      "Exploited"
-     ],
-     "also": []
     }
    ]
   },
@@ -455,7 +450,21 @@
    "name": "APAC Watch",
    "stories": [
     {
-     "title": "Op-Ed: Major retail hack of Woolworths in Australia: Are hackers going for the major markets?",
+     "title": "Australia’s Monash IVF Hit by Cyberattack, Sensitive Patient Data Exposed",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lWXVtRDhESW14OHVPbDdCblNxT0lZZm9UTDJIZFYtMWFJSTVTdlRIanJfTWxiVGpDVW1jb3o0YWNmaTUza2UtTm1LV1llRXVsWmt0clZqQmtpelJ3ZW9DUnBLN2ItTzFPdHc3OFdR?oc=5",
+     "source": "The 420.in",
+     "published": "2026-12-05T03:42:41+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Op-Ed: Major retail hack of Woolworths in Australia: Are hackers going for the big money markets?",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUGRfdEtLcnhSYUt3cFhOOW1rLXNRb0lPNXFkUGVnS0FPdDZXaXhhZG9mUkFLbm1LRHo1dkswdlpMazRITmVmcFdQcTZaNnlwZHg3RW1Kb1kweVVNZDBMV2xaejktdDQwazRlR0pfRHBmcUNFYkxIcFpHYkVYZVkzQ2lOeVg2NU1rTjAwMjZzY0tROU5mTXZKa2tDMUJ3WjBEVjhyUnRiMTdkVWNVNE9GUEg5SlMxVEotT0M2YVpHQVRkbG55VTJTVzR3?oc=5",
      "source": "Digital Journal",
@@ -482,8 +491,8 @@
       "APAC"
      ],
      "also": [
-      "BigGo Finance",
-      "ABC News & Headlines – Australian Broadcasting Corporation"
+      "Bitdefender",
+      "Hortidaily"
      ]
     },
     {
@@ -513,9 +522,7 @@
       "Breach",
       "APAC"
      ],
-     "also": [
-      "Times Now"
-     ]
+     "also": []
     },
     {
      "title": "Cyberattack exposes data of 14 million Woolworths customers in Australia",
@@ -548,103 +555,15 @@
      "also": []
     },
     {
-     "title": "Australia: Monash IVF data breach exposes sensitive fertility information",
+     "title": "14 million Australians affected by Woolworths cyberattack, Everyday Rewards app access restricted",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9pVmNDZXVKRjNxTjRJM2FLaGxZVnlzWm9WOGZBaGZoN0RBNUx5MEdDdEJkRjRHNElZTF9JZ3lSNHZTX3M5R0FOak1fdnZCVFExSUtjdkpGTUVIVFF6RE9Pb25PWDVxNWV5QjZyMS0tcjZRYzFWcTBYX013?oc=5",
-     "source": "Digital Watch Observatory",
-     "published": "2026-12-04T09:32:51+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Australian retailer Woolworths hit by major data breach",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNmtObmNTTGFWLWo5eERuY1RJS3VJT0RONlFWWm5UeE9ieFlLNzFYUzhVT25vVG9DVXBxRFpJT2ZSNC1yaEVuQlVhVnFHS2lmOEQzRHdhdVlmMkJNZzYzU1Q5MFBJaktMSEVJUUtzWHhDakxwRGZRbDMtdzBWRWp6N093?oc=5",
-     "source": "Latest news from Azerbaijan",
-     "published": "2026-12-04T09:07:31+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": [
-      "The Sun Malaysia"
-     ]
-    },
-    {
-     "title": "Chinese hackers target Taiwans major political parties",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLU1QZ3QxSmo1dWtRQkRJVEZTSm9oY1JEYWtleUJwWDlsSkF0dERkMFQxMjFEOGl0cjh5U0JQazVhVHhmYjRwVUNXOFJOMFRTZ3RYcmp0LUFQU0FYWmttb1p3bGdYNEt4dk5NTlhNdHMwcDVudmlqMXdTS0hZU1puQ280V3cteldlMl9zUnJCS0JDMkRVdzI3UVVNc9IBnwFBVV95cUxPR2ctOC1DanJQOC00cEVsSmxNbHRtQU5MZFh5aUpLeUU4eVAxTlVPc1BQM0QzbGVZRU9fbDVrVUg3NUV2ZTlDWGVXWWk4ei1sVjIwSnYtdzBjcmZPal9TRm5YVWV2OTlBX3NWaHdvWWloTncxVUs5VTVSM3FrY21DcG5vTlhOYWdqZXFtNEtqSDFNcnNNV0Jwd29XLVRqR0U?oc=5",
-     "source": "The Tribune",
-     "published": "2026-12-04T08:52:35+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Ransomware Attacks in Malaysia Double in 2026",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vN25XRFl6YXAwYkZPN2FabUZYaUNtOXFwM2c1WlZGandleGxlTVloU0cxcE5ad1A2amFqN0FFbE4xb3h4Y2tpM1lWUkRVQkVSTEVKUnRVckpPdXdLVGlhTDVZMGwyVk9ybUxHRWZLNA?oc=5",
-     "source": "www.techbarrista.com",
-     "published": "2026-12-04T07:00:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Ransomware",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Woolworths investigating mass cyberattack in Australia",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSVpuLWlIR2RDcXVMV1BTbnZjaUNFMlNEOWs4QURMOUhJYnZhdUdBNUVZa3VsV1EwNEF5WloxamNQdlB6RlpqWmFtYjV4MDBfc21JY3ZCT2gtcHZqM201RnQtM1BQYnZkSGFJUVQtRDlIUVA4ejRxb3JnNEZnakYzQjdFSWFkOEV0V3ZJa1JWcTBCeDk3WHhrNGZQODNQd9IBWkFVX3lxTFB2ZUNVX3hnUWZUUnZsWWJRWVpxaEY2SlRsd0JrMW1LMmFtUkVXZmE5bWFaTE5KU2xLdTFQODFlbUFmcUwya01HSFJJRU9vaXJnRG1yMUd2SENqZw?oc=5",
-     "source": "MLex",
-     "published": "2026-12-04T05:50:30+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Woolworths database of 14 million Australian shoppers hacked",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTVBicXprcUFCaWNnSnJoUGRiaU80QS1TOXgwdlVzRWxscFZpcEx0bTA3d1pmc0h6a0J5R0txSUI4SGlwdVBQRUtHWXdQeUducWR1RVBmaUpNeDFNOWZZR1h0dm10czlCSmlXanJ5NDBFZm1BMmpvSGlTTF9Md3R2dVN5eFZtUzNLVHFTV01KZ3VjUVN0d1NlVndaM3hCSFNrZHdHZ3I1aXBEUQ?oc=5",
-     "source": "The Straits Times",
-     "published": "2026-12-04T05:45:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNSHpzOWRkRXlxeTZFSzVVNU5QMXNQV1lfUGZhbVFaQ0JiYjdUcXRkZDFxeWozTXlqaHk1Qm9qczhEVllieDc1NkhqOGkydmI3MWpqVXRNYXRJd0plLWJfWGt2NTRuUWQyUkQyM2hJQVdUenN2dnB4eUpqUUNqY3hDLXRrNjhaMmlCY0FRVzlhdEdaS3p0T3owWGF2Vk9MMVZSZU5fX0JmUlJXSW81WHI0Q3hBa1MtUUFxY3BqUlFVVHFUR0xPRUtGcG9tLXRNN1pIbmhuRGw5cEM3akxnN0I4Z0FOVUFyNGlGZ01lOTdNVVNFZ09j0gH6AUFVX3lxTFBtbUVtZnFwSDNqSFR4cm93cmFoVFRsN0VNcEZsMkpjTEJHSl96ZndGLVd5bXZORDBaelhlOVpaMlk0WGJpLXhER29RbXBzeWhDNDhUQnBNLUo5dFo4Z3NvSXhJQmZBQ1F4OVVSVmtpU2FtNnE1VkJEWmhMQnBWVUJ1d09jeHctNnhPUkUtemVaQTVGODhqZ3k4aDNSakt2cFUtSXNRQXF0UXltUE9qZno2UUdlR19JYmlxazJQR0pyMlJndXZEdDNJSUFxRi1mdjZEUjFaRm5lOFZPdFI5RGgxejJaYnlNVTV5a01BakN6bXEyY1dwZWFGcHc?oc=5",
+     "source": "Livemint",
+     "published": "2026-12-04T11:11:05+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
      "tags": [],
-     "also": []
-    },
-    {
-     "title": "Thailand Confirms Cyberattack Targeting Prime Minister’s Office and Consular Data",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVnhILUl0Y2lUQ201Vi0tNjUwMS1lM3RGRmY1Snl2eFRZVmR3Y0JwaG03eXhsZDFCWFBQQUpteHBzbmhONTZ3SkNxNWptS0haQTczaVNEVk43QjdGLV9DdGtNYlpRRnFlYVI0bEJEU1A2V0RDOHZRcXlTZE15clZ3Q2N5QlFnRS1LRThseVVPNFBHUmw5d1RWOHNfaTFoaEhIT0dHWnNNc3YyUFNsX1hwZGxJOFlvVV9vN1l1TnhiMzVTOW50eXhmTUFuaw?oc=5",
-     "source": "Thailand Business News",
-     "published": "2026-12-04T03:46:09+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
      "also": []
     }
    ]
