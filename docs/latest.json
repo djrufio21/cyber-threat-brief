@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T01:46:32+00:00",
+ "generated": "2026-12-06T10:34:44+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -234,38 +234,102 @@
       "Exploited"
      ],
      "also": []
-    },
-    {
-     "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-     "source": "The Hacker News",
-     "published": "2026-12-05T05:55:22+00:00",
-     "date_only": false,
-     "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-     "source": "The Hacker News",
-     "published": "2026-12-05T05:51:09+00:00",
-     "date_only": false,
-     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities…",
-     "extra": "",
-     "tags": [
-      "Exploited"
-     ],
-     "also": []
     }
    ]
   },
   {
    "name": "APAC Watch",
-   "stories": []
+   "stories": [
+    {
+     "title": "Australian supermarket chain Woolworths says 14 million Australian customers’ data exposed in cyber breach",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ITnRNblFZS0RRNHRaOTVmUDdUUmxMOXE4SG5fdlhJRjFJMTZxWlV3aDJFTXdFWm9oUlROdnROeVhFWnJZU0tpTDZodElEb2I5eDVJaHVIUQ?oc=5",
+     "source": "Asia Insurance Post",
+     "published": "2026-12-06T08:43:29+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": [
+      "Daily Voice Of Asia"
+     ]
+    },
+    {
+     "title": "New Balance Japan Data Breach Exposes Up to 3.74 Million Customer Records",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVTJZVE4zd2gweVNkX1dmSHp6UzJIbjRBTF9zdTg4cUxseGZzbU9kbVlfaU80T09WUFdiSTlscy1QdU9jZ0RuWm05ekZYYWw2LXB1M2JRMFp0Z0Z4bTUyU2RaSDlfcDJSUmxxMVk4cVlVLXUtNzRfTW9uSTBkaEZIMFRUeTVEbUU?oc=5",
+     "source": "eSecurity Planet",
+     "published": "2026-12-06T06:51:45+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Japan Tennis Association Hit by Major Data Breach Affecting 6,000 Members",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQanktb3pjX2lhN3ZranE5OUF4T3JxVHlWY1l0RzV0VXFhakttYjM0LU5aSWlURHNCNWRtRUlobkhwbW5OdXhHcVVNVDRPWlVOODhlTVp6ZmxzZkF0aldxNDRTN1MyQ3g0ZE5aZjRDeXhkZFYtbEt6akdNa2c3MHl6MXZJLXBmWFRiVTl5Q2hPMUlZbi12MlFiUzFnelhjSHN5RGpOZHhpb29CMFB5b0E0ZzZQSlBkMHRaellyN1FCODBNczVOWjRReTdnbG5WSW5PTTBJZDFvSzAydw?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "published": "2026-12-06T05:41:20+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Japanese cinema chain to temporarily close after cybersecurity incident",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMlVhcGZVN1VjUGwyek1pUnRzWWxDTEpuWk42SHlzUmVRX2ZDZ29KbUdKdFJnNmRsR1g2TjNEd1BTLWVRT2s5YWtZUWdtUlZnZjRnWk5ITkVmTW9vYU82aVdreU90d0MtSVZ0ZnpuMVhJSDdmZlppLXh4ZGpKazNOZmI0U1pueEZJZnBqdkhOaFpQYmNIQ0d5MXlhc3BGQ0tCX2c1cUNpckZPbXMxTTByZllkTEo5NGZGbmIzSi1yMkhkTUhWMVFldURzbG0wSmc?oc=5",
+     "source": "The Star",
+     "published": "2026-12-06T02:19:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Data breaches via outsourced services surge in Japan",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNDN4LWJBeUZfSENSYTJEQ183Z1prVTQtamJPbjI1ZW9qTElQZ1dyTks0cHVJT1ctSFNsN1NBMER4cXlLSXVFeXVYdW81N2dyVGVCMktfRnV5Wi05d1NWYXN6aXJhVzVXcWx1ZHBMU0tQMG9SMXFyMk82NkdudGNlTzc3VGI5blVkY0JJUmFn?oc=5",
+     "source": "The Japan Times",
+     "published": "2026-12-06T01:32:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": [
+      "jiji press"
+     ]
+    },
+    {
+     "title": "How a Japanese artist fooled hackers by setting ‘AI trap’ of fake website and what it means for people’s",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOajZwQXpOaF9GY1JCUS1tR00xTU4yaXBpNkZGMFVMTGJhNU1PdzdOd3RlSlVTVk52VW1QbUhicHBUY1o5V2Y5bWtlNFM2U3dUTVczbklUMm8wTm9uNXZxaWZ0SEE3RjFEWTV6a1VKbGtkb2xPT1dVcktxd0xGZHloRGhPQnBLa2NMX2dwSnZQanBLWFRMYTZtXy1tTkhXbHpSWkJZQ2RneWNpa2tpSkRsb2VKOUQ0bGtrajBiSXhYb1c3WjR1R0xIb0NNdHpqSko4cXM5TW5qRzNaZzZfWW42ejkwMWl0VE5taGg3OGJxVnVYaV9udUJLT3hpR0tOdm5ZOXZ0eXpieG5YQnBBZElkX01LYnZPa0FCY3loYWRoenU3MzjSAagCQVVfeXFMTWpYSEgwWHJXY1lWMTZVV0dCLTZRMVhSSDc3LTJoOElCems1UU9PZTJhZ05FSzNOajdQLXBuYXZ2QUhTX0RRSjd4aUxUUktmZE5uWlhKV3FPVE5KdHVMTFA0TlpHSTBvUExSN2ZKZEZESlNzZnpqWEJpaTFPdE4xNTdxZUxxRHl3WDNFTXVHVU9GTVFDMEZMVHFIeTdRbVUzMnVSTUJSVmdXRjZwaFVOS0tjT2ZPLTdacHB5N2pvUnVDeXpWYkVtSlMwZWh2WGRFaG5DUlNpaUZPeDR3ZWhlMERIbjNQandScTU5dFJaN2t6WHNFVm01UWt2Zk5EMWQxQmlWSWlTMjNITXh2LUcxWWN5OEpIeVlWYXlJXy1uaXg3UkJzU0xEbHM?oc=5",
+     "source": "The Times of India",
+     "published": "2026-12-05T10:54:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": []
+    }
+   ]
   },
   {
    "name": "Threat Research",
@@ -493,18 +557,6 @@
      "link": "https://www.hkcert.org/security-bulletin/synology-products-multiple-vulnerabilities_20261204",
      "source": "HKCERT",
      "published": "2026-12-04T03:00:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "IBM WebSphere Products Multiple Vulnerabilities",
-     "subtitle": "",
-     "link": "https://www.hkcert.org/security-bulletin/ibm-websphere-products-multiple-vulnerabilities_20261203",
-     "source": "HKCERT",
-     "published": "2026-12-03T03:00:00+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
