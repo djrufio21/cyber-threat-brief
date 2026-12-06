@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T10:34:44+00:00",
+ "generated": "2026-12-06T19:23:28+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -112,6 +112,48 @@
    "name": "Breaking Threats",
    "stories": [
     {
+     "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+     "source": "BleepingComputer",
+     "published": "2026-12-06T18:36:49+00:00",
+     "date_only": false,
+     "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
+     "title": "FBI urges automated defenses against AI-powered cyberattacks",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+     "source": "BleepingComputer",
+     "published": "2026-12-06T17:23:14+00:00",
+     "date_only": false,
+     "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these…",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": []
+    },
+    {
+     "title": "Monash IVF data breach exposes fertility, patient data",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+     "source": "BleepingComputer",
+     "published": "2026-12-06T15:13:25+00:00",
+     "date_only": false,
+     "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
      "title": "Mixpanel discloses new security breach impacting customers",
      "subtitle": "",
      "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
@@ -134,105 +176,7 @@
      "date_only": false,
      "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
      "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": [
-      "The Hacker News"
-     ]
-    },
-    {
-     "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
-     "source": "SecurityWeek",
-     "published": "2026-12-05T18:48:22+00:00",
-     "date_only": false,
-     "summary": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-     "source": "The Hacker News",
-     "published": "2026-12-05T17:28:53+00:00",
-     "date_only": false,
-     "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The…",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "GL.iNet admits using reverse shells on routers during breach response",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-     "source": "BleepingComputer",
-     "published": "2026-12-05T15:05:15+00:00",
-     "date_only": false,
-     "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": []
-    },
-    {
-     "title": "CTM360: Fake Google Play and App Store pages push casino scams",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-     "source": "BleepingComputer",
-     "published": "2026-12-05T14:10:19+00:00",
-     "date_only": false,
-     "summary": "[...]",
-     "extra": "",
      "tags": [],
-     "also": []
-    },
-    {
-     "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-     "source": "The Hacker News",
-     "published": "2026-12-05T11:17:01+00:00",
-     "date_only": false,
-     "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "The State of Cybersecurity in the Age of AI",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-     "source": "The Hacker News",
-     "published": "2026-12-05T11:16:48+00:00",
-     "date_only": false,
-     "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack…",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-     "source": "The Hacker News",
-     "published": "2026-12-05T11:04:59+00:00",
-     "date_only": false,
-     "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026…",
-     "extra": "",
-     "tags": [
-      "Exploited"
-     ],
      "also": []
     }
    ]
@@ -241,20 +185,60 @@
    "name": "APAC Watch",
    "stories": [
     {
-     "title": "Australian supermarket chain Woolworths says 14 million Australian customers’ data exposed in cyber breach",
+     "title": "16-year-old held for selling malicious APKs to hackers in India, abroad",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ITnRNblFZS0RRNHRaOTVmUDdUUmxMOXE4SG5fdlhJRjFJMTZxWlV3aDJFTXdFWm9oUlROdnROeVhFWnJZU0tpTDZodElEb2I5eDVJaHVIUQ?oc=5",
-     "source": "Asia Insurance Post",
-     "published": "2026-12-06T08:43:29+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNWZONjRqenRBNVRuSWYtOXpPdEVvQWZvSUtESGpTZ3ZwaENJQm9VdW83NWdFc213VFo4S3dBTEtUNW5oa1dybDk2ektDSV9FaHdGdXVaZktfUFRBcm1zcGhqWmZYNVdZaWxhYWhkWnVJYXpSOEY1SUZxbFRTZlp4SnR1aXl0Zk03a3hwWnVyQ1pIZDRCeWJFc0xwQjZlb294ODhqWURPNlBmX2x5MlNDNTFLcFhhWkltT3hmTk1CM0Z1QmhqVDJadm1aZmN4by1jaWNfNEZMUlN5TjZaUTZr0gHkAUFVX3lxTE9QdVZTQzZpa29CY3AzZXdQSXgyTW9keks5S0s2aGtaVnhvWEhSeFl0MXE1UWpkVUE4dy1STVRqNlItZ3NIRG43WGdvZGhvTzZPcV81RVRwZnRwOWpPOUs2S3EzN3BMWk13NXFWZ2NFUmdkM0MyX2trWXNWZERNLXlOdzlKUFNDYlVVVF9YeXV1YVJ0eGpwVWt2d0hKUVpDVDNRalhVaTgwR0pmalRHcTdsZWJOdG1iaGlPeUpybGRGTm9LYlpJVEJuOFprQ2JsdWt2UmRvSmpnd1FGNjM1Ykw1eEI1Yg?oc=5",
+     "source": "The Times of India",
+     "published": "2026-12-06T16:14:00+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
      "tags": [
-      "Breach"
+      "APAC"
      ],
-     "also": [
-      "Daily Voice Of Asia"
-     ]
+     "also": []
+    },
+    {
+     "title": "Khawaja Asif blames India for Reko Diq attack",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPemk0M3VIZ1lHYTR4WmdrV0xLdkhhb1gtZUFQVlBmeTdGU25pakk0WjR5QTRqQnBMTHJ1blpnajl4ZUhPT05aanhzZTFGT2dHTkdkQkhWMTZGWDRyZGJDMHlwaW52dl9zcEFCaVF5eTVyZU1mMjJRUEY3YTctQS1uQkRFRE45ZGFKanZB0gFTQVVfeXFMUEJ2QXgtUjNJbVc4YUNvQlpSMWhxeFBvbzQ3cmYtekgzWEVxNV9ySFBBZS1xYmVFdkZhWU8tcjFOakJxVmEwMTNjenBhWnQ2QjVWRVU?oc=5",
+     "source": "Aaj English TV",
+     "published": "2026-12-06T11:25:35+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Battery maker LG Energy Solution shuts down IT systems after cyberattack — Korea Herald",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOFJjakJwenhiSkNoOG14YU5QNE5rNUNYejhfOHRicXp1OFlnd1ZFUzhoUzVzQ0VsaHg3a2hzbXlnamlpVHBnbkRFVXNFOVM5YWZHTVJmU0NBRDVnMTk5ZW96Q0F5cHczRk44SE5IUVdEY2ljcTFQTmNaWWVyOHRnQmlnRFNjYVBaQXg4azNuQ2VpNDlzY0R3NWhOSWNmWkVmWjVJdlUxdnFrWGZIVkF5VkVvV0dfMnFpTFdGSGI3NnNUOUZaS2NN?oc=5",
+     "source": "UA.NEWS",
+     "published": "2026-12-06T10:43:21+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "North Korea’s army of world-class hackers is secret weapon that took down Binance",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB2Zmpud2E1T0JHZnRmenZTTnJTdUNEcmdfcTBvYS1DdTJsbERpYVdIMzZxb0NLcHRpcE9hc09yNGxENUJPb00yQkhOeWp4NURJOHNnV200OVkycjZrVUE?oc=5",
+     "source": "朝日新聞",
+     "published": "2026-12-06T09:11:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
     },
     {
      "title": "New Balance Japan Data Breach Exposes Up to 3.74 Million Customer Records",
@@ -274,9 +258,9 @@
     {
      "title": "Japan Tennis Association Hit by Major Data Breach Affecting 6,000 Members",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQanktb3pjX2lhN3ZranE5OUF4T3JxVHlWY1l0RzV0VXFhakttYjM0LU5aSWlURHNCNWRtRUlobkhwbW5OdXhHcVVNVDRPWlVOODhlTVp6ZmxzZkF0aldxNDRTN1MyQ3g0ZE5aZjRDeXhkZFYtbEt6akdNa2c3MHl6MXZJLXBmWFRiVTl5Q2hPMUlZbi12MlFiUzFnelhjSHN5RGpOZHhpb29CMFB5b0E0ZzZQSlBkMHRaellyN1FCODBNczVOWjRReTdnbG5WSW5PTTBJZDFvSzAydw?oc=5",
-     "source": "NewsBreak: Local News & Alerts",
-     "published": "2026-12-06T05:41:20+00:00",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSWNOR0JMWTNtMjZ3bjdEVGxsWTRJckk4YVItLV9XWFZFUkRBaWg5UmZucU5aX3cyZUpia2I0VUZFZzk2dEc2MUV6dXhCSjNRcnVaQ0VzalgxTVVvNkdodGdSYV90bklSZVljUTQ2UDhUb1RnaDk4SmNZUXRHb3dtSTFqZWk2TlowSmlXbThxcVlHcGQ3ZTdQa1lVT2ZYandLN3I2clAzZ19JSGFyei1ZVS1faGEybXBnME15OG1HVFJYdTBqd3c?oc=5",
+     "source": "EssentiallySports",
+     "published": "2026-12-06T04:44:00+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -316,17 +300,15 @@
      ]
     },
     {
-     "title": "How a Japanese artist fooled hackers by setting ‘AI trap’ of fake website and what it means for people’s",
+     "title": "Woolworths hack exposes data of 14 million Australian shoppers",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOajZwQXpOaF9GY1JCUS1tR00xTU4yaXBpNkZGMFVMTGJhNU1PdzdOd3RlSlVTVk52VW1QbUhicHBUY1o5V2Y5bWtlNFM2U3dUTVczbklUMm8wTm9uNXZxaWZ0SEE3RjFEWTV6a1VKbGtkb2xPT1dVcktxd0xGZHloRGhPQnBLa2NMX2dwSnZQanBLWFRMYTZtXy1tTkhXbHpSWkJZQ2RneWNpa2tpSkRsb2VKOUQ0bGtrajBiSXhYb1c3WjR1R0xIb0NNdHpqSko4cXM5TW5qRzNaZzZfWW42ejkwMWl0VE5taGg3OGJxVnVYaV9udUJLT3hpR0tOdm5ZOXZ0eXpieG5YQnBBZElkX01LYnZPa0FCY3loYWRoenU3MzjSAagCQVVfeXFMTWpYSEgwWHJXY1lWMTZVV0dCLTZRMVhSSDc3LTJoOElCems1UU9PZTJhZ05FSzNOajdQLXBuYXZ2QUhTX0RRSjd4aUxUUktmZE5uWlhKV3FPVE5KdHVMTFA0TlpHSTBvUExSN2ZKZEZESlNzZnpqWEJpaTFPdE4xNTdxZUxxRHl3WDNFTXVHVU9GTVFDMEZMVHFIeTdRbVUzMnVSTUJSVmdXRjZwaFVOS0tjT2ZPLTdacHB5N2pvUnVDeXpWYkVtSlMwZWh2WGRFaG5DUlNpaUZPeDR3ZWhlMERIbjNQandScTU5dFJaN2t6WHNFVm01UWt2Zk5EMWQxQmlWSWlTMjNITXh2LUcxWWN5OEpIeVlWYXlJXy1uaXg3UkJzU0xEbHM?oc=5",
-     "source": "The Times of India",
-     "published": "2026-12-05T10:54:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbi1Ib0k0dnE4dmZuTm9xVnBHaXhuMUpYUDlSeldJX01tRTdoTUlhSFVKenJzT2g4RVMxejlHMUJvWmRXQ3FjU0pPS19aSnh3WmJBdjhJQ1hDQTNkcGZ4ZDBkZEtTQnd3NmZlUXNyOU56U2pCZmJxQlRNQXM0VDNXUmpNN1JTNFd3N1RYT0hfX3BFNW9XWW5IaGl0TEk?oc=5",
+     "source": "Daily Voice Of Asia",
+     "published": "2026-12-05T22:58:58+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
-     "tags": [
-      "AI"
-     ],
+     "tags": [],
      "also": []
     }
    ]
