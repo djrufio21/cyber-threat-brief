@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T19:23:55+00:00",
+ "generated": "2026-12-06T01:46:32+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -112,6 +112,36 @@
    "name": "Breaking Threats",
    "stories": [
     {
+     "title": "Mixpanel discloses new security breach impacting customers",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+     "source": "BleepingComputer",
+     "published": "2026-12-05T20:33:30+00:00",
+     "date_only": false,
+     "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
+     "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+     "source": "BleepingComputer",
+     "published": "2026-12-05T19:29:11+00:00",
+     "date_only": false,
+     "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": [
+      "The Hacker News"
+     ]
+    },
+    {
      "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
      "subtitle": "",
      "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
@@ -119,20 +149,6 @@
      "published": "2026-12-05T18:48:22+00:00",
      "date_only": false,
      "summary": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-     "source": "The Hacker News",
-     "published": "2026-12-05T18:12:30+00:00",
-     "date_only": false,
-     "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in…",
      "extra": "",
      "tags": [
       "AI"
@@ -244,123 +260,12 @@
       "Exploited"
      ],
      "also": []
-    },
-    {
-     "title": "G.SKILL website hacked to distribute malware in software downloads",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-     "source": "BleepingComputer",
-     "published": "2026-12-04T21:56:42+00:00",
-     "date_only": false,
-     "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
-     "subtitle": "",
-     "link": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
-     "source": "The Record",
-     "published": "2026-12-04T21:00:00+00:00",
-     "date_only": false,
-     "summary": "The ABA said its website has been subject to 'a high volume of AI-powered malicious activity\" since November 24, and has no time frame for restoration.",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
-     "subtitle": "",
-     "link": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
-     "source": "Dark Reading",
-     "published": "2026-12-04T20:39:25+00:00",
-     "date_only": false,
-     "summary": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.",
-     "extra": "",
-     "tags": [],
-     "also": []
     }
    ]
   },
   {
    "name": "APAC Watch",
-   "stories": [
-    {
-     "title": "How a Japanese artist fooled hackers by setting ‘AI trap’ of fake website and what it means for people’s",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOajZwQXpOaF9GY1JCUS1tR00xTU4yaXBpNkZGMFVMTGJhNU1PdzdOd3RlSlVTVk52VW1QbUhicHBUY1o5V2Y5bWtlNFM2U3dUTVczbklUMm8wTm9uNXZxaWZ0SEE3RjFEWTV6a1VKbGtkb2xPT1dVcktxd0xGZHloRGhPQnBLa2NMX2dwSnZQanBLWFRMYTZtXy1tTkhXbHpSWkJZQ2RneWNpa2tpSkRsb2VKOUQ0bGtrajBiSXhYb1c3WjR1R0xIb0NNdHpqSko4cXM5TW5qRzNaZzZfWW42ejkwMWl0VE5taGg3OGJxVnVYaV9udUJLT3hpR0tOdm5ZOXZ0eXpieG5YQnBBZElkX01LYnZPa0FCY3loYWRoenU3MzjSAagCQVVfeXFMTWpYSEgwWHJXY1lWMTZVV0dCLTZRMVhSSDc3LTJoOElCems1UU9PZTJhZ05FSzNOajdQLXBuYXZ2QUhTX0RRSjd4aUxUUktmZE5uWlhKV3FPVE5KdHVMTFA0TlpHSTBvUExSN2ZKZEZESlNzZnpqWEJpaTFPdE4xNTdxZUxxRHl3WDNFTXVHVU9GTVFDMEZMVHFIeTdRbVUzMnVSTUJSVmdXRjZwaFVOS0tjT2ZPLTdacHB5N2pvUnVDeXpWYkVtSlMwZWh2WGRFaG5DUlNpaUZPeDR3ZWhlMERIbjNQandScTU5dFJaN2t6WHNFVm01UWt2Zk5EMWQxQmlWSWlTMjNITXh2LUcxWWN5OEpIeVlWYXlJXy1uaXg3UkJzU0xEbHM?oc=5",
-     "source": "The Times of India",
-     "published": "2026-12-05T10:54:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "South Korea's 11Street Reports Data Breach Affecting 7,485 Sellers and Customers",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hNDJUZnh2bElXa1pHeXJna21EWThGZFNpcUNmMmFCMDJfMnlvSVRWUzgxSVlfTmVmSG5KcTJILWd6Q3ZjTlZ5d1NtQ18wTnNXb2xOWlY3YlVCZkVzYW1tOXdWeGFKSjRVakxMV3B6eDBTSEpDOFE?oc=5",
-     "source": "BigGo Finance",
-     "published": "2026-12-05T09:55:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Australia’s Monash IVF Hit by Cyberattack, Sensitive Patient Data Exposed",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lWXVtRDhESW14OHVPbDdCblNxT0lZZm9UTDJIZFYtMWFJSTVTdlRIanJfTWxiVGpDVW1jb3o0YWNmaTUza2UtTm1LV1llRXVsWmt0clZqQmtpelJ3ZW9DUnBLN2ItTzFPdHc3OFdR?oc=5",
-     "source": "The 420.in",
-     "published": "2026-12-05T03:42:41+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Op-Ed: Major retail hack of Woolworths in Australia: Are hackers going for the big money markets?",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUGRfdEtLcnhSYUt3cFhOOW1rLXNRb0lPNXFkUGVnS0FPdDZXaXhhZG9mUkFLbm1LRHo1dkswdlpMazRITmVmcFdQcTZaNnlwZHg3RW1Kb1kweVVNZDBMV2xaejktdDQwazRlR0pfRHBmcUNFYkxIcFpHYkVYZVkzQ2lOeVg2NU1rTjAwMjZzY0tROU5mTXZKa2tDMUJ3WjBEVjhyUnRiMTdkVWNVNE9GUEg5SlMxVEotT0M2YVpHQVRkbG55VTJTVzR3?oc=5",
-     "source": "Digital Journal",
-     "published": "2026-12-05T00:22:40+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Woolworths New Zealand customers unaffected by ‘Australia’s largest data breach’",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZ2VzUEx2a0lVQXV4MFk3TXdTQ2U5U0s5SS1XbTg0OHhfMXpLWkFYSHQ2Nm5IanU3NjMwS2pscjRaNzZhcEk5UkYyVy00ZFdJcU1WcWRNS2ZTdVRjSnpaaF9JcXFpRmpGSHYzamtXTnZTMTNDQ2FxcUItSDl4ZmNrMUNBakFyS2xsbEZyRjRoWkFHc2ZfVldEbHpMME5feDVycUJ3bEdTT0xUd2ZoSHE1SnowV3dCQWcwa19XUHEzREoyWGRzQlcxTVBWWHNCeXZVeFBlV1ZTb2w?oc=5",
-     "source": "NZ Herald",
-     "published": "2026-12-04T22:13:34+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    }
-   ]
+   "stories": []
   },
   {
    "name": "Threat Research",
