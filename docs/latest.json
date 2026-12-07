@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:23:28+00:00",
+ "generated": "2026-12-07T01:56:07+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -112,6 +112,35 @@
    "name": "Breaking Threats",
    "stories": [
     {
+     "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+     "source": "BleepingComputer",
+     "published": "2026-12-06T21:27:55+00:00",
+     "date_only": false,
+     "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": []
+    },
+    {
+     "title": "Liberty Mutual investigates data breach after hackers email customers",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+     "source": "BleepingComputer",
+     "published": "2026-12-06T21:01:30+00:00",
+     "date_only": false,
+     "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+     "extra": "",
+     "tags": [
+      "Ransomware",
+      "Breach"
+     ],
+     "also": []
+    },
+    {
      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
      "subtitle": "",
      "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
@@ -152,15 +181,34 @@
       "Breach"
      ],
      "also": []
+    }
+   ]
+  },
+  {
+   "name": "APAC Watch",
+   "stories": [
+    {
+     "title": "Australia's Woolworths says customer data sample published online after cyber attack",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZzRhZ1BSX2NxWU5kc0I0dGt1Q3h1SE5ERWppaVRBNjIxUzdlcXdKcEFETy02am5PNXpGT3dvckJTZDF3N3hsSXo4elZERko4OHlUeGNnZFNraXI1b21pNnh3M2xTbnhwdlo1blZJRHR2OU9wQXdvTnNoVTBXZ0lDV1NJWFdkV0tIbEpFZVQxbU5hcko5dTYxYUliUFUxcm1UV1R5ZlF3dzQ2Q0J3dm9NbEhMTFlhQXkzalZZbHUxSW5Jd2hMWHFNWDBreGgya3pm?oc=5",
+     "source": "StreetInsider",
+     "published": "2026-12-07T01:48:14+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
     },
     {
-     "title": "Mixpanel discloses new security breach impacting customers",
+     "title": "Millions of Woolworths customers' private details listed for sale in 'worst' Australian data breach",
      "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-     "source": "BleepingComputer",
-     "published": "2026-12-05T20:33:30+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSjBwSkZzYVUyMW50b0tLZlVCUHpGU1lYdkx2c3lST3NGN0Z3MWZMS1VTakJZOS1CMktqNWIyNlFqOVlRcHBMNFlzZjlsZmFHVVJwSGlST18xOUZYTjV3Wk5DWkJadFR1bTVjQnpDWi1jSGVBRGVSZnpwVzByUGVlYWxMNk9pdXQwaG1VVlFhZ0ZyU2E1SUx0YjA3MVF4Qmh5LWtJOHFuRTNjZDlhdXZFZThoMkJmcDl6QnpsOU1YanB4NlNINEc4UXpaUm9yNk4zZll3?oc=5",
+     "source": "Yahoo News Australia",
+     "published": "2026-12-07T01:32:00+00:00",
      "date_only": false,
-     "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+     "summary": "",
      "extra": "",
      "tags": [
       "Breach"
@@ -168,22 +216,33 @@
      "also": []
     },
     {
-     "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+     "title": "Daiichi Life becomes Japan's first insurer to tap Anthropic's Mythos for cyber defence",
      "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-     "source": "BleepingComputer",
-     "published": "2026-12-05T19:29:11+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOR25TMzNLdzRXWkI2TDRtQW1TWmxDQ0x5T0UxYzZGT0NiQmREVVVkZ1pvSk1iRk43YnZHT28wdElhY2VrSFFGc25XNVRqVUZBdzZQRzMwTkROTGdWNEs1VTM2cEp0Nk9YcGdJdGxQcUdHanJXUmx0SXloVDJqdWt1ZnJaUDBRZUxmV1B0RlpIVTBuWDNzSjFwOVdycmFMeHEtSHVpSDkwRG9DMHV5bnZiV09lT01udEdjY1Y3V0NpWEFicEg0b1IwdGtIS3drVmh3dmdRblI5RHlDdVNKeFFkWl8weC1wU2lLR2tfWGVqdHA5ZUpBZGtJRzluZHdFZGM?oc=5",
+     "source": "Asia Insurance Review",
+     "published": "2026-12-07T00:02:16+00:00",
      "date_only": false,
-     "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+     "summary": "",
      "extra": "",
-     "tags": [],
+     "tags": [
+      "APAC"
+     ],
      "also": []
-    }
-   ]
-  },
-  {
-   "name": "APAC Watch",
-   "stories": [
+    },
+    {
+     "title": "Japan Cyberattack GMO",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVUVSUzNtWm1MX05qVW9QX0VUMjdJdHBkNjhMOHVRb09qbGVUVS1UQktOT2NDVlM2Y3ViT1JnVEJrNFUwRW9fX2ViVGxaLTRvNWdBQ2FPSDFGMGtTbFBWZjQwc21QX2dUNlZURGdlRzVnXzdidlhIUUNmR1psZ1BnT194N0laX0J5UmVv?oc=5",
+     "source": "Washington Times",
+     "published": "2026-12-06T22:15:36+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
     {
      "title": "16-year-old held for selling malicious APKs to hackers in India, abroad",
      "subtitle": "",
@@ -208,6 +267,21 @@
      "summary": "",
      "extra": "",
      "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Data breaches via outsourced services surge in Japan",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQanYwMUEzV043UkdpMWowUXpBMWkzUnhVNVR0VVFuLVM0c2M2bHh3MTNxaVVMTGpOQk91NF96UDgwREVESFo5aVN3N096UWF6eUdfejd5QngtU1cxMVhyMDNfemVFV1hRX0Y3NHN0M2ljekh4emhTNGR3a2lUT2dwdC1pbG9xUUY1cV9tdUx6U3EzZi1tc2ZHclZCaW5JQQ?oc=5",
+     "source": "Tuoi Tre News | The News Gateway to Vietnam",
+     "published": "2026-12-06T11:06:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
       "APAC"
      ],
      "also": []
@@ -276,35 +350,6 @@
      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMlVhcGZVN1VjUGwyek1pUnRzWWxDTEpuWk42SHlzUmVRX2ZDZ29KbUdKdFJnNmRsR1g2TjNEd1BTLWVRT2s5YWtZUWdtUlZnZjRnWk5ITkVmTW9vYU82aVdreU90d0MtSVZ0ZnpuMVhJSDdmZlppLXh4ZGpKazNOZmI0U1pueEZJZnBqdkhOaFpQYmNIQ0d5MXlhc3BGQ0tCX2c1cUNpckZPbXMxTTByZllkTEo5NGZGbmIzSi1yMkhkTUhWMVFldURzbG0wSmc?oc=5",
      "source": "The Star",
      "published": "2026-12-06T02:19:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Data breaches via outsourced services surge in Japan",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNDN4LWJBeUZfSENSYTJEQ183Z1prVTQtamJPbjI1ZW9qTElQZ1dyTks0cHVJT1ctSFNsN1NBMER4cXlLSXVFeXVYdW81N2dyVGVCMktfRnV5Wi05d1NWYXN6aXJhVzVXcWx1ZHBMU0tQMG9SMXFyMk82NkdudGNlTzc3VGI5blVkY0JJUmFn?oc=5",
-     "source": "The Japan Times",
-     "published": "2026-12-06T01:32:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": [
-      "jiji press"
-     ]
-    },
-    {
-     "title": "Woolworths hack exposes data of 14 million Australian shoppers",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbi1Ib0k0dnE4dmZuTm9xVnBHaXhuMUpYUDlSeldJX01tRTdoTUlhSFVKenJzT2g4RVMxejlHMUJvWmRXQ3FjU0pPS19aSnh3WmJBdjhJQ1hDQTNkcGZ4ZDBkZEtTQnd3NmZlUXNyOU56U2pCZmJxQlRNQXM0VDNXUmpNN1JTNFd3N1RYT0hfX3BFNW9XWW5IaGl0TEk?oc=5",
-     "source": "Daily Voice Of Asia",
-     "published": "2026-12-05T22:58:58+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
