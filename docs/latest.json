@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T11:46:07+00:00",
+ "generated": "2026-12-08T02:19:11+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -71,40 +71,6 @@
      "product": "Acronis Backup",
      "cve": "CVE-2026-87887",
      "also": []
-    },
-    {
-     "title": "CVE-2026-125160: TYPO3 TYPO3 CMS",
-     "subtitle": "TYPO3 CMS Information Disclosure Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
-     "source": "CISA KEV",
-     "published": "2026-11-30T00:00:00+00:00",
-     "date_only": true,
-     "summary": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files…",
-     "extra": "US federal patch deadline 14 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "TYPO3",
-     "product": "TYPO3 CMS",
-     "cve": "CVE-2026-125160",
-     "also": []
-    },
-    {
-     "title": "CVE-2026-61500: Rejetto HTTP File Server (HFS)",
-     "subtitle": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
-     "source": "CISA KEV",
-     "published": "2026-11-30T00:00:00+00:00",
-     "date_only": true,
-     "summary": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login…",
-     "extra": "US federal patch deadline 3 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "Rejetto",
-     "product": "HTTP File Server (HFS)",
-     "cve": "CVE-2026-61500",
-     "also": []
     }
    ]
   },
@@ -112,51 +78,13 @@
    "name": "Breaking Threats",
    "stories": [
     {
-     "title": "NRG Energy discloses data breach exposing customer information",
+     "title": "AARP takes systems offline over AI-related security concerns",
      "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+     "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
      "source": "BleepingComputer",
-     "published": "2026-12-07T11:18:27+00:00",
+     "published": "2026-12-08T01:25:53+00:00",
      "date_only": false,
-     "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": []
-    },
-    {
-     "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
-     "source": "SecurityWeek",
-     "published": "2026-12-07T11:03:36+00:00",
-     "date_only": false,
-     "summary": "Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges. The post CISA Adds Exploited Azure API Management Vulnerability to KEV appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
-     "source": "SecurityWeek",
-     "published": "2026-12-07T10:49:47+00:00",
-     "date_only": false,
-     "summary": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server. The post Critical PingIDM Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
-     "source": "SecurityWeek",
-     "published": "2026-12-07T09:35:00+00:00",
-     "date_only": false,
-     "summary": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256. The post OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 appeared first on…",
+     "summary": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
      "extra": "",
      "tags": [
       "AI"
@@ -164,87 +92,257 @@
      "also": []
     },
     {
-     "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+     "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
      "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
-     "source": "BleepingComputer",
-     "published": "2026-12-07T09:34:17+00:00",
+     "link": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+     "source": "Dark Reading",
+     "published": "2026-12-07T22:53:21+00:00",
      "date_only": false,
-     "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+     "summary": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.",
      "extra": "",
-     "tags": [
-      "Exploited"
-     ],
-     "also": []
-    },
-    {
-     "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-     "source": "BleepingComputer",
-     "published": "2026-12-07T08:30:41+00:00",
-     "date_only": false,
-     "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
-     "extra": "",
-     "tags": [
-      "Zero-day"
-     ],
+     "tags": [],
      "also": [
       "SecurityWeek"
      ]
     },
     {
-     "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+     "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
      "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-     "source": "The Hacker News",
-     "published": "2026-12-07T08:28:10+00:00",
+     "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+     "source": "BleepingComputer",
+     "published": "2026-12-07T22:32:02+00:00",
      "date_only": false,
-     "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson)…",
+     "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+     "source": "BleepingComputer",
+     "published": "2026-12-07T22:15:18+00:00",
+     "date_only": false,
+     "summary": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
      "extra": "",
      "tags": [
-      "Nation-state",
+      "Breach",
+      "AI",
+      "APAC"
+     ],
+     "also": [
+      "CyberSecurityNews"
+     ]
+    },
+    {
+     "title": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
+     "subtitle": "",
+     "link": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
+     "source": "Dark Reading",
+     "published": "2026-12-07T21:35:47+00:00",
+     "date_only": false,
+     "summary": "A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks.",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts",
+     "subtitle": "",
+     "link": "https://therecord.media/australia-under-16-social-media-ban-meta",
+     "source": "The Record",
+     "published": "2026-12-07T20:44:00+00:00",
+     "date_only": false,
+     "summary": "A year into Australia's trailblazing ban of social media usage by children under 16, Meta says it's blocked more than a million accounts.",
+     "extra": "",
+     "tags": [
       "APAC"
      ],
      "also": []
     },
     {
-     "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+     "title": "LG Energy Solution cyberattack disrupts global production",
      "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-     "source": "The Hacker News",
-     "published": "2026-12-07T06:16:21+00:00",
+     "link": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+     "source": "BleepingComputer",
+     "published": "2026-12-07T20:30:40+00:00",
      "date_only": false,
-     "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the…",
+     "summary": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
      "extra": "",
      "tags": [
-      "Exploited",
+      "APAC"
+     ],
+     "also": [
+      "The Record",
+      "Anadolu Ajansı",
+      "WTOP News",
+      "A News",
+      "KIRO 7 News Seattle",
+      "Action News Jax",
+      "cedarnews.net",
+      "TRT World",
+      "Khaleej Times",
+      "WSOC TV",
+      "The Independent"
+     ]
+    },
+    {
+     "title": "HashiCorp GitHub breach exposes keys used to publish software",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+     "source": "BleepingComputer",
+     "published": "2026-12-07T18:25:28+00:00",
+     "date_only": false,
+     "summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
+     "title": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk",
+     "subtitle": "",
+     "link": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
+     "source": "Dark Reading",
+     "published": "2026-12-07T18:20:28+00:00",
+     "date_only": false,
+     "summary": "Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead.",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+     "source": "The Hacker News",
+     "published": "2026-12-07T17:50:04+00:00",
+     "date_only": false,
+     "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter…",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "AI"
+     ],
+     "also": []
+    },
+    {
+     "title": "UN Refugee Agency says 660,000 impacted by data breach",
+     "subtitle": "",
+     "link": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
+     "source": "The Record",
+     "published": "2026-12-07T16:22:00+00:00",
+     "date_only": false,
+     "summary": "A UNHCR spokesperson told Recorded Future News that the data includes “names, email, employment and other personal details and, for some people, information about their health and the care they received.”",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
+     "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+     "source": "The Hacker News",
+     "published": "2026-12-07T16:12:42+00:00",
+     "date_only": false,
+     "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All…",
+     "extra": "",
+     "tags": [
+      "Zero-day",
+      "AI"
+     ],
+     "also": []
+    },
+    {
+     "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+     "subtitle": "",
+     "link": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
+     "source": "Dark Reading",
+     "published": "2026-12-07T15:55:18+00:00",
+     "date_only": false,
+     "summary": "An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.",
+     "extra": "",
+     "tags": [
       "Zero-day"
      ],
      "also": []
     },
     {
-     "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+     "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
      "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+     "link": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+     "source": "BleepingComputer",
+     "published": "2026-12-07T15:00:10+00:00",
+     "date_only": false,
+     "summary": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how compromised gaming PCs…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "DoorDash hack allegedly exposed 274 million email addresses",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+     "source": "BleepingComputer",
+     "published": "2026-12-07T14:51:42+00:00",
+     "date_only": false,
+     "summary": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
+     "title": "Greece takes tax portal offline amid investigation into cyberattack",
+     "subtitle": "",
+     "link": "https://therecord.media/greece-tax-portal-myaade-disruption",
+     "source": "The Record",
+     "published": "2026-12-07T14:32:00+00:00",
+     "date_only": false,
+     "summary": "Greece’s online tax portal, myAADE, was temporarily taken offline for nearly three hours on Saturday. Officials have so far found no evidence that citizens’ personal data was leaked.",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
+     "title": "Reddit agrees to nearly $19 million fine over alleged UK online child safety violations",
+     "subtitle": "",
+     "link": "https://therecord.media/reddit-online-safety-uk-fine",
+     "source": "The Record",
+     "published": "2026-12-07T14:30:00+00:00",
+     "date_only": false,
+     "summary": "The social media platform Reddit has agreed to abandon its appeal to overturn a nearly $19 million fine from the U.K.’s data protection regulator for allegedly failing to protect children from harm.",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
+     "subtitle": "",
+     "link": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
+     "source": "SecurityWeek",
+     "published": "2026-12-07T14:26:42+00:00",
+     "date_only": false,
+     "summary": "The company will expand its engineering and deployment teams to reach more finance and national security organizations in the US. The post Method Security Hits $1.4 Billion Valuation With $140 Million Series B appeared first on…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
      "source": "The Hacker News",
-     "published": "2026-12-07T05:42:14+00:00",
+     "published": "2026-12-07T13:44:30+00:00",
      "date_only": false,
-     "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS…",
-     "extra": "",
-     "tags": [
-      "Exploited"
-     ],
-     "also": []
-    },
-    {
-     "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-     "source": "BleepingComputer",
-     "published": "2026-12-06T21:27:55+00:00",
-     "date_only": false,
-     "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+     "summary": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics…",
      "extra": "",
      "tags": [
       "AI"
@@ -252,42 +350,13 @@
      "also": []
     },
     {
-     "title": "Liberty Mutual investigates data breach after hackers email customers",
+     "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
      "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-     "source": "BleepingComputer",
-     "published": "2026-12-06T21:01:30+00:00",
+     "link": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
+     "source": "SecurityWeek",
+     "published": "2026-12-07T13:25:47+00:00",
      "date_only": false,
-     "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
-     "extra": "",
-     "tags": [
-      "Ransomware",
-      "Breach"
-     ],
-     "also": []
-    },
-    {
-     "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-     "source": "BleepingComputer",
-     "published": "2026-12-06T18:36:49+00:00",
-     "date_only": false,
-     "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": []
-    },
-    {
-     "title": "FBI urges automated defenses against AI-powered cyberattacks",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-     "source": "BleepingComputer",
-     "published": "2026-12-06T17:23:14+00:00",
-     "date_only": false,
-     "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these…",
+     "summary": "Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when judging compliance programs. The post DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards appeared first on SecurityWeek .",
      "extra": "",
      "tags": [
       "AI"
@@ -295,17 +364,65 @@
      "also": []
     },
     {
-     "title": "Monash IVF data breach exposes fertility, patient data",
+     "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
      "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-     "source": "BleepingComputer",
-     "published": "2026-12-06T15:13:25+00:00",
+     "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+     "source": "The Hacker News",
+     "published": "2026-12-07T12:56:26+00:00",
      "date_only": false,
-     "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+     "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "US Power Giant NRG Reveals Customer Data Theft",
+     "subtitle": "",
+     "link": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+     "source": "SecurityWeek",
+     "published": "2026-12-07T12:49:10+00:00",
+     "date_only": false,
+     "summary": "The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier. The post US Power Giant NRG Reveals Customer Data Theft appeared first on SecurityWeek .",
      "extra": "",
      "tags": [
-      "Breach"
+      "Ransomware"
      ],
+     "also": []
+    },
+    {
+     "title": "TeamViewer urges customers to patch max severity RCE chain",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+     "source": "BleepingComputer",
+     "published": "2026-12-07T12:21:42+00:00",
+     "date_only": false,
+     "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Mixpanel Resets Credentials in Response to Cyberattack",
+     "subtitle": "",
+     "link": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
+     "source": "SecurityWeek",
+     "published": "2026-12-07T12:00:38+00:00",
+     "date_only": false,
+     "summary": "Hackers exploited a vulnerability in third-party, open source software to access its systems. The post Mixpanel Resets Credentials in Response to Cyberattack appeared first on SecurityWeek .",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+     "source": "The Hacker News",
+     "published": "2026-12-07T11:39:40+00:00",
+     "date_only": false,
+     "summary": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political…",
+     "extra": "",
+     "tags": [],
      "also": []
     }
    ]
@@ -313,6 +430,134 @@
   {
    "name": "APAC Watch",
    "stories": [
+    {
+     "title": "Surge in Ransomware Targeting South Korea... Manufacturing Accounts for 3 in 10 Publicized Victims",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1IQ2lwNjVoZTluTWZaeWFJVm5GU09YeGpHeUFlRGZBdnBBYnJxNlZWOVpIZ2c0QnljTXc5NlZ0X3BsVUlFYlh2QWI4ZFZsWWFFUHRVSzI2czdUZDJ5d3NSNjZKbDhCVzRNakh5TXZR?oc=5",
+     "source": "news.sbs.co.kr",
+     "published": "2026-12-08T02:06:29+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Ransomware",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Japan's Biggest IPO Scrapped as WHI Holdings Cites Data Breach",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNUp0c3NBbEJkNzBFOWRRSlYzSU83OGdHRG82QnlDSnpmQTByNzRNUHJXYVV5T1prNWZVNFNyYVZMdDJ4c2hfTGM2SEsycHowNlY2OGEwUXh4YVZ5ZG5nZnpMX3FUNV8wem9faDZsblE1SFRDZXRYZGJSa3ROd0xhTnBDX0hsaHVlTFBFWmpYY253OFdZdlk2ZjN3?oc=5",
+     "source": "Seoul Economic Daily",
+     "published": "2026-12-07T20:52:13+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": [
+      "Beinsure"
+     ]
+    },
+    {
+     "title": "Can a comma keep passwords safe from hackers? - India Today",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc2FJM21YandfYTV1T0dNZ0dpTXZjX3prcTNPcnhrNUMwTFFCQTZzRWN0NHZ6MkFOR3FvXzNpRlB1dGRVWXZxMWtjZ3FDVk5sMDlOSENEUWZqRXFDRi1lOTVuNkd4WjNVd1gyckhZYW9qNWsyNWlCT3J2UkN6bWppVFY0bHNwajlKekg2a01LTVRhNWtSNDZ1U3AzYXJSemZDaG5LRTdobXVCem1rV1HSAbMBQVVfeXFMTXlnTWlMWEF3NkVfY0k2c0l4Z18wOGlEMEo3bVZzTXg3cWFOZnh1OTlFNC01ZUgzb0JiUk1pMlV6SEp3SVVhYk9mWnF0OWh3cDlDX0UxdXgycHRYTmhtZ2JJeEIxNTEtcHRlN2tGdTBNdXE4WWhZd1o1MG56SFprbDBoSVR5TkdMa1llLTB3NkpPc01OY0k4QXdlWElFS21JS2hQQ245RGlTZlp6R1pENzRZS0k?oc=5",
+     "source": "India Today",
+     "published": "2026-12-07T20:20:33+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Cyberattacks disrupt businesses from South Korea to South Africa",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSGJ1ZkljODRSOWo0bDNhdGpGdTE5SnZybWJOT0dxOVVrQTA3OVVDUTZucjl5RDhVa0dFNXNTb1FrQWxNWFV5WFltd1Vvdzl0QnlwYVFUY1BfM21JMVNOLS1SN1JDOGh2MnVtTVhieTI1d2tsRnB3MkRYUk1DQWdLdjRSaVhUYTF6VWcycjdWTV9IRHdyd1dKaGFwVVFnZVhRb2lCbXRhVEZIVjhsOHJ4WWJXMFE2b2V2Rm9DZnJPNTdzSWFUT3ZDOFpnNkpLRFhYR1E?oc=5",
+     "source": "Business Day",
+     "published": "2026-12-07T18:03:28+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Cyberattack Derails Japan's Biggest IPO Of 2026 After Thousands Of Confidential Files Stolen",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNnc0VWcwZWpqMERBSXhFaEY5YkxvUjBySm1PR0ZIWUdwX1IwY05kOF9VcUFwdENmVFhJUnFZMGNvQlRrSjJwWGlYVjd0c01vMl9PekZheXNiUVVoaEUtUk1iMlBPeXNjeEFyQVBsWHE0U1M2Y01qWmNTN2hmN3pkQ3dQTjEwc3BJRk8xcUZDOS1RdldBeUNCUWdjX1ZSaF9fQWhqRG1ra29rOVdPT3lv?oc=5",
+     "source": "The 420.in",
+     "published": "2026-12-07T17:49:06+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": [
+      "Al Jazeera"
+     ]
+    },
+    {
+     "title": "South Korean battery maker LGES resumes some production after cyberattack",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcENJSXdCZ2p6SnRlN3JvQ01oaURFMUdPdC1XMmVVTEJnVENOa1lXWTRTSHFBbFNYUlFqaTVpck9zQ3lCYnI1bkNmcjZnSEdaNW43R01saEF0T0lBV2FVS1JLWlpXVmxmem5PenJIWW1jUWF0WEJyTkxXWmloQ1ZhenBPNjRUZ1BrLThIMVN1UmhkVWVlMnNNX3pEOVNmemRYVEdpTXE5VmZmU3ZnUmRUOURsdFE0QzFOVDAzSFY1cmI3SVljSFBIdA?oc=5",
+     "source": "Reuters",
+     "published": "2026-12-07T15:15:20+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": [
+      "Head Topics",
+      "Channels Television",
+      "Howl.Link",
+      "Malay Mail",
+      "WHTC",
+      "the deep dive",
+      "cedarnews.net",
+      "Free Malaysia Today"
+     ]
+    },
+    {
+     "title": "Wockhardt hit by ransomware, moves ahead with Zaynich India launch",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNckctZExVMk9Nbm5fZENKX18tNlpwd0JmZHFMZ2V5TVNoekZHWEJTZ1Q0cFpOa3ZqNm95d1k4Wk1ORktNOGVHbVJnN1NoY0hWdFFNbHFVZkl0OHptOG9kOV9fcE5Ibkh5N3kyUEdtNm00X1owam9Ja3FObXRUTUs0Wm95Q1VsNjRaN2lNZXpveFVHOFJVZDFwWFFxZWRicDU3Y3FKMnNQbkhycEpTc2t2S1VKQQ?oc=5",
+     "source": "NewsBytes",
+     "published": "2026-12-07T13:21:02+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Ransomware",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Daiichi Life becomes Japan's first insurer to tap Anthropic's Mythos for cyber defence",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOR25TMzNLdzRXWkI2TDRtQW1TWmxDQ0x5T0UxYzZGT0NiQmREVVVkZ1pvSk1iRk43YnZHT28wdElhY2VrSFFGc25XNVRqVUZBdzZQRzMwTkROTGdWNEs1VTM2cEp0Nk9YcGdJdGxQcUdHanJXUmx0SXloVDJqdWt1ZnJaUDBRZUxmV1B0RlpIVTBuWDNzSjFwOVdycmFMeHEtSHVpSDkwRG9DMHV5bnZiV09lT01udEdjY1Y3V0NpWEFicEg0b1IwdGtIS3drVmh3dmdRblI5RHlDdVNKeFFkWl8weC1wU2lLR2tfWGVqdHA5ZUpBZGtJRzluZHdFZGM?oc=5",
+     "source": "Asia Insurance Review",
+     "published": "2026-12-07T12:00:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
     {
      "title": "Japans WHI Holdings Cancels IPO After Cyberattack, Scraps Planned $2.38 Billion Valuation",
      "subtitle": "",
@@ -325,9 +570,7 @@
      "tags": [
       "APAC"
      ],
-     "also": [
-      "Beinsure"
-     ]
+     "also": []
     },
     {
      "title": "DoorDash said hackers used AI tools to grab customers' details, as Australia's week of breaches kept growing",
@@ -362,34 +605,30 @@
      ]
     },
     {
-     "title": "South Korea's National AI Data Center NHN Cloud Hit by Cyberattack Exploiting Nvidia GPU Driver Vulnerability",
+     "title": "South Korea’s LG battery plants hit by cyberattack: What we know",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcVpFOEk3Q3ZMMUUwS09aNWh5NXZDN3pKbWJZclpQcGNYWUZDU0tpUGNOYWlCcnR3dUxlMWpTMk9WckxvSlFYd0oxWWdvZThWNjgzNG8tMUpCZXBvOFZtOGxRWkNfbzVHbHZSR2VTNzl3SGZHWXkxMndackl4dEZqM3F2aXBwa1F3SVF5Z3l0TmJlV0dpRUowY2FPUlRvS3BtblZZN3hYYXVJSFktOXNFTlpiQXBEU0RoX1AxUW1QQTFzTW5oMng2ckJpVENJQWM?oc=5",
-     "source": "FinanceFeeds",
-     "published": "2026-12-07T10:00:37+00:00",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY1pfbFgxLW5SSXhBV3VMRXppeXRvYXlFalZrNzhMcXZnU0E0UVljREFkaGctRk9pb0VyT2kwWlhhVnB1U0pfV2NHbmtGREt2MFZGamVLcnVjZHFIVEtjaWhPRGlmZWdPbVpqclpGcXYxdV9VVk9lSi1Dc2RudmZDVVdsR1NIeXBCUGVPNVEyYzNFM1oxZFh1b3cxNlFkSE9VejhtLVNR0gGrAUFVX3lxTE9WVGFZTDNvNkFMc3JoenY4bHNkU1Y4MDVNWnEzWUszSUNVQ2tXTTJ6SG1Ccm03VE5SdXlqV0xQNmRXOWw5dEFQeC1Yak5NaGFrOWpILWYtZXBUYmw5LWMyVHRTeHU0NndqbXNOaWtpaHJwYTJsazM2dHRBN3RLbHJwSUJzQ2laMXlMSTZuSnlDc2t1SWl2bUpZS3FXejlQZDQxaW1qR1ZvWnktMA?oc=5",
+     "source": "Al Jazeera",
+     "published": "2026-12-07T09:48:41+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Cyberattack compromises South Korea’s National AI Data Centre by exploiting an NVIDIA vulnerability",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObTdLX0ZtUkR3VFVCbU1MbGhEc0VWb2ZteG8xcXA0aDNGMS1aMEdpNFo0Wmx3Y3g4U1BqZTJIOXJKZ3BvRmtiREFuSWRVSDZaNW5nTnhKWXpHVWVLaENrVl96cWdYRVdHc1RFYm8zeFRxLUE1UWdaRDhzdUpBbzdCTzNlM0FfSndUdDZTMHBaWVRTZG1SYkduLUNtQ0o2RTUyR2xDUzRFLWNjbEhZSGprTzFEUjEzU2Juc1BRanA5VTlPTXZjdHhvMmlnbFhnQnVBQ005YUlpTkhHdC1uYXJPZFpkSjA?oc=5",
+     "source": "Escudo Digital",
+     "published": "2026-12-07T09:28:52+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
      "tags": [
       "AI",
-      "APAC",
-      "Breach"
-     ],
-     "also": [
-      "CyberSecurityNews",
-      "Al Jazeera"
-     ]
-    },
-    {
-     "title": "Japan’s biggest IPO of 2026 suspended after cyberattack",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNY3h1VldMRGlpVjA0NVpucTBsOFl0U0thOF8yUGxyalphdVJfMGtWX1JSbFBmUkJHNjZKY0VVTUxPSjktVFYzXzdFNl9sNzFMdjFfUHJxc3VfeTlYc0hqSS1VVWVPNEtuVmRLRFRQWDNlSUFCMW9FajdfekVjcEVHWmNWV0JlcXJ0Y0xmTm5BQUlJSU1mb29BeGRJbG8zbVU?oc=5",
-     "source": "Al Jazeera",
-     "published": "2026-12-07T09:46:58+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
       "APAC"
      ],
      "also": []
@@ -419,134 +658,40 @@
       "APAC"
      ],
      "also": []
-    },
-    {
-     "title": "From Japan’s Asahi to the UK’s Jaguar...Manufacturing Becomes ‘Hacker Targets’ Worldwide",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jX0t5THhQaHVSbU12RkhPa2FLYUxqUDk4RHpPalljQ05TX1JFUmFFVTZGakxRYzBEaW5aQWxnYlFsdXVINHFkVFkxUQ?oc=5",
-     "source": "매일경제",
-     "published": "2026-12-07T08:38:54+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "South Korean Battery Maker LGES Partially Resumes Production After Cyberattack",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX095WG91TGlLdl9GSGFmeEttN3d6S3NtbjNSZF9meXIycWVyRUtzVUJYRk1xTWhiOFVsWnExakRhMlFHZW9BTi1zQzlRdEJVTEItd2JtQUkwdS1ITmMtMUhBRXloM1Z3WC11LWVRTTZJUWk2U3h4dUllZEctSmZqWnZrYVRZODM3Rkxub3p5X3hXOTAyS3ZIcVppbm5ickM5ZXYwS1M0cmtFVi1zbGJaYg?oc=5",
-     "source": "NTD News",
-     "published": "2026-12-07T08:25:36+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": [
-      "Reuters",
-      "Malay Mail",
-      "the deep dive",
-      "cedarnews.net",
-      "WSOC TV"
-     ]
-    },
-    {
-     "title": "Cyberattack linked to Thailand's largest healthcare group.",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUmNIdTlUbHFLQXQ5a1NwNmc1eHl5V1FrTTBTZ004Y1FPbER4R2M1N3U1R25YU0RzcHpMbGlnVTRZbUQ3SlNHWWl2dHI0dFJxNVVKU181Szl3NktNeTVNXzJZVXFjcFRfOGZhcHNpR3dIRVFFTE1wa1NIbHhWV3NCY3MwSUFGN3g1?oc=5",
-     "source": "Vietnam.vn",
-     "published": "2026-12-07T08:13:19+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Cyberattack in Asia Halts LG Energy Battery Plants Worldwide",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeFR5eWNoVEl6M3NQX3I3czk0cTFoalFYaWtTLXN2SkZNcVp6cTQ1WGUyeF9sSjlGNy1YR0pZZXJ5Q1lGR2c0eGRHR1J2bWNPa1gtby1RTWlhT294aDlyTW5mMXpITmsxYkNaMmRmSFJvTWtIM1BfM0RyenR5bjJfcw?oc=5",
-     "source": "Gotrade",
-     "published": "2026-12-07T07:41:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": [
-      "Khaleej Times"
-     ]
-    },
-    {
-     "title": "Cyberattacks hamper Asia Inc, from factory floors to IPO plans",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaktGNWlpSVFqX3ZLM0ZlRTZoWENOZUFJZ3dTVlg0OWxsSm5qQThuZzg5NTVIdFRKdThpX2ljTXk0aTFqYU51TXlsUW9YeWEzajVYV3pLZFI1V1gzdmItbENNbFVnekdueGtIdS03ZDNNaHFFWEMzYkFHcjExbDZxTDM1NlpmZ0ROZWxhdE4zN0VHamtGRXNoM3ItRmluVGVmUjltdQ?oc=5",
-     "source": "Japan Today",
-     "published": "2026-12-07T07:33:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Vietnam dismantles malware network linked to 52 countries and territories",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbXhwSTlsZjJPTlFiQXgxdXhpMzN5dmZuYThTWnFzTU0wck84dmhNM3ZNZ04zY010RVgxalVMMENDNkhMQ0JDSVFoTkhveUY4UjNMcHJFUlFFbm8yUEpBa2Rlbm4yS0ktbnUxQXB1R2dMd04tMGlUd0tUcmh5a0J4ald5M3JXZHFfSjF2bTZTQU5QRFliVk5XcHpYbXFYWDQ1c2RRQ0hLcFdKMnBQd1JZTnpfNEdpbEdDNThnekpfamROY0VBc3JYWVdDYVlkSzBsMm9vVlh3?oc=5",
-     "source": "DTiNews",
-     "published": "2026-12-07T07:14:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "South Korea's LF Mall Reports Data Breach Affecting 150,000+ Members After External Hack",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoZ3g4TnhFYTUtTTRHYVRCazI1VWhsTHFRWU0ydm4zU3pMT21sV2I3OU9RQnlWS2x4d3JlQ1JPSEZkNXAxcXAwN09aNmxVYUh2a3l0MlZ6LTA0YmhCbk1UdmwzSVhKQmliRXJwQ2RXbEpaYlU5SHc?oc=5",
-     "source": "BigGo Finance",
-     "published": "2026-12-07T06:25:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Cyberattack forces South Korea’s LG Energy Solution to suspend global production",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeGFNUnhSV1RTOFJZNDhLaGZaQ2ZOdldPZk9ZYllmS2QxX0N3ZGZNdGdCVDJnZDI3c2p6YjJheWliN3lOYU1Rd2tVRmZQc2FxZzY3YVR1eWpnRVBoUzB3Ukt6ZTBVenZVTXhYUjgwT21QcEYyZFRSTk1pTktVeklXb3lGUHFONW10Yk9fdDJEWm11Uk83NkE?oc=5",
-     "source": "cedarnews.net",
-     "published": "2026-12-07T06:04:43+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": [
-      "The Pioneer",
-      "Anadolu Ajansı"
-     ]
     }
    ]
   },
   {
    "name": "Threat Research",
    "stories": [
+    {
+     "title": "Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference",
+     "subtitle": "",
+     "link": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/",
+     "source": "Unit 42",
+     "published": "2026-12-07T23:00:42+00:00",
+     "date_only": false,
+     "summary": "Palo Alto Networks brings two original AI security papers to NeurIPS 2026, introducing new ways to test model alignment and safeguard AI evaluators. The post Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main…",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": []
+    },
+    {
+     "title": "7th December– Threat Intelligence Report",
+     "subtitle": "",
+     "link": "https://research.checkpoint.com/2026/7th-december-threat-intelligence-report/",
+     "source": "Check Point Research",
+     "published": "2026-12-07T15:08:54+00:00",
+     "date_only": false,
+     "summary": "For the latest discoveries in cyber research for the week of 7th December, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES Nexcol, Canada’s export permit system for military equipment, has suffered a cyberattack…",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
     {
      "title": "Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players",
      "subtitle": "",
@@ -694,32 +839,6 @@
       "AI"
      ],
      "also": []
-    },
-    {
-     "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
-     "subtitle": "",
-     "link": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
-     "source": "Unit 42",
-     "published": "2026-11-30T22:00:04+00:00",
-     "date_only": false,
-     "summary": "We identified and analyzed a campaign by a threat actor group targeting internet-exposed industrial control systems (ICS). The post The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting appeared first on Unit 42 .",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "30th November – Threat Intelligence Report",
-     "subtitle": "",
-     "link": "https://research.checkpoint.com/2026/30th-november-threat-intelligence-report/",
-     "source": "Check Point Research",
-     "published": "2026-11-30T14:54:33+00:00",
-     "date_only": false,
-     "summary": "For the latest discoveries in cyber research for the week of 30th November, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES The US Air Force’s computing platform has been breached by attackers who reportedly…",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": []
     }
    ]
   },
@@ -727,13 +846,37 @@
    "name": "Government Advisories",
    "stories": [
     {
-     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+     "title": "Microsoft Exchange Server Spoofing Vulnerability",
      "subtitle": "",
-     "link": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-     "source": "CISA",
-     "published": "2026-12-04T12:00:00+00:00",
+     "link": "https://www.hkcert.org/security-bulletin/microsoft-exchange-server-spoofing-vulnerability_20261208",
+     "source": "HKCERT",
+     "published": "2026-12-08T02:41:00+00:00",
      "date_only": false,
-     "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource…",
+     "summary": "",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "TeamViewer Remote Code Execution Vulnerability",
+     "subtitle": "",
+     "link": "https://www.hkcert.org/security-bulletin/teamviewer-remote-code-execution-vulnerability_20261208",
+     "source": "HKCERT",
+     "published": "2026-12-08T01:00:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+     "subtitle": "",
+     "link": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+     "source": "CISA",
+     "published": "2026-12-07T12:00:00+00:00",
+     "date_only": false,
+     "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation…",
      "extra": "",
      "tags": [
       "Exploited"
