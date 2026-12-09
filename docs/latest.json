@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T00:50:03+00:00",
+ "generated": "2026-12-09T12:56:08+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -95,6 +95,269 @@
    "name": "Breaking Threats",
    "stories": [
     {
+     "title": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident",
+     "subtitle": "",
+     "link": "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/",
+     "source": "SecurityWeek",
+     "published": "2026-12-09T12:41:11+00:00",
+     "date_only": false,
+     "summary": "The incident, which Fortra describes as AI-driven, also forced it to take email security and brand protection services offline. The post Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident appeared first on…",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": []
+    },
+    {
+     "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+     "source": "The Hacker News",
+     "published": "2026-12-09T12:40:00+00:00",
+     "date_only": false,
+     "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Microsoft resolves SQL Server issues caused by Windows updates",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+     "source": "BleepingComputer",
+     "published": "2026-12-09T11:56:28+00:00",
+     "date_only": false,
+     "summary": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
+     "subtitle": "",
+     "link": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+     "source": "SecurityWeek",
+     "published": "2026-12-09T11:41:47+00:00",
+     "date_only": false,
+     "summary": "Tracked as CVE-2026-142748, the security defect could allow unauthenticated attackers to execute code remotely. The post Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure appeared first on SecurityWeek .",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
+     "subtitle": "",
+     "link": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/",
+     "source": "SecurityWeek",
+     "published": "2026-12-09T11:30:21+00:00",
+     "date_only": false,
+     "summary": "The browser updates resolve nearly 170 critical and high-severity flaws. None of them have been exploited in the wild. The post Chrome, Firefox Updates Patch 387 Vulnerabilities appeared first on SecurityWeek .",
+     "extra": "",
+     "tags": [
+      "Exploited"
+     ],
+     "also": []
+    },
+    {
+     "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+     "source": "The Hacker News",
+     "published": "2026-12-09T11:30:00+00:00",
+     "date_only": false,
+     "summary": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap…",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": []
+    },
+    {
+     "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+     "source": "The Hacker News",
+     "published": "2026-12-09T11:26:24+00:00",
+     "date_only": false,
+     "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a…",
+     "extra": "",
+     "tags": [
+      "Exploited"
+     ],
+     "also": []
+    },
+    {
+     "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+     "source": "The Hacker News",
+     "published": "2026-12-09T11:07:42+00:00",
+     "date_only": false,
+     "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create…",
+     "extra": "",
+     "tags": [
+      "Supply chain"
+     ],
+     "also": []
+    },
+    {
+     "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+     "source": "BleepingComputer",
+     "published": "2026-12-09T11:00:00+00:00",
+     "date_only": false,
+     "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
+     "extra": "",
+     "tags": [
+      "Ransomware"
+     ],
+     "also": []
+    },
+    {
+     "title": "Cyberattacks Hit Several Munich Re Group Companies",
+     "subtitle": "",
+     "link": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
+     "source": "SecurityWeek",
+     "published": "2026-12-09T10:54:02+00:00",
+     "date_only": false,
+     "summary": "The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised. The post Cyberattacks Hit Several Munich Re Group Companies appeared first on SecurityWeek .",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+     "source": "BleepingComputer",
+     "published": "2026-12-09T10:50:25+00:00",
+     "date_only": false,
+     "summary": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
+     "extra": "",
+     "tags": [
+      "Exploited"
+     ],
+     "also": []
+    },
+    {
+     "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
+     "subtitle": "",
+     "link": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/",
+     "source": "SecurityWeek",
+     "published": "2026-12-09T09:11:10+00:00",
+     "date_only": false,
+     "summary": "Adobe, Arista, Fortra, Ivanti, Nvidia, and WatchGuard released their Patch Tuesday security advisories. The post Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities appeared first on SecurityWeek .",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+     "source": "BleepingComputer",
+     "published": "2026-12-09T09:00:37+00:00",
+     "date_only": false,
+     "summary": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on…",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
+     "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+     "source": "BleepingComputer",
+     "published": "2026-12-09T08:25:38+00:00",
+     "date_only": false,
+     "summary": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+     "source": "The Hacker News",
+     "published": "2026-12-09T07:04:21+00:00",
+     "date_only": false,
+     "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the…",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
+     "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+     "source": "The Hacker News",
+     "published": "2026-12-09T06:42:54+00:00",
+     "date_only": false,
+     "summary": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+     "source": "The Hacker News",
+     "published": "2026-12-09T06:22:36+00:00",
+     "date_only": false,
+     "summary": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+     "source": "The Hacker News",
+     "published": "2026-12-09T06:22:09+00:00",
+     "date_only": false,
+     "summary": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+     "source": "The Hacker News",
+     "published": "2026-12-09T04:52:38+00:00",
+     "date_only": false,
+     "summary": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage…",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": []
+    },
+    {
+     "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
+     "subtitle": "",
+     "link": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
+     "source": "Dark Reading",
+     "published": "2026-12-09T02:00:00+00:00",
+     "date_only": false,
+     "summary": "Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
      "subtitle": "",
      "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
@@ -105,6 +368,20 @@
      "extra": "",
      "tags": [
       "Zero-day"
+     ],
+     "also": []
+    },
+    {
+     "title": "UK launches long-delayed National Cyber Action Plan",
+     "subtitle": "",
+     "link": "https://therecord.media/uk-national-cyber-action-plan",
+     "source": "The Record",
+     "published": "2026-12-09T00:00:00+00:00",
+     "date_only": false,
+     "summary": "The British government is launching its long-delayed National Cyber Action Plan on Wednesday, arguing that the most important step the country can take to defend itself against criminal and state-sponsored hackers is to ensure every…",
+     "extra": "",
+     "tags": [
+      "Nation-state"
      ],
      "also": []
     },
@@ -153,280 +430,6 @@
       "AI"
      ],
      "also": []
-    },
-    {
-     "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
-     "source": "BleepingComputer",
-     "published": "2026-12-08T21:55:55+00:00",
-     "date_only": false,
-     "summary": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
-     "subtitle": "",
-     "link": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
-     "source": "Dark Reading",
-     "published": "2026-12-08T21:38:32+00:00",
-     "date_only": false,
-     "summary": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "UK unveils rules to ban children under 16 from social media starting in May",
-     "subtitle": "",
-     "link": "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media",
-     "source": "The Record",
-     "published": "2026-12-08T21:30:00+00:00",
-     "date_only": false,
-     "summary": "The newly submitted regulations are the result of months of work by the UK executive branch, which announced it was drawing up a proposal in June.",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
-     "subtitle": "",
-     "link": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
-     "source": "Dark Reading",
-     "published": "2026-12-08T21:19:05+00:00",
-     "date_only": false,
-     "summary": "A sprawling Mops Stealer campaign spent months building up fake GitHub activity before unleashing more than 3,500 malicious repositories in less than a day.",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
-     "source": "BleepingComputer",
-     "published": "2026-12-08T20:55:48+00:00",
-     "date_only": false,
-     "summary": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
-     "extra": "",
-     "tags": [
-      "Supply chain"
-     ],
-     "also": []
-    },
-    {
-     "title": "Microsoft releases Windows 10 KB5134642 extended security update",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
-     "source": "BleepingComputer",
-     "published": "2026-12-08T19:55:16+00:00",
-     "date_only": false,
-     "summary": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Texas Workforce Commission down for days amid account hijack reports",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
-     "source": "BleepingComputer",
-     "published": "2026-12-08T19:34:56+00:00",
-     "date_only": false,
-     "summary": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hijacked their…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Major cyber info-sharing law would get a brief reprieve under House spending bill",
-     "subtitle": "",
-     "link": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
-     "source": "The Record",
-     "published": "2026-12-08T19:23:00+00:00",
-     "date_only": false,
-     "summary": "CISA 2015, which provides legal safeguards for industry to share threat data with other organizations and the federal government, is part of the House's stopgap spending bill.",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
-     "source": "SecurityWeek",
-     "published": "2026-12-08T18:58:50+00:00",
-     "date_only": false,
-     "summary": "Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed. The post Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [
-      "Zero-day"
-     ],
-     "also": []
-    },
-    {
-     "title": "New macOS malware hides remote access behind virtual display",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
-     "source": "BleepingComputer",
-     "published": "2026-12-08T18:55:03+00:00",
-     "date_only": false,
-     "summary": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
-     "source": "BleepingComputer",
-     "published": "2026-12-08T18:41:02+00:00",
-     "date_only": false,
-     "summary": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Ready, Set, Remediate! Lessons From the Outlook Outage & Beyond",
-     "subtitle": "",
-     "link": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
-     "source": "Dark Reading",
-     "published": "2026-12-08T18:37:33+00:00",
-     "date_only": false,
-     "summary": "Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal.",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Australian postal service hack impacts 5 million, exposes employee salary and investment data",
-     "subtitle": "",
-     "link": "https://therecord.media/australia-post-hacked-employee-customer-data-breached",
-     "source": "The Record",
-     "published": "2026-12-08T18:08:00+00:00",
-     "date_only": false,
-     "summary": "Australia Post's current and former employees fared worse in a recent data breach than customers did — their stolen information included salary information and retirement fund names.",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": [
-      "Reuters",
-      "ABC News & Headlines – Australian Broadcasting Corporation"
-     ]
-    },
-    {
-     "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-     "source": "BleepingComputer",
-     "published": "2026-12-08T16:41:24+00:00",
-     "date_only": false,
-     "summary": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": []
-    },
-    {
-     "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-     "source": "The Hacker News",
-     "published": "2026-12-08T16:41:03+00:00",
-     "date_only": false,
-     "summary": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tries to trick AI…",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
-     "source": "SecurityWeek",
-     "published": "2026-12-08T16:29:40+00:00",
-     "date_only": false,
-     "summary": "The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure. The post Kora Security Emerges From Stealth Mode With $20 Million in Funding appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
-     "source": "SecurityWeek",
-     "published": "2026-12-08T16:00:00+00:00",
-     "date_only": false,
-     "summary": "As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security. The post Cyberattacks on Our Food…",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
-     "subtitle": "",
-     "link": "https://therecord.media/agco-agriculture-company-ptx-hacked",
-     "source": "The Record",
-     "published": "2026-12-08T15:45:00+00:00",
-     "date_only": false,
-     "summary": "Georgia-based AGCO reported to the SEC that a cyberattack has shut down PTx — its flagship smart farming and autonomous system — since November.",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
-     "subtitle": "",
-     "link": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
-     "source": "Dark Reading",
-     "published": "2026-12-08T15:35:21+00:00",
-     "date_only": false,
-     "summary": "The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses in the ecosystem.",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "California lawmakers push aggressive new AI safety legislation",
-     "subtitle": "",
-     "link": "https://therecord.media/california-lawmakers-push-ai-safety-legislation",
-     "source": "The Record",
-     "published": "2026-12-08T15:08:00+00:00",
-     "date_only": false,
-     "summary": "The bill, released at the start of the state’s new legislative session, mandates that AI developers publish periodic reports documenting how much time they spend on model safety efforts and retain independent third-parties to assess them.",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
-     "source": "SecurityWeek",
-     "published": "2026-12-08T15:02:56+00:00",
-     "date_only": false,
-     "summary": "The software maker has released 38 new and updated security notes and advisories addressing 61 vulnerabilities. The post SAP Patches Critical Flaws on December 2026 Patch Day appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [],
-     "also": []
     }
    ]
   },
@@ -434,27 +437,108 @@
    "name": "APAC Watch",
    "stories": [
     {
-     "title": "AI fuels more cyber attacks as Australia Post breached",
+     "title": "National Australia Bank says cyberattack disrupts banking services",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVXZQbmhPME9xVGpVcjQwajQzNmtZUGRkUEhqdDJKOTlRM1duT05fZ3JOOTBkMUstMExoSHY1QjZGRjVKZFZISEU3S3hYM05kOWxsQXhHamZzWWlFOVpSaVhNa2xheWJmamVtTnhJOXhnMUNqbHlzT3dLN2IwRmtKME5nc1o4T2g4X056M3RqMWxURW95QThkVG5IWGxxU0pZY2RhTXQxMFF4NVlf?oc=5",
-     "source": "Redland City Bulletin",
-     "published": "2026-12-09T00:46:15+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeUtYLUUxajZRWmZYSlRRcHUyd0tXbXpTUEQwSFJFc2FjRVFWZUdBd1NsNmNYYVhjQWxfQ2YyT3A4d3JKNUowd2lGUHhXNTM1ODZ1ZHF0UW9QQS1jUnpzZzZJUjliV0dWd3FXNXMyREtvNTJaWi1TckV3bWIzTkdzU0lSMmt4ajk5UUVZekdMVF9GZmtjeVQ4cFBtMUdxR3JYMm9uSVlyZU1sS2hhMEVxTWJLS0pOZUlKdXJ6YVlQRFpsRXZaaXplMXpRdw?oc=5",
+     "source": "Reuters",
+     "published": "2026-12-09T12:01:02+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": [
+      "marketscreener.com"
+     ]
+    },
+    {
+     "title": "Australia latest victim in global surge of AI-fuelled hacks",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSWNhOVhpV0stNl9MaHF6S2MtRW9nVDY5QVBweW1CdHp5NVBwS0dJektiM25NSkt1UC1tdHhyS2ZjZFUtYjdSOEpycDh6dHByZ1pCWVdnY29JUWRTaC1pOHFoeURNREVmZ3VZNjZhcHhMZjZVb2NuVzgzTlY1VU93bDlyM1Z1WW1OQkFaNnB1TFprSjZKYTVJbnFOa192ekJ1RDVsdzYxU0RuUW54dVNzVlVR?oc=5",
+     "source": "Reuters",
+     "published": "2026-12-09T09:50:08+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "AI",
+      "APAC"
+     ],
+     "also": [
+      "The Straits Times",
+      "Awani International"
+     ]
+    },
+    {
+     "title": "Australian government meets with supermarkets after cyberattack",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSm1zU0JsNnBDQ3oxUnlmLXBSM0pyNnhad1hqSGtvNTNJX2pzaGFpNzZpVDdRMzJGR0I5SDN0VlZPVmFaR0ozTDRyVGthWnpyWWM5WE9paWV5bkhPWnhwLTJtSVJtR3RNa3NjNTQ3TzBvMDNjc2RsdS1DWFdTTHNqbFVLNnp5MEduQ2dnNlQzd2d5d3RNc0J3Sk9CTTM0UWRvMXpWZw?oc=5",
+     "source": "The Witness | Your compass in the community",
+     "published": "2026-12-09T09:28:17+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [],
+     "also": [
+      "The Straits Times",
+      "NST Online"
+     ]
+    },
+    {
+     "title": "Thailand tightens aviation cybersecurity after 60,000 passenger data breach",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdlVrZkFoREhTN2xBSjRNVGhfTmFJTTBGXzh3YWEtelhfSXYwb1B6WlRXSUM2dEVEVnJlZU5uZFhBQ1ZaaDVfNjNpdjF6aTBBVVlrRVlBbFZ5VHNndG1IMTZnR3dfckZWRlFNd1ZNZ01WSlRfTkFMLVB2eV9XNTlzWC1tNDJoZk52dFhweFlhbXBnNlRNOUhvYk9mWDRudWZ2aUszOWhCUG9Qa05FeTVINm0zTUFpUDY3LW51NndmZ09VVDZ6UmV6OWRR?oc=5",
+     "source": "VnExpress International",
+     "published": "2026-12-09T09:17:33+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
      "tags": [
       "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Australia's cyberattack wave: Are AI agents giving hackers a new weapon against major companies?",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XTUI5cXZxaFhwSTI2MzJPVWQ3Sk5RU2dfX0VtaWl6ZnNqSlliVlpBNGhfQUVnLVZPSkhyQWpuWHd2YmF4Vk9TOENabF9KdmlEQmRz?oc=5",
+     "source": "شبكة تواصل الإخبارية",
+     "published": "2026-12-09T09:12:50+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
       "AI",
       "APAC"
      ],
      "also": []
     },
     {
-     "title": "Australia Post hack hits 5m as Woolworths stays offline",
+     "title": "Australia's Woolworths says online services remain offline after cyberattack",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYkhwdllrZ0VhNE1CYVRZMGtNZUpPV3VsNWdqWUNZOUVBcW1sZjgwVkZrSXkwN1Jzb0JMR1FqSWUwM0UtdDU4WTBEcGNHSmtvd3F0OFdyZ2s4TG1JX2NLLVc3UjJ2OXNIdEJLMzBidDZUU0RoaG03SlduSFhXOVlOX0daYkQtMEJZSmc?oc=5",
-     "source": "Mediaweek",
-     "published": "2026-12-09T00:21:56+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQV1ZmdmJIV2pGaVdyaVJBZXFFTXRlblkxR3lwUGlfTUJ6eTM5OHZROUROeGFOSS12ckl2SVU4US1SVGlLM09fV2F0bDVSM2huQTc3NnU1U3lSeEVJQVJEcVVad1ZPZmV0SHllY1BSY1AtTGNhTVVmbTF5eEg5S1M0TDhYVEdPODRwYXlVcFJlZW45cXBtMVdOM2p6T3ozZHdBdUZYMjNXMlFTcHN4UDZ0UGtmYUsxT2tFay1WZDRfVjlLNjh3cjgtQldR?oc=5",
+     "source": "Reuters",
+     "published": "2026-12-09T08:21:04+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": [
+      "Open Magazine",
+      "tandoorikitchen.com.au",
+      "CNA"
+     ]
+    },
+    {
+     "title": "Cyberattack Takes Australia’s Biggest Supermarket Offline",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZjZ4LU0tZWduNGV3a1lQLTVkdC1kQktIbkN1YmFKX05sSFZHYV8xR2VWa0lnZHhDNmhsZVdsY2ROODFpSWVjRWFHOUd0TWtLdlFuSFRuM0doYXp6eXRHak5rZ19wRm1YYXRUcERjM09zNTBwVDFGRGY5WHBjblpkN0huekY3UVlhNmhGT0tLRHItdnlZ?oc=5",
+     "source": "The New York Times",
+     "published": "2026-12-09T08:03:16+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -464,46 +548,41 @@
      "also": []
     },
     {
-     "title": "Australia Post cyber breach hits millions",
+     "title": "Cyberattacks hit Australia’s top grocer as AI-enabled hacks mount",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNM0xYUlp4Z3VZZU9qc1plVlNKamhhanNEWU1DMHdDaUtPSFUzRmpsV1dJbkJpcEhzR1AxZGhZdWdLWUhqc1VjUjBCenRMbDd0NzhhR2dSOU1WQ3JjNVVXMGs4MGlRbVlGM2Z4T2Jod29qclczV3owZXFiek9kX0REOEx1dlA0bDFpUmhyMGI2NmxxQW1nNkNjNEVCaGlESDBBLVR5NERULWc5SjVsOVpPNm02aWNNMFd5QWZhZkU5RUlQSmNsWFBXUXFJdXB2YnRiTnVMTWRpQ0ltTU9jSWl2NlNaak44MDNpdFozWk1GejBRS0hkc1paZDFTVEliZXdoQWtnbHZmVWF5a0tQ0gGSAkFVX3lxTFAyb1ZGV19TNXNtOEhVd1ZDd2hqOVNPaDRUQmg4TkNzcEYxUVJlT2FLQUw3ajNhUHQ3S1JwUm04LVF0TDhxVm9IeGpJV3YyMG1icEFDVjY1VnU3VmIxR2hFdGtrU2lrRnBvbTdZZTlGak8tVGdRcWZJN3FCMndmcHVrbC05eUFPakJUWlQwN2htNkJPWFlhYW1hTW81VDBQYTBtZ0F3YWR1ci1nQ0pmWFpzQldPanNuRE1lMFF3TTdVcEJnZTBrTEdIRmtGS0JZV1l3YmFyOFVCaXhiYUJ4V1dFamdXd2dJLUFYRFVSSjVnVXFmWTVoR0VzSUxCS1I1Rjg4cDF1Zl9BU2twVjdjV3lfaFE?oc=5",
-     "source": "News.com.au",
-     "published": "2026-12-09T00:00:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNzhENU1tZXJMMERyM2M5dEFGU2VZeXdrQlFjNU1xVGFwR3Y5RkhoRkVlWmFYaVRYcjJwRlIxRlB4YzhUYlBwa25POWFiS0NONGlzU1pZczJHV29rRVduSTI4cVhXOExXTURySmx1Tkc2bFJ5bFotRGw2SzBoWVBDZnA4UUtKTEVMaWJMMlUxLWpIUmNtNWNFOFNGT2VFUU81OUdfdS02cGzSAa4BQVVfeXFMTUZHMDhHVURzLUJMa3FCV3RtUEF4WWpGWXBQT0ItWUdXZnQzZUVaWHItUVhBNHlvUTFYbkFxYzdJWVdzYU9FMmQxanZYSDZjOThQXzZtX0VIVEhuSDNuMGozX0FZcDd4czFOMk9McDBmcHpDRXd4MTJHQWlmQ3c1bmJfaXUxcWhlcWxXUFphelEzVVdsLWVaSjFzVXJhbmo2bGhyaFZHTDZQUS12b3VR?oc=5",
+     "source": "Al Jazeera",
+     "published": "2026-12-09T08:02:27+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
      "tags": [
-      "Breach",
+      "AI",
       "APAC"
      ],
-     "also": [
-      "News24"
-     ]
+     "also": []
     },
     {
-     "title": "Australia’s Woolworths says online services remain offline after cyberattack",
+     "title": "Why corporate Australia can’t keep pace with AI hackers",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdDJjeGdMUG9hSGw2VkNMbG1YeUpYUm9WQ2xGS2x0REM0dkQwYlVHXy1BRThEaVhPWk10blBYT0pJOENMcXNPd1V6WmM0NGcxaGxsb1NOOUJrdEt2Qzh6RkpVR0xHQkdSTzhZRlRzVlQ5OUt2a3YzUjE1U0FZOWh0VUEwbnloTmgzWllTVFN4akV6SUlsLUJfLVdEUzZlaEFnZjNrbjQtdw?oc=5",
-     "source": "WDEZ",
-     "published": "2026-12-08T23:27:38+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNR3VMWWFEZ2lOQU15eHRkaGZfa0NUVHVjdVNNZ05hSUhvcFR5SW1VV0w0V29pek80N1diVUFWMkdkZl9MV1lUaHZMbDJod2JiaXZydmNVcXpUek9DUFJYVlhjeFZvS1Y0eXlLeUF0d1pHX09fSDlNU1VTSWRhdHRucWNoUkVvZnhYUTBQVENyNFl2QXRJOFl6NzBZQ3VPeXRMYVFNTV9wcU50ZWlaakcwLW5MdXdZck1TMVlUWkdxVHQzSF9JU1EtSG1JMEVNUTY3S1dqYVJtNG01c0dEUFJLTA?oc=5",
+     "source": "The Nightly",
+     "published": "2026-12-09T07:13:57+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
      "tags": [
+      "AI",
       "APAC"
      ],
-     "also": [
-      "Arab News",
-      "CNA",
-      "www.marketscreener.com"
-     ]
+     "also": []
     },
     {
-     "title": "‘Nobody is safe’: Cyber expert’s stark warning after Woolworths, Australia Post incidents",
+     "title": "Cyberattacks target Munich Re and Australia Post N Coinbase strengthens its Cyber Resilience",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa210OXhEQVpudUlrN1Y3MVBRYXhpWFlMQUs5SHI3UkZ3c2dxX25rNUdQTkJRMHl3WnRlSXNTanNDVGpXbXFKdk5paU5ITFBjbFNRellsRExSQkFBeGR6S195LWRGb3RHQjhCUzdRTlRCWlFsWXVPYy0tVkNCSDdDbDNjWkVUTnlkSXVFOVdNaFR4Z1VoX1pHbER4eng2TzZZeWp1dFBlcmZCVjZzb1MxdEJ0dw?oc=5",
-     "source": "Nine.com.au",
-     "published": "2026-12-08T22:01:29+00:00",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYldjUlE4aDJUMWxwQUVWaEVkVEhTU3JPZmFkSU1Ra1hDcnBJYmpIUmoyWVlwVW9HUjdEMDdRMllURENNenVST1l6YzNueFBxYXFvRG9kbkE1b0ptNVZZbXR0M19NcFZTM0xFaWdkUUlpRnNvRzAxdllFUHh1UVJNU0RTLXY5ODBHUHozQXhTa2c5OWx5WWxCRVloS1V5aE10QXVLbXFLdFMyeXhzVEN0N043QTBDdUxEMl9QNW1haEdsRFpsejRteS10aGY?oc=5",
+     "source": "Cybersecurity Insiders",
+     "published": "2026-12-09T06:46:19+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -513,11 +592,11 @@
      "also": []
     },
     {
-     "title": "Cyberattack leaks personal information of 5.7M users of South Korean digital wallet service provider",
+     "title": "Why do major data breaches keep hitting Australians? The 31-minute problem",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQR1dIcmh6cHFXa25UX0FjUHdUZWhGSWhJMWMtdHZXZkZkZ2gwTlV1RkxoQmlHVVBabzR1alJzSFpreHFTYThLbTVUV3FmTUdYVGxRVl9yYVVGeWRDNnRON3hUOENKQm5INUQ3T3JHakdONklyUjVxR0l1aEdSc1FaS0NZXzNZOFlhR29pdWZyZG40THhydl9YNUp5UzQyaC0zdXpNSW1KcV9mYnE2WHFIWmJKU0JKTm5IOEYydEVXTGQyUU5IVTVwN1dnWUhlQ1F2eWZkNzRDLVVvdEJOQWc?oc=5",
-     "source": "Anadolu Ajansı",
-     "published": "2026-12-08T15:46:06+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ0VSTDhBbjNnVGZ2NmZmcXdFR0Y4TzBvRUJGbGxYcGg3a0p0c0Y1aXZHbUltZXZ2RkdnMWtBSU1yQk5mQVVDUXJVbzd0VExWZlpCLTlyamp4UWVDS3BBV2pha1pPNkNjNFNXejlneHV5bFJ5WlNNSV9LVlFBYnl5dzlRY1BXNFd2QnpXUE5QOVZGMGhHN0szVVZGcjJNcC1zYlQydmpZNGZXSmZZNjFyOEFsdXlKS2R6S0h3?oc=5",
+     "source": "SBS",
+     "published": "2026-12-09T06:37:37+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -527,137 +606,58 @@
      "also": []
     },
     {
-     "title": "South Korea: Cyberattack exposes data of approximately 6 million customers.",
+     "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQVQzenZjNjEtSzhTOFhuYVZJLUExeDFUbXU3NE9MclhPcVFBanZCNnZEdU5oWjhxWGZDX3JySVNKM0dxLS1SMmpzbFJDQmVnM3hZaC0ya1lLYUN0Y0hIbkxHTTc0OGJxanViVWVFckREUkt6WTJQb3BmeFNfcDk1YzdDZXpNNmlaRE1RU01hMy1vbEU?oc=5",
-     "source": "Vietnam.vn",
-     "published": "2026-12-08T13:29:59+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "South Korea's financial sector continues to be rocked by data leaks.",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcnZubV9TV2l0QjNwc1FWbW9EaXZDTHdQN2hidldFTzQ5NUJXZWh3VjZHWkQ2TFh0aUtoeVBROURuWC1BdlpPQ3hFc0FJb0RzTnM1MmR1eDVfRVNUQnFaTkhESmVKbVpnZWtUeTBfanc1MXFWb1dhYS1mWXZfSGxYUktXZVdnbnNJSmpTQ3FkZHpmMEpUZzlpQQ?oc=5",
-     "source": "Vietnam.vn",
-     "published": "2026-12-08T13:22:47+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "South Korea's Hyundai Card Data Breach Hits 800,000 Merchants as Hackers Target Korea Securities Depository",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJWmJRTTdoTmNXMWJkSU9uN2lCek5fdGhmb2l1bUFRazR0bUZzTHlwUU96RURRR3NlcUpJRV80M25ieUVJOGlCcXF1dlBVMG5xemtncl96X1Z1YklldFZCMUZUeUhqc05lTEp0bHFFeDRBTjltSEE?oc=5",
-     "source": "BigGo Finance",
-     "published": "2026-12-08T12:35:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": [
-      "TradingView",
-      "CNA",
-      "Brief IA"
-     ]
-    },
-    {
-     "title": "North Korean Hackers Use Fake PDF Documents to Take Over Computers in Japan",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5tMHM3SEdzb09BVnpoVXBpNTM2QzdOSVlVODdCVmUyaW16R2VrMm90Q2R2Ry15OVZ6UDloeEFhRGlETl85ek9NM0JSeTdYa1dfWFlJ0gFYQVVfeXFMTmoxS19ITnVoRTBMT3pnckdlQVdMZ2FBRGNpcGJVSU0yNDNkTGk4Nmt3QW56OFR2eElsQzVHM3hhMXE0QnZUbHhBU2lrMUFDa2VwMVZfT2FaZQ?oc=5",
-     "source": "GBHackers News",
-     "published": "2026-12-08T12:17:54+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zSXFfbFFtU3lOeGcyREduanVMcGtBaHM5TW5GRnlMaHdxU2oyNlBybU1Ba2Z2UTBmcWFIOGdWem5QaDBxYnUtaDZkNXpZa0hUaXJNRThmdlg0b2M?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xMkc2eEZtN0JnSm5oUTBwWkpDZmwxRS1oT0czRUROdERZd1BTblhLcWdOT0gxbDhodjE4MHRkdjVuZDNFeUh3U3VqSkdUNTJ0T2FnVFpPa3N3Wm8?oc=5",
      "source": "BBC",
-     "published": "2026-12-08T11:35:44+00:00",
+     "published": "2026-12-09T06:25:30+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
      "tags": [
-      "APAC"
-     ],
-     "also": [
-      "Yahoo"
-     ]
-    },
-    {
-     "title": "Japan Closer: Yakiniku King Drops Customer Data After 10.79 Million Records Leak",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xRXJMVGdmQzJVdWFkQXpSSDBGd1FsczM2bzJJWWMxU3g2Qm94Wkd0OVlLS2ZnZDlGRnk5UGRzWFpHajJYOFg0OEVxRTJjeDFQVmc?oc=5",
-     "source": "매일경제",
-     "published": "2026-12-08T10:50:28+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
       "APAC"
      ],
      "also": []
     },
     {
-     "title": "Korean clinics, factories emerge as ransomware targets as AI empowers hackers",
+     "title": "Cyberattack Raises Red Flag on South Korea's LG Energy Solution Credit Rating, S&P Warns; ESS Disruption Is the Wild Card",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93LW13VUVkcURGX3kyZW85NGpkZlg3b05NLTVfUkk1LWxGMXZYWUF2Vi11ZkMyMlZvVm9aVThKZGZSZldwQUpUV05TRlNoMUxuTG9PenplUWlXZU9MLWNPcV9lYlN0M29RWkQ2NF9ROA?oc=5",
-     "source": "KED Global",
-     "published": "2026-12-08T10:45:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByd2JGT2VfZVh0bVBmMXU5NE1EV215dmdmbU9HSmpnYVhfeGYtcUlEeGNZclc5ZzZUX3BGcEhVWUJRRmZ1MnVZYUxUSFlsTG45Z2JZdWhfRVJMbXJNU3lnQW16WFRSd29JRlliWDNZSkFJbnN1dnc?oc=5",
+     "source": "BigGo Finance",
+     "published": "2026-12-09T06:06:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "South Korea's FSS Faces Security Staffing Crunch as Hackers Hit Financial Sector; Weighs Reorganization",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42MGlTVUd4V3NSY0ZBWmlidGJJYUdQaW9KV3EybFNGeDdEdEt5eGdUTnZJY2xNNXc0bmtTWE9sOU5QR0FWZWluV09DdUtGRkxTbjdPZWVnaXF5X2FGNzFYNS11OVJzanhOSzlmVTUtZTA0Wm1wbHc?oc=5",
+     "source": "finance.biggo.com",
+     "published": "2026-12-09T06:05:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Japan's Nikkan Sports Holdings Suspects Ransomware Attack, Disruption Spreads to Newspaper Page Production",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GdkI3SkU1MzR1TWIxMzFVSFNjMWUtd0FfTzFPc2lLWUQxUllCVTJGU2FzbzN2c01kZnVkSzNqYnlUMk5HWVJmQkVwbXIxaVg0bzV3NTEwMWdTczhNMUZvOW9ESW1INEttQ3ZmZWNRTHBVNmdnSVE?oc=5",
+     "source": "BigGo Finance",
+     "published": "2026-12-09T05:25:00+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
      "tags": [
       "Ransomware",
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "Australia Post cyber attack: Customer and employee information exposed in security incident",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTktsaG95WDI3elc0blRDbWdOY2FkcWZ6WlNyVG5yRFJtWUM0TDVvTEdPekhLRUhPZ0d4UkRrNFlBYnQtQUJGUjhfY1lfSi1GLTNiaW9CTFhiMHBIRDRQVUpFdTNwa1YxaVV5dHpvYjY4RUtKNzFMUGNxYUtYZjNUdzlFLUlDbi1YRlFiTEcyaEppVzZWeE5LOV9mVFZFQllJQS1wUVNoaEdnWlpkQ1RoRXdNVUNVNk9OWnFuelBEcllTR3JDTUHSAcsBQVVfeXFMT0pPZUhMY0ZPZXZHb2tWNUs5X1R4V3pzMlE1N2pHemNUdkk1RnhuVk9UVXB3SUhlYlNjTE1ZRGVPd1diSjJ1SVBCaTJBdFZNY0NrLWpDaHdfNGhxd2ZUS05uVERfUzhTdENFR2N2S2lBUDJmeEdxUGRQeGlWT1VVVGZrb05Od2dieWJnelVHbC1UWDJCVDNLMmFia0xvSE9BeXdQeTJqM1ctazdWanRTeko0VkowdEdzV0hIUlp6aE5MLW94SkV0Z00tWlU?oc=5",
-     "source": "7NEWS",
-     "published": "2026-12-08T10:28:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Australia Post has serious questions to answer over delayed hack response, says AG",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVUMtZFRjM3lmR1l1X0VaNWVFYy1mZlhQNFRrYVFSUWpzWWttbWFVMVNYWVk3NEsxcG40SWpqN0MzLUpfenN4YUZCRXRMaC1tc1REdEV3dGIyRFpYYzVsZW9pdW5SSXF0NmRIdy02NmcyNFNpUGs3enIxM0VRMVBzd1g3QzJDSkg5enFOWVpoR0RVVmpPRnUtZW0tV0hHcDBvcF90QWhYRmZFdTI2SzRvZ1VGS3I3SG4xcmpKTEZSejZNTnNJRUJ4ZDN3?oc=5",
-     "source": "SMH.com.au",
-     "published": "2026-12-08T09:47:02+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
       "APAC"
      ],
      "also": []
@@ -809,6 +809,42 @@
    "name": "Government Advisories",
    "stories": [
     {
+     "title": "Adobe Monthly Security Update (December 2026)",
+     "subtitle": "",
+     "link": "https://www.hkcert.org/security-bulletin/adobe-monthly-security-update-december-2026",
+     "source": "HKCERT",
+     "published": "2026-12-09T03:00:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Google Chrome Multiple Vulnerabilities",
+     "subtitle": "",
+     "link": "https://www.hkcert.org/security-bulletin/google-chrome-multiple-vulnerabilities_20261209",
+     "source": "HKCERT",
+     "published": "2026-12-09T03:00:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Samsung Products Multiple Vulnerabilities",
+     "subtitle": "",
+     "link": "https://www.hkcert.org/security-bulletin/samsung-products-multiple-vulnerabilities_20261209",
+     "source": "HKCERT",
+     "published": "2026-12-09T03:00:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
      "title": "Siemens Mendix OIDC Provider",
      "subtitle": "",
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
@@ -914,18 +950,6 @@
      "published": "2026-12-08T12:00:00+00:00",
      "date_only": false,
      "summary": "View CSAF Summary Siemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Android Multiple Vulnerabilities",
-     "subtitle": "",
-     "link": "https://www.hkcert.org/security-bulletin/android-multiple-vulnerabilities_20261208",
-     "source": "HKCERT",
-     "published": "2026-12-08T03:00:00+00:00",
-     "date_only": false,
-     "summary": "",
      "extra": "",
      "tags": [],
      "also": []
