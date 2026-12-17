@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T06:13:22+00:00",
+ "generated": "2026-12-17T13:28:52+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -435,6 +435,186 @@
    "name": "Breaking Threats",
    "stories": [
     {
+     "title": "Germany commandeers Android malware to alert victims to device infections",
+     "subtitle": "",
+     "link": "https://therecord.media/germany-android-malware-infection",
+     "source": "The Record",
+     "published": "2026-12-17T13:00:00+00:00",
+     "date_only": false,
+     "summary": "Germany’s cybersecurity agency has commandeered the command-and-control infrastructure for a strain of malware that comes pre-installed on cheap Android tablets to send a pop-up warning owners that their devices are infected.",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+     "subtitle": "",
+     "link": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+     "source": "SecurityWeek",
+     "published": "2026-12-17T12:34:51+00:00",
+     "date_only": false,
+     "summary": "Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases. The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
+     "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+     "source": "BleepingComputer",
+     "published": "2026-12-17T12:21:42+00:00",
+     "date_only": false,
+     "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+     "subtitle": "",
+     "link": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+     "source": "SecurityWeek",
+     "published": "2026-12-17T11:53:15+00:00",
+     "date_only": false,
+     "summary": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeared first on…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+     "source": "BleepingComputer",
+     "published": "2026-12-17T11:19:46+00:00",
+     "date_only": false,
+     "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+     "subtitle": "",
+     "link": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+     "source": "SecurityWeek",
+     "published": "2026-12-17T10:54:33+00:00",
+     "date_only": false,
+     "summary": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWeek .",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
+     "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+     "subtitle": "",
+     "link": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+     "source": "SecurityWeek",
+     "published": "2026-12-17T10:37:49+00:00",
+     "date_only": false,
+     "summary": "CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances. The post Code Execution Flaw in Cisco Firewalls Exploited in Attacks appeared first on SecurityWeek .",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+     "source": "BleepingComputer",
+     "published": "2026-12-17T10:00:00+00:00",
+     "date_only": false,
+     "summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Scammers deploy new Android and iOS malware to target victims’ crypto savings",
+     "subtitle": "",
+     "link": "https://therecord.media/scam-malware-android-ios-ghostbroker-darkswordbroker",
+     "source": "The Record",
+     "published": "2026-12-17T10:00:00+00:00",
+     "date_only": false,
+     "summary": "Researchers at ESET identified previously undocumented malware that crypto-thieving cybercriminals offered to victims through a bogus investment platform known as AuroraEx.",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+     "source": "The Hacker News",
+     "published": "2026-12-17T08:47:35+00:00",
+     "date_only": false,
+     "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+     "source": "The Hacker News",
+     "published": "2026-12-17T08:36:28+00:00",
+     "date_only": false,
+     "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+     "source": "The Hacker News",
+     "published": "2026-12-17T08:30:11+00:00",
+     "date_only": false,
+     "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as…",
+     "extra": "",
+     "tags": [
+      "Nation-state",
+      "Phishing"
+     ],
+     "also": []
+    },
+    {
+     "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+     "source": "The Hacker News",
+     "published": "2026-12-17T08:01:26+00:00",
+     "date_only": false,
+     "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to…",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "AI"
+     ],
+     "also": []
+    },
+    {
+     "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+     "source": "The Hacker News",
+     "published": "2026-12-17T07:14:15+00:00",
+     "date_only": false,
+     "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites…",
+     "extra": "",
+     "tags": [
+      "Exploited"
+     ],
+     "also": []
+    },
+    {
      "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
      "subtitle": "",
      "link": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
@@ -485,6 +665,20 @@
      "extra": "",
      "tags": [
       "Breach",
+      "AI"
+     ],
+     "also": []
+    },
+    {
+     "title": "Switzerland warns of surge in cyberattacks on its critical infrastructure",
+     "subtitle": "",
+     "link": "https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure",
+     "source": "The Record",
+     "published": "2026-12-17T00:00:00+00:00",
+     "date_only": false,
+     "summary": "Critical infrastructure operators in Switzerland reported more cyberattacks in the first two weeks of December than in all of November, the government said Wednesday, blaming the surge at least in part to hackers using AI agents.",
+     "extra": "",
+     "tags": [
       "AI"
      ],
      "also": []
@@ -573,15 +767,153 @@
      "extra": "",
      "tags": [],
      "also": []
+    }
+   ]
+  },
+  {
+   "name": "APAC Watch",
+   "stories": [
+    {
+     "title": "Hackers targeted over 11,600 unpatched servers in Vietnam to install malware and steal data.",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMjFBR1p2d0dSdE9jUDNETTJVc3VydlIwekVXYkEyckxrOVpHWlBya3NtX09ENmNScUlfS2FhWEpEMzRsSkIyeDlweWtuRW1ra25iWjhYXzZ1cDJzeU9NcEZiYTl6cEJRckdpWXE3WHZSLTBNdkFlWVE0cFBweHA2aUFGdGlmTkFtdDl0WW9MZFN5N2p5RUs4em5VbnJEZEpJYkJ3SWFHajJNMlhlWnJxZTc5cjVEUVVN?oc=5",
+     "source": "Vietnam.vn",
+     "published": "2026-12-17T13:14:55+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
     },
     {
-     "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
+     "title": "Australia Rejects New Zealand's Cyberattack Stockpiling Advice as Attacks Spread",
      "subtitle": "",
-     "link": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
-     "source": "The Record",
-     "published": "2026-12-16T20:43:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaFRtN1J5eVNIVFpEaUNFdVFFNHpvMTBhRjlEVFVRWkFuaWhrMXZjN1c5T1ZSbmxjaUFCb21aeWVzZ1RESjhYYksyQ0xTRjlmNm9rOXhta0RxZUd2eGhRcW43XzJaVHpVYTYwMEM1MFJfbWo0UzZVM19sYnBRajRZS2pxQWNlS0dWTmlNRG5qQTZYWDZhT3BtZnAwd2ZXemY2eTB3cEZid08?oc=5",
+     "source": "International Business Times, Singapore Edition",
+     "published": "2026-12-17T10:16:01+00:00",
      "date_only": false,
-     "summary": "A national cabinet meeting that will be convened next week will involve discussions about artificial intelligence and the recent cyber incidents, the prime minister said.",
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Japan's ASKUL Swings to Profit After Cyberattack, but Customer Losses Keep Recovery on Track; Full-Year Revenue Seen Up 22%",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xeXdzel8zNng3RnAyTVBSdk9iYmRVS2NfcEpvYl9Ra0pyeHAwQ3VvRDZ3ZkZlVTVRTy1GT3h5Nnh6d0syVW5fNWJMdUFMUWY4bFowTFVWOTBPRHdEVUtFaFpxM3k1OXJYQmJHSnkxYWI3cFp6d1E?oc=5",
+     "source": "finance.biggo.com",
+     "published": "2026-12-17T09:55:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Cybersecurity In 2026: Data Breaches, Ransomware Put India Inc’s Cyber Defences to Test",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd2dtWF9aZWlFc1ZhUWd0d3NyaFpkMENXV0pHeFp5UXlIdV9UQnI2bmJ4UUJFY3lxZUJ6YWhwWllKNVRKNTJ4dFdNMUw5eUk3UGNBTEdZTV95ZGh5c0VpQVI1N1B1amV3Y3NIcldjUktYQ1hyVW5sbDJJQWQtUUZRQ09qVHpLdjVYaEpoQlZnbEFUN0JqeTBJRVlDUlBEUWlaVzYtSERyck5wNHoxWllndmxZRkpQZWtlMWhYZ3dJVFlIRE5xXy12SUt3QXJoMFRwQUc0Q2pab0NmUQ?oc=5",
+     "source": "TradingView",
+     "published": "2026-12-17T09:26:07+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Ransomware",
+      "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Watch Why Australia Is an Attractive Target for Hackers",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNREZyUVRKTE9CTWs3bWJrcGJjRTc1RnQ3U2piU3lELXoybEVnZWhTc0VmbjduTlVzMkpJeDRQRWYzZ2c5NGtOOTNUMFYteFBSNHBfTWpRV2pNUDdDc25tTGJyajl2ZXFwQV9hYUp6REhyR0ZYZVlEUE1oTWJqYmlOcGdKUWZwQ3B6VkM5bmlSbFFsLWZQT1dWRFVzUWJzSjJQUEpJbjY3NA?oc=5",
+     "source": "Bloomberg.com",
+     "published": "2026-12-17T09:19:46+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Australia hit by wave of cyberattacks affecting over 60 companies and agencies",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1eU9LWVdka09nT3dNQUJuRE1jVmtUOUxKMkNfMTNfSE1jVDNQODFweGdqRlRKSlIzS0RSc3NGb2U3LTNCdVRoYzRVVTZKTEMtREdoakM4d2tQZzBNdGJ4QWw2cWdtUzI1ZHpkMFJja0d6MVJ6aXc?oc=5",
+     "source": "UkrMedia News",
+     "published": "2026-12-17T08:18:34+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Yotpo Data Breach Exposes Customer Information From Major Australian Retailers",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQng1TmNMaVBBeUFOeVcwMUZ0QkdfQm1MbGcwNnB5Qnc1VngtZEMzNWU5LWduYm9ScGZTUG01YWhhMkpobHJGWm5vdVprNm1ySWV1T1JMZWwxcVUxS1Q0Y2JQVFJwT2dVcmxRNERTM2MxMC1KNGR4d2NEd2l5Y0hreEJseDcxUGs0akp4c2d1elZHYTl4VTkwdllaeDhkM0drdFotby1XcGU5UE1TZUo1LWRWRHU?oc=5",
+     "source": "International Business Times, Singapore Edition",
+     "published": "2026-12-17T08:14:21+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": [
+      "www.suaralandak.co.id",
+      "ABC News & Headlines – Australian Broadcasting Corporation"
+     ]
+    },
+    {
+     "title": "South Korea's Kakao Delays Kakao Work Transfer to Headquarters After Data Breach Affecting 5,000 Users",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jUy1kUUxYbHFLT3BRYWphenptcjNsMmxyVm9URkRuYUExQkk3SlpBam1WNTBEREg2S2pkdDgyLUxiWmQ4eUVWRmY5OXBPOXBuWWlJQkY1TzB6eWRBSnRrRDExMzVvcU5EeTJONkk4VTVORnE5bkE?oc=5",
+     "source": "finance.biggo.com",
+     "published": "2026-12-17T08:05:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "The Edge Malaysia confirms subscriber data breach, urges immediate password reset",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdjhGSUhkdC1jYjVIU3h4Z21BYnhNM1dOaTJSNktRc3dRYlZ6cU5uY1J2a21LeDllM3Nsa0NQcHV0ZmRjenZETS1UdHl6RzRBWnFDbVZNUW9EV2tDeUhGQ0JseXVkZS1fdzRZbnlTd1NBM3BDUS1VdVI5dlpTUV9kX1c2WnNtY2ZmMnZOcUkyUGRtMFhNTEVKcW1Da1FjMGNxeEtoNDRTWXNnT2NoQ2NqLW1ULTUybmpUTHlpTU9YY1FIaEFESkFZemNFT2pzU25hSlRqeg?oc=5",
+     "source": "Malay Mail",
+     "published": "2026-12-17T07:41:51+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Korea's 4th major bank suffers AI-driven cyberattack, exposing 14,000+ records",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa2tSaHpBN05RaDB2cFFjTDdBR3h1cHJKSkw5OEVVSGFXbGpqQjhhNUFWdnQwTmZFOFRlcVljZnB4NXI4UHFNWWVsUHk5VU96OGxnUjRCc1BRX3NRWW94cWVSQ3hWSHZpWHNFVXo4bXFTNGNFU0FJRWFYdzY0T1I5cGxxV2VjNzdlLWZZaDJmMExXZ0RYN1B3dmlKWTktNjFjdFluX3BkaTBLOTMyaERDdTU0QnJtd3JSOXdsRDRBdDA?oc=5",
+     "source": "NewsBytes",
+     "published": "2026-12-17T07:38:02+00:00",
+     "date_only": false,
+     "summary": "",
      "extra": "",
      "tags": [
       "AI",
@@ -590,199 +922,36 @@
      "also": []
     },
     {
-     "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+     "title": "Australia's Woolworths warns of more gaps on shelves after hack",
      "subtitle": "",
-     "link": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
-     "source": "Dark Reading",
-     "published": "2026-12-16T20:38:20+00:00",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUm52RmVIM2V0ajgzNi1RbldhUldaa0dtazBaOUpCWkc2YlJfc1VwX2JUQkJmQkVMMXdpa2ZSaUJiOC1hMXVQbkRRWTZ1M1JVdzhLTXpWaDJRcUtnRUVhS0Q5OUk4QzFSNFZjY1lxemVpWUNHZURlTmF0bzJTaC15eHZ1OG5mUWVqTk5YQk5zOA?oc=5",
+     "source": "eNCA",
+     "published": "2026-12-17T07:15:56+00:00",
      "date_only": false,
-     "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
-     "extra": "",
-     "tags": [],
-     "also": [
-      "The Hacker News"
-     ]
-    },
-    {
-     "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-     "source": "The Hacker News",
-     "published": "2026-12-16T19:26:51+00:00",
-     "date_only": false,
-     "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-     "source": "BleepingComputer",
-     "published": "2026-12-16T19:04:36+00:00",
-     "date_only": false,
-     "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
+     "summary": "",
      "extra": "",
      "tags": [
-      "Exploited"
+      "APAC"
      ],
      "also": [
-      "The Hacker News"
+      "Free Malaysia Today"
      ]
     },
     {
-     "title": "States sue AI giants to halt development of new models",
+     "title": "About 38,000 people potentially affected by Drinkies.sg data breach: Asia Pacific Breweries",
      "subtitle": "",
-     "link": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
-     "source": "The Record",
-     "published": "2026-12-16T18:54:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOGlxalNuVEgxb0RRV2ozeWFxMEpOSEJtal9pM2RJemk4Y0FlX09JcUFETWNYTW04Tnp1cTRsY2h4a0FDOFZQdzVXZ1dsUDU2aklPT0RWbWpkUWdvWUpDbkVPcDBHSElZRmVFakhITEtYSVh6UThJaVNZNGM1cXdUR0ZMcG8xMEZ3TFZSYmVWVUtGRWVPSDF3VUc0ajU?oc=5",
+     "source": "CNA",
+     "published": "2026-12-17T06:44:00+00:00",
      "date_only": false,
-     "summary": "The 110-page lawsuit filed in Rhode Island district court by the attorneys general of Rhode Island, New Mexico, Kentucky and New Mexico accuses companies like OpenAI and Anthropic of failing to heed the warnings of their own executives…",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-     "source": "BleepingComputer",
-     "published": "2026-12-16T18:15:05+00:00",
-     "date_only": false,
-     "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
-     "extra": "",
-     "tags": [],
-     "also": [
-      "The Hacker News"
-     ]
-    },
-    {
-     "title": "City of Omaha and surrounding county government offices closed after cyberattack",
-     "subtitle": "",
-     "link": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
-     "source": "The Record",
-     "published": "2026-12-16T17:24:00+00:00",
-     "date_only": false,
-     "summary": "On Tuesday night, officials with Douglas County and the city of Omaha — the county seat — said its Health Department, General Assistance and Veterans Service offices will be closed on Wednesday due to the cyberattack.",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-     "source": "The Hacker News",
-     "published": "2026-12-16T17:00:55+00:00",
-     "date_only": false,
-     "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-     "source": "The Hacker News",
-     "published": "2026-12-16T16:56:17+00:00",
-     "date_only": false,
-     "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The…",
+     "summary": "",
      "extra": "",
      "tags": [
       "Breach",
-      "Supply chain"
+      "APAC"
      ],
      "also": []
     },
-    {
-     "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-     "source": "BleepingComputer",
-     "published": "2026-12-16T16:46:07+00:00",
-     "date_only": false,
-     "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
-     "subtitle": "",
-     "link": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
-     "source": "Dark Reading",
-     "published": "2026-12-16T15:48:55+00:00",
-     "date_only": false,
-     "summary": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.",
-     "extra": "",
-     "tags": [
-      "Phishing"
-     ],
-     "also": []
-    },
-    {
-     "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-     "source": "BleepingComputer",
-     "published": "2026-12-16T15:28:51+00:00",
-     "date_only": false,
-     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary…",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": [
-      "SecurityWeek"
-     ]
-    },
-    {
-     "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-     "source": "The Hacker News",
-     "published": "2026-12-16T15:16:11+00:00",
-     "date_only": false,
-     "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-     "source": "BleepingComputer",
-     "published": "2026-12-16T15:00:10+00:00",
-     "date_only": false,
-     "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
-     "subtitle": "",
-     "link": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
-     "source": "Dark Reading",
-     "published": "2026-12-16T14:46:24+00:00",
-     "date_only": false,
-     "summary": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    }
-   ]
-  },
-  {
-   "name": "APAC Watch",
-   "stories": [
     {
      "title": "Australia’s Woolworths suspends online shopping until 2027 as cyberattack fallout continues",
      "subtitle": "",
@@ -796,12 +965,23 @@
       "APAC"
      ],
      "also": [
-      "Newsmax",
-      "News of Bahrain",
-      "The Korea Times",
-      "Modern Ghana",
-      "France 24"
+      "AP News",
+      "News of Bahrain"
      ]
+    },
+    {
+     "title": "Cyberattack fears prompt Australia and New Zealand to urge citizens to Stockpile Food, Toilet Paper and Cash",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcW1JV1ZBLW1nLTFJUzBSMGcyQUs4aW1ha1l6T2ItcTVLODQtQ3VIRkF6Wmk1dklwZEkzQ3hrYXJBakl5SVl0ZU9pREVCRFV5UVdPdGNUZjA0YUs5dkhYcGFmMkkyTXpQM0xtWGl2WmlsdmRSSXd2cjJDdXBZejJsTTU0ZTJhZW5JVTFfTW9qY05ENWFTWUt5SU56M2x5ZXl1S1Y0RnRJVXlVbXRDOWJtdVJHYlFqdWp6eGxyM25qQ25saS11djlZb2JiOTJObTBzU0ZpSnhpd280NGpvZkVOdA?oc=5",
+     "source": "Cybersecurity Insiders",
+     "published": "2026-12-17T05:40:49+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
     },
     {
      "title": "Australia warns against panic buying as Woolworths hack leaves some shelves bare",
@@ -815,199 +995,6 @@
      "tags": [
       "APAC"
      ],
-     "also": []
-    },
-    {
-     "title": "Yotpo Data Breach Exposes Australian Retail Customers",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Kb3FhMW5SOVpQeTdLSzhHbVVGSDRxV0sxX3QzSGxiQmI2Y25qUjFzZ2cwTjJrYlhTVTg5SWdITEJIa2ZSRWRJN2FCNkFFeWpQTXdQeUJqLUVlb3NrS0thcXFHVmIxbG42ajcwcA?oc=5",
-     "source": "www.suaralandak.co.id",
-     "published": "2026-12-17T05:36:08+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": [
-      "ABC News & Headlines – Australian Broadcasting Corporation"
-     ]
-    },
-    {
-     "title": "New Zealand and Canada issue cyberattack advice, Australia faces business disruptions",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTEJ4aXBOTHdwSVpFTVd1dmw3WUtnYlNjbm1tNVFYakVqRUFwVFpkbFJjZjZBSVJSTWZPOWlUX0MzcVgwbGZUT1VTbVl3bmZxdllhWFVqcUJQQTR2dk1DNy1aRlZ5QkJndThGZkNoSFNCNVA1eE9zaVpmLTRYS25QLV95VjVuWjBzODN4Uk9LenJ6aHQ4ellPSE92bG43U0FjLUYzc1hRN0x6R216SGJvMndObWVfN1ktRzUyOXVMaG5DNGJ0TnRn?oc=5",
-     "source": "The Indian Sun",
-     "published": "2026-12-17T05:29:56+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "South Korea's AhnLab Surges 500% on Cyberattack Fears, Breaching 300,000 Won Despite Investment Warning",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFTlFkczc2MTZ4SjctV0h2N3VaRTJ0cW54LUJXUWJlN0EteUNXMmNsTnhxOVFGRjlySmNCV3psZFN0R0J4UGl3bUlsejZ4ZGxLRVZXb3hNejNQdC1JX0p6YlcwazJrcEw2ckNMZDBxcWF2NElkZ1E?oc=5",
-     "source": "BigGo Finance",
-     "published": "2026-12-17T04:55:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Australia’s Woolworths warns of more gaps on shelves after hack",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWGRRWHBuaGhkX1VQQnUzZTlSUVhjWHZJZ0VMX0pXVEJwWS1wbDZiSkhzMTJ4WEhkZWczV05oWGlqbmQzTjJST0toRldCY1prOVo5a1N4cjhacHlmU3VqS3NBYzBwOWRuUzhKQUluNWQwWDdVRWtTSkZNSXUyWmwtWTN5UmFXMkxuYS14aXd3X0NzX1lIejV4X294S3hnUlFxV0pfYkpZWFJNbnk5c1NOMUY4WkhLai1PU3VZT3VUT0ttZzZG?oc=5",
-     "source": "Free Malaysia Today",
-     "published": "2026-12-17T04:11:21+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": [
-      "Digg"
-     ]
-    },
-    {
-     "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPeS1NX0dNeGdEZEQ5LWo1Y3lVSjg2clV4cXUySWJiUHVEZnR4RGw4M0pNcTNIZHJ2eXlyUnJ0S0ZPY1RhWGJhU3dJZEZUY3hMSzhSZ3JsZlVQclMyeEtheFNiUmlnMS1wTGtldldTYlFROFQzYm9MQTFlVUNUNHhYSmluUmpaTktxTEptLWJyQ1ZBemQydlBhVk5IaFRYQ3BWR3hIUmZfT3lkNVB6M084T0N3eGZ1WTB0aU9hNGpTdmU4RmdQX0tTbUhKb0laR0JjWGhZQnVleDMwcmJESzVHaDZIclpLOFgxcjZVWnB5VWhoZklCbmpSMFhwdHZPWkVaTVYxRjVjOWZRNGc?oc=5",
-     "source": "The Guardian",
-     "published": "2026-12-17T03:07:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Real reason Australia’s cyberattack wave is about to get worse",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeFdEVGltQnFnTTlONlcxeTJ5a2dvQmpMT0RBMmVXamt0VldRazU5TGZuN05kODNVODc5OFFSYTNHQk1HSmZqT0FoM1RNdTVweUFHLTVyb2JEYklyTV9QcXR4T3otU0VXVW9kMkxVN3NYWXduYnB1TGllU3VOT3pJaTlHX0xnQzh2TFFLU09mMzdiR1pNTlpMNnIwODA4OTlRUTMtTXlpb3lRZ2NoRmZMQk5XVDBsY2lPanBhUDlNbTZoM3huODJibkdTcy05akF5d3pzdlFYZlNpY1VmQUdDM0pB?oc=5",
-     "source": "The Weekly Times",
-     "published": "2026-12-17T02:43:12+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": [
-      "The Australian"
-     ]
-    },
-    {
-     "title": "Personal data of about 80,000 clients of Singapore-based Chan Brothers Group exposed after data breach",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWlEyTkk4bjNQS1JsYVVKbFV4ZXpBalgwcDdENXRzRGVxS0kwcEFXcE1nMkdCR3MtUG45Umd2NnR1Q0JKRll4a1RJU1gtR0wtQy1lSWdQcExGbm5HazlkSnQ2MlBJNERmeEVyQjFSSHRBc2JkdjFRZFAtNEN5c0thOWVSSEtObUVrRUJfdy1JbHpsMEE2dmJMN3U1djEyaFBTNzBwLUN1Q2ZOcDEzUldtVmlNSDZFTnBRY1Z6SzRZTnZvSFoyN3c?oc=5",
-     "source": "Asia News Network",
-     "published": "2026-12-17T02:13:48+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Japan’s Rakuten Securities to Pay Customers Over Data Breach",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaldMYldzaTJ1MFQtY0s5TW5QM19idjlOa0c0NVlVWU1FWmlpUFB3bmVHZ2lHVHBHLXM2NmRXaGdudzhDdy1OLS16ekk0X1RHUXpwTlVOQU1mSWMydTFFVl9kVWZDZTk4WEM4dGwzV3JHN1NTeTctTFBRZTV5dUpwVjh0R1pMdGF4V2ZrS2Yyc0tvV1JqYjNDQ1I4R1lhYkxGbXc?oc=5",
-     "source": "Regulation Asia",
-     "published": "2026-12-17T02:04:03+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Australia's opposition plans to summon Woolworths executives over cyberattack",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcGlreWpyY1d1dmFCVUcyV3hoYzE2UjZaUVd2NHVzMzlvbHpsUFJFOU9UY3FGZ2ZjakkwcFVKUFp1b2FtNXQtdWFHYjktdjJxZ29XWFFNTDhXN0lGRmllZEJEMFA4b2JSVVRLc1IwYkFYNHBkUHROQ1AzRUl4X0hWTlo5WWdEN0Y1QnIybWZsU1lfdXdaWWZQUHhVcWR0VDB0UkpDdzltZ2VJRlVDMHVSZ2xGOElFR3FJX1ZEZVkxaw?oc=5",
-     "source": "CNA",
-     "published": "2026-12-17T01:43:34+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": [
-      "www.marketscreener.com"
-     ]
-    },
-    {
-     "title": "Customers not affected in recent data breach, says Virgin Australia",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQWF3dHgyNkE2WGhQMFFEaWEyQjd1SHhoVjNRbElLVjRrS1pWdHd3MXk0OHpwZ085S0N5bW9XV2QxMmFoXzFXekhxTFNwZDRYNnJQX3kwZjJYNV9BX3R6cGtxRERSNDVwa29RaVNRYkQ1UTFlVVNnMkpGbzdDZWpPN25yaHZpc09xWk91QmQwTDhsVHJCUUNXcmY5ZXhFRHlOSW9FcE5KNC05YTg?oc=5",
-     "source": "Cyber Daily",
-     "published": "2026-12-16T23:13:16+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "‘Underinvestment and incompetent’: Inside Australia’s cyber crisis",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNbFVja28tWTdpV3YxX3dFbEVXOXkxVEs2ZEU0S09SUXZ0dWF6a3l2UF9aYVZWQWdVOWh0aFRJQ3hLaHRHMmJDMm0zbk04Ym1GRmVKRWhfOFRpOTd2VDl4Vm9lZEx1SDM1ckxZamtrUlhZZ0RPLUhMenBiSjQzR0trMXpFRGFZZVd5ZklkbXhkNVBOb0hyR1lacTZyamJSRUlZZk9FNmI0cmNlTHBoSUJQUDJEMTNzdzl4RmI4RFN0MnlyZDYtZW05Ql9UX09aWGxvRDlsa2ZiTDdXR1JsQU53c2ZrX1BTQnJ4UWRVT201TExNcFcyT2g2c2JHVlVBaUtRS2lweEY0RGFFSVROM0tj?oc=5",
-     "source": "The Australian",
-     "published": "2026-12-16T22:59:15+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Exclusive: STEM union Professionals Australia informs members of data breach",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSUNXOURnd3l6QkRCaldDLUZqUzJWV0l4ZGFrUXJqVVQ3eFIwR0lScjZlSWNMT0MzbHJXQjJQeVJDT3ZFUFY1U0lYc0pwdjhtaFh4aEt6ZHk2VTkyS05FNmkwb2RsWk8tR0w2aEgzaDZmQjFFZWtMVTRkUXZ2UFN1dnFHVXJFTWZmZFRrMjRYZXBLd3VxVGxLWndGOGNON2IzaXFLaExiWms4SlZlTGE0YUhoSEZ0SDg?oc=5",
-     "source": "Cyber Daily",
-     "published": "2026-12-16T22:58:16+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Why Australians should treat cyberattack preparedness the same way they prepare for bushfires and floods",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdzlXaUtCeFVQTVdzWUtaWUNRN1dhQmJrY3dxOW9hcEVqRmtTRGhnakZsS3ltSkFaM0U4TG5vU1Uxb0JpbXRDTFRvSnNycnZ5eUw2LWpSOVkybXd1UnU5MjBaWVh3YVZhXzB5aW4tX2tmSzItQWNjdVZWOEJXZDRYOHpFWklzdUx6bzZ5RURvQWpnb2JhS1RvdGE2b0tPUU9kRUhEUjVJTnFKWFV1ekZ2M1hFTjIwQWhoNEs4R3hJYjdIa28wRGI3a1FjYUpsNE55QVFNOTQtaFRFOVZD0gHiAUFVX3lxTFB4bl9GR1h6QnFoRUZDSUJGZVVIQjhNd2RhUVFOOFRaTGI5WWZGenh2N1MyaHoyUHNRSVVsU1RPd1J1WTR0b21LcTFQMDZmZWlSc2V1Vmx0UlhzY2Jfdzk2bnFSVVZhd1U4eTNad2g4TjhmUmNTMnhMM0prR2tRd1RuVG1TQmJBa2llN0tGMV9RU2x6NWRXb2kwLXFOTHk4UkI0YWFsUGFXU0xHcmFsRWxDTTNDb2RoVnliempKTzl0aU5KOEgxNHNxTWlrTDVNZzNSUmxpZ2lOWmt1cU1VUE5OM2c?oc=5",
-     "source": "7NEWS",
-     "published": "2026-12-16T21:35:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
      "also": []
     }
    ]
@@ -1177,18 +1164,6 @@
      "tags": [
       "AI"
      ],
-     "also": []
-    },
-    {
-     "title": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework",
-     "subtitle": "",
-     "link": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/",
-     "source": "Google Threat Intelligence",
-     "published": "2026-12-10T10:00:00+00:00",
-     "date_only": false,
-     "summary": "Written by: Chris Eastwood, Jayson Frost, John Palmisano, Mike Hunhoff, Mike Stokkel, Nicole JeNaye, Paul Tarter, Tufail Ahmed Introduction Between July 2025 and July 2026, Google Threat Intelligence Group (GTIG) and Mandiant Consulting…",
-     "extra": "",
-     "tags": [],
      "also": []
     }
    ]
