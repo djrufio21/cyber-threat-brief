@@ -1,9 +1,43 @@
 {
- "generated": "2026-12-17T13:28:52+00:00",
+ "generated": "2026-12-17T19:07:46+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
    "stories": [
+    {
+     "title": "CVE-2026-151754: Barracuda Networks Email Security Gateway (ESG)",
+     "subtitle": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+     "source": "CISA KEV",
+     "published": "2026-12-17T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation…",
+     "extra": "US federal patch deadline 20 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Barracuda Networks",
+     "product": "Email Security Gateway (ESG)",
+     "cve": "CVE-2026-151754",
+     "also": []
+    },
+    {
+     "title": "CVE-2026-154269: Drupal Core",
+     "subtitle": "Drupal Core Missing Authorization Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+     "source": "CISA KEV",
+     "published": "2026-12-17T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to…",
+     "extra": "US federal patch deadline 20 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Drupal",
+     "product": "Core",
+     "cve": "CVE-2026-154269",
+     "also": []
+    },
     {
      "title": "CVE-2022-32793: Apple Multiple Products",
      "subtitle": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
@@ -394,40 +428,6 @@
      "product": "Workspace",
      "cve": "CVE-2026-142119",
      "also": []
-    },
-    {
-     "title": "CVE-2026-123903: Broadcom VMware vCenter Server",
-     "subtitle": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
-     "source": "CISA KEV",
-     "published": "2026-12-15T00:00:00+00:00",
-     "date_only": true,
-     "summary": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform…",
-     "extra": "US federal patch deadline 18 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "Broadcom",
-     "product": "VMware vCenter Server",
-     "cve": "CVE-2026-123903",
-     "also": []
-    },
-    {
-     "title": "CVE-2026-140097: Vite Vite",
-     "subtitle": "Vite Improper Encoding or Escaping of Output Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
-     "source": "CISA KEV",
-     "published": "2026-12-11T00:00:00+00:00",
-     "date_only": true,
-     "summary": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
-     "extra": "US federal patch deadline 14 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "Vite",
-     "product": "Vite",
-     "cve": "CVE-2026-140097",
-     "also": []
     }
    ]
   },
@@ -435,15 +435,249 @@
    "name": "Breaking Threats",
    "stories": [
     {
-     "title": "Germany commandeers Android malware to alert victims to device infections",
+     "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
      "subtitle": "",
-     "link": "https://therecord.media/germany-android-malware-infection",
-     "source": "The Record",
-     "published": "2026-12-17T13:00:00+00:00",
+     "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+     "source": "SecurityWeek",
+     "published": "2026-12-17T18:35:51+00:00",
      "date_only": false,
-     "summary": "Germany’s cybersecurity agency has commandeered the command-and-control infrastructure for a strain of malware that comes pre-installed on cheap Android tablets to send a pop-up warning owners that their devices are infected.",
+     "summary": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek .",
      "extra": "",
      "tags": [],
+     "also": []
+    },
+    {
+     "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
+     "subtitle": "",
+     "link": "https://therecord.media/canada-alberta-cyberattack-data",
+     "source": "The Record",
+     "published": "2026-12-17T17:45:00+00:00",
+     "date_only": false,
+     "summary": "More than five million residents of Canada’s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed personal information.",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Germany sends Android device alerts to Keenadu malware victims",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+     "source": "BleepingComputer",
+     "published": "2026-12-17T17:32:37+00:00",
+     "date_only": false,
+     "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+     "source": "BleepingComputer",
+     "published": "2026-12-17T16:38:25+00:00",
+     "date_only": false,
+     "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+     "source": "BleepingComputer",
+     "published": "2026-12-17T15:29:51+00:00",
+     "date_only": false,
+     "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": [
+      "The Hacker News"
+     ]
+    },
+    {
+     "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+     "source": "BleepingComputer",
+     "published": "2026-12-17T15:01:11+00:00",
+     "date_only": false,
+     "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify…",
+     "extra": "",
+     "tags": [
+      "Ransomware"
+     ],
+     "also": []
+    },
+    {
+     "title": "House votes to extend powerful surveillance law, but faces obstacles in Senate",
+     "subtitle": "",
+     "link": "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate",
+     "source": "The Record",
+     "published": "2026-12-17T14:59:00+00:00",
+     "date_only": false,
+     "summary": "The six-month reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) cleared the chamber in a 333-88 vote, teeing up a major test for the Democrat-controlled Congress next year.",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+     "source": "The Hacker News",
+     "published": "2026-12-17T14:55:00+00:00",
+     "date_only": false,
+     "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+     "source": "The Hacker News",
+     "published": "2026-12-17T14:49:19+00:00",
+     "date_only": false,
+     "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without…",
+     "extra": "",
+     "tags": [
+      "Supply chain",
+      "AI"
+     ],
+     "also": []
+    },
+    {
+     "title": "Redis Development Systems Hacked, Customer Data Exposed",
+     "subtitle": "",
+     "link": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+     "source": "SecurityWeek",
+     "published": "2026-12-17T14:41:17+00:00",
+     "date_only": false,
+     "summary": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek .",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Google agrees to $1 billion fine for requiring AI search for children",
+     "subtitle": "",
+     "link": "https://therecord.media/google-ai-overview-ftc",
+     "source": "The Record",
+     "published": "2026-12-17T14:30:00+00:00",
+     "date_only": false,
+     "summary": "Google will pay $1 billion and will no longer require schools to use a version of its search engine featuring artificial intelligence as part of a settlement with the Federal Trade Commission.",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": []
+    },
+    {
+     "title": "Suspected Chinese hackers use Telegram to target organization in Belarus",
+     "subtitle": "",
+     "link": "https://therecord.media/belarus-silver-fox-china-malware",
+     "source": "The Record",
+     "published": "2026-12-17T14:28:00+00:00",
+     "date_only": false,
+     "summary": "Researchers say it appears that the China-linked, financially motivated group known as Silver Fox has expanded its footprint beyond Asia.",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+     "source": "BleepingComputer",
+     "published": "2026-12-17T14:27:54+00:00",
+     "date_only": false,
+     "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+     "source": "The Hacker News",
+     "published": "2026-12-17T14:24:20+00:00",
+     "date_only": false,
+     "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked…",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": []
+    },
+    {
+     "title": "Italian luxury fashion houses investigating suspected ransomware attacks",
+     "subtitle": "",
+     "link": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
+     "source": "The Record",
+     "published": "2026-12-17T14:15:00+00:00",
+     "date_only": false,
+     "summary": "Italian luxury fashion houses Brunello Cucinelli and Loro Piana said they are investigating suspected cyberattacks after a ransomware group claimed to have stolen data from four major brands and demanded a combined $1.55 million ransom.",
+     "extra": "",
+     "tags": [
+      "Ransomware",
+      "Breach"
+     ],
+     "also": []
+    },
+    {
+     "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+     "source": "The Hacker News",
+     "published": "2026-12-17T13:51:19+00:00",
+     "date_only": false,
+     "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "TikTok fined $2 bilion in Europe over addictive design",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+     "source": "BleepingComputer",
+     "published": "2026-12-17T13:24:48+00:00",
+     "date_only": false,
+     "summary": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+     "source": "The Hacker News",
+     "published": "2026-12-17T12:57:41+00:00",
+     "date_only": false,
+     "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+     "source": "The Hacker News",
+     "published": "2026-12-17T12:40:00+00:00",
+     "date_only": false,
+     "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and…",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
      "also": []
     },
     {
@@ -521,258 +755,26 @@
      "extra": "",
      "tags": [],
      "also": []
-    },
-    {
-     "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-     "source": "BleepingComputer",
-     "published": "2026-12-17T10:00:00+00:00",
-     "date_only": false,
-     "summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Scammers deploy new Android and iOS malware to target victims’ crypto savings",
-     "subtitle": "",
-     "link": "https://therecord.media/scam-malware-android-ios-ghostbroker-darkswordbroker",
-     "source": "The Record",
-     "published": "2026-12-17T10:00:00+00:00",
-     "date_only": false,
-     "summary": "Researchers at ESET identified previously undocumented malware that crypto-thieving cybercriminals offered to victims through a bogus investment platform known as AuroraEx.",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-     "source": "The Hacker News",
-     "published": "2026-12-17T08:47:35+00:00",
-     "date_only": false,
-     "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-     "source": "The Hacker News",
-     "published": "2026-12-17T08:36:28+00:00",
-     "date_only": false,
-     "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-     "source": "The Hacker News",
-     "published": "2026-12-17T08:30:11+00:00",
-     "date_only": false,
-     "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as…",
-     "extra": "",
-     "tags": [
-      "Nation-state",
-      "Phishing"
-     ],
-     "also": []
-    },
-    {
-     "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-     "source": "The Hacker News",
-     "published": "2026-12-17T08:01:26+00:00",
-     "date_only": false,
-     "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to…",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-     "source": "The Hacker News",
-     "published": "2026-12-17T07:14:15+00:00",
-     "date_only": false,
-     "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites…",
-     "extra": "",
-     "tags": [
-      "Exploited"
-     ],
-     "also": []
-    },
-    {
-     "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
-     "subtitle": "",
-     "link": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
-     "source": "Dark Reading",
-     "published": "2026-12-17T06:00:00+00:00",
-     "date_only": false,
-     "summary": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
-     "source": "SecurityWeek",
-     "published": "2026-12-17T05:31:30+00:00",
-     "date_only": false,
-     "summary": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure. The post Irregular Bags $200 Million at $1.5 Billion Valuation appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-     "source": "The Hacker News",
-     "published": "2026-12-17T05:16:22+00:00",
-     "date_only": false,
-     "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of…",
-     "extra": "",
-     "tags": [
-      "Exploited"
-     ],
-     "also": [
-      "BleepingComputer"
-     ]
-    },
-    {
-     "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-     "source": "BleepingComputer",
-     "published": "2026-12-17T01:34:34+00:00",
-     "date_only": false,
-     "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "Switzerland warns of surge in cyberattacks on its critical infrastructure",
-     "subtitle": "",
-     "link": "https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure",
-     "source": "The Record",
-     "published": "2026-12-17T00:00:00+00:00",
-     "date_only": false,
-     "summary": "Critical infrastructure operators in Switzerland reported more cyberattacks in the first two weeks of December than in all of November, the government said Wednesday, blaming the surge at least in part to hackers using AI agents.",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-     "source": "BleepingComputer",
-     "published": "2026-12-16T22:32:21+00:00",
-     "date_only": false,
-     "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": []
-    },
-    {
-     "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
-     "subtitle": "",
-     "link": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
-     "source": "Dark Reading",
-     "published": "2026-12-16T22:23:17+00:00",
-     "date_only": false,
-     "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "Hostelworld data breach exposes guest bookings, contact details",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-     "source": "BleepingComputer",
-     "published": "2026-12-16T21:37:40+00:00",
-     "date_only": false,
-     "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": [
-      "Batam News Asia"
-     ]
-    },
-    {
-     "title": "Warner plans AI focus as Senate Intel Committee chair",
-     "subtitle": "",
-     "link": "https://therecord.media/warner-senate-intelligence-ai",
-     "source": "The Record",
-     "published": "2026-12-16T21:00:00+00:00",
-     "date_only": false,
-     "summary": "The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a beleaguered spy community and refocusing U.S. national security posture towards adversaries…",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
-     "subtitle": "",
-     "link": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
-     "source": "The Record",
-     "published": "2026-12-16T20:52:00+00:00",
-     "date_only": false,
-     "summary": "Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the NemesIIS bug.",
-     "extra": "",
-     "tags": [
-      "Ransomware"
-     ],
-     "also": []
-    },
-    {
-     "title": "Resy dining reservation service taken offline after security incident",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-     "source": "BleepingComputer",
-     "published": "2026-12-16T20:46:03+00:00",
-     "date_only": false,
-     "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
-     "extra": "",
-     "tags": [],
-     "also": []
     }
    ]
   },
   {
    "name": "APAC Watch",
    "stories": [
+    {
+     "title": "Over 11,600 servers in Vietnam have not yet patched the NemesIIS security vulnerability.",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSXE0NmEzNk04MXJUQ2xOV3NubzNRd0tzYzJiLUNiSHRlRUhoeWhzNXZscFdNTmdWa0thTUJieDkxMmN5Qk9HYkw0bW5GNWxsaVlHaU9Td2MtSHc4QXNtVTN2RXIycFRUc0g5ejYyNE5Wd09aLXFvdHA1RUx2SVhBRGoxZjRjVFlEdUdudk5pcE5RYkpP?oc=5",
+     "source": "Vietnam.vn",
+     "published": "2026-12-17T15:41:58+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
     {
      "title": "Hackers targeted over 11,600 unpatched servers in Vietnam to install malware and steal data.",
      "subtitle": "",
@@ -786,6 +788,37 @@
       "APAC"
      ],
      "also": []
+    },
+    {
+     "title": "Australia tells shoppers to avoid panic buying after cyberattack | Daily Sabah",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVGU2M0pIQWRKdXZGUWYyd2xyYjVPX2lmS2tOc1NYQkk4cDhySDVpWV9FMFhHbHNhRDRwaFNMejVfc09kY3dkektQV3o0d0Zwb0xiMDVRSEFqUlk3QW9lQnppVGxYUzNPM0oyM1hKeENEd2FTZUI3WmZPeXQwY3lYWl9KWk1OWDJJMGJBLV9VdkJ6VFNpUUdJcmtXNWZ3R0FYcjUxaU50Tmx3cThi0gGyAUFVX3lxTE9nUUNRUy1RbmZlTld1WkpiT2xKazU1a1o1cDE5V2NIQXpJSFdIcE5tSDlORm8wdklOeWlpcDIxbHZJUXBaVHRYZHBzRHA5SXNFd1V3WXRjWkVvbTBEeFItdy00YXVoUEx5QnJQSUg4aTRSS0RlSDdKZnBWVlU1TnFYRkwtX3lUaEtUSGFGN2tQWFNSaHZnN1BuNVdSRGNhTENUeXh4THlyNjZURHd4TWl5alE?oc=5",
+     "source": "Daily Sabah",
+     "published": "2026-12-17T12:15:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Yotpo data breach hits Australian major retailers. Here's what you should know",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU3FzRDdVVHRCbGpENEVxclN0enZXbHNZbjdZU2hMUkliN0ljVHBHVmZ6cU5pZ0FYWVFqMXh1c3lIZksyWldHNUJpNE81eE5EdHFVWlFVbGV6Vnh2aTFtMEpPaGdhaHBxN0F1RFRReEozLVk3RFByb2VtQ0V3VHAzNEF4dS1PZmdlRkRRQUxGSTN3ZVU4QzBKdGV0bkFXTXk3c3lWMV92alg?oc=5",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "published": "2026-12-17T10:25:09+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": [
+      "International Business Times, Singapore Edition",
+      "www.suaralandak.co.id"
+     ]
     },
     {
      "title": "Australia Rejects New Zealand's Cyberattack Stockpiling Advice as Attacks Spread",
@@ -835,7 +868,7 @@
      "title": "Watch Why Australia Is an Attractive Target for Hackers",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNREZyUVRKTE9CTWs3bWJrcGJjRTc1RnQ3U2piU3lELXoybEVnZWhTc0VmbjduTlVzMkpJeDRQRWYzZ2c5NGtOOTNUMFYteFBSNHBfTWpRV2pNUDdDc25tTGJyajl2ZXFwQV9hYUp6REhyR0ZYZVlEUE1oTWJqYmlOcGdKUWZwQ3B6VkM5bmlSbFFsLWZQT1dWRFVzUWJzSjJQUEpJbjY3NA?oc=5",
-     "source": "Bloomberg.com",
+     "source": "Bloomberg",
      "published": "2026-12-17T09:19:46+00:00",
      "date_only": false,
      "summary": "",
@@ -860,23 +893,6 @@
      "also": []
     },
     {
-     "title": "Yotpo Data Breach Exposes Customer Information From Major Australian Retailers",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQng1TmNMaVBBeUFOeVcwMUZ0QkdfQm1MbGcwNnB5Qnc1VngtZEMzNWU5LWduYm9ScGZTUG01YWhhMkpobHJGWm5vdVprNm1ySWV1T1JMZWwxcVUxS1Q0Y2JQVFJwT2dVcmxRNERTM2MxMC1KNGR4d2NEd2l5Y0hreEJseDcxUGs0akp4c2d1elZHYTl4VTkwdllaeDhkM0drdFotby1XcGU5UE1TZUo1LWRWRHU?oc=5",
-     "source": "International Business Times, Singapore Edition",
-     "published": "2026-12-17T08:14:21+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": [
-      "www.suaralandak.co.id",
-      "ABC News & Headlines – Australian Broadcasting Corporation"
-     ]
-    },
-    {
      "title": "South Korea's Kakao Delays Kakao Work Transfer to Headquarters After Data Breach Affecting 5,000 Users",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jUy1kUUxYbHFLT3BRYWphenptcjNsMmxyVm9URkRuYUExQkk3SlpBam1WNTBEREg2S2pkdDgyLUxiWmQ4eUVWRmY5OXBPOXBuWWlJQkY1TzB6eWRBSnRrRDExMzVvcU5EeTJONkk4VTVORnE5bkE?oc=5",
@@ -894,7 +910,7 @@
     {
      "title": "The Edge Malaysia confirms subscriber data breach, urges immediate password reset",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdjhGSUhkdC1jYjVIU3h4Z21BYnhNM1dOaTJSNktRc3dRYlZ6cU5uY1J2a21LeDllM3Nsa0NQcHV0ZmRjenZETS1UdHl6RzRBWnFDbVZNUW9EV2tDeUhGQ0JseXVkZS1fdzRZbnlTd1NBM3BDUS1VdVI5dlpTUV9kX1c2WnNtY2ZmMnZOcUkyUGRtMFhNTEVKcW1Da1FjMGNxeEtoNDRTWXNnT2NoQ2NqLW1ULTUybmpUTHlpTU9YY1FIaEFESkFZemNFT2pzU25hSlRqeg?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdjhGSUhkdC1jYjVIU3h4Z21BYnhNM1dOaTJSNktRc3dRYlZ6cU5uY1J2a21LeDllM3Nsa0NQcHV0ZmRjenZETS1UdHl6RzRBWnFDbVZNUW9EV2tDeUhGQ0JseXVkZS1fdzRZbnlTd1NBM3BDUS1VdVI5dlpTUV9kX1c2WnNtY2ZmMnZOcUkyUGRtMFhNTEVKcW1Da1FjMGNxeEtoNDRTWXNnT2NoQ2NqLW1ULTUybmpUTHlpTU9YY1FIaEFESkFZemNFT2pzU25hSlRqetIB2gFBVV95cUxOYTNJZTNIMHhWY2pMOGVvWmhJSU01dUNrbk5xLURHVWRJSloyUU5ycDR5RU9DM24zQlpqcjZNanJmUmdyTVJJZGpPYkcxTkVmU08telJyMFF4MjMybFoyRElYTzlHcVVBLW12M0M2YnNuYW15dVB5akk1TUJQdWxVVGRIYkpRTUd4RnpXQldjMF9wZUdNbWhCNzRkVFpvMjl0Z0tzaXdpTVQ0bjZJV3J1OG94YlZrZXFkSkJ0X2p5ZzNJSlJHb3QtLVFDVGw1YmhNS1pjYTlYWngyQQ?oc=5",
      "source": "Malay Mail",
      "published": "2026-12-17T07:41:51+00:00",
      "date_only": false,
@@ -902,21 +918,6 @@
      "extra": "",
      "tags": [
       "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Korea's 4th major bank suffers AI-driven cyberattack, exposing 14,000+ records",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa2tSaHpBN05RaDB2cFFjTDdBR3h1cHJKSkw5OEVVSGFXbGpqQjhhNUFWdnQwTmZFOFRlcVljZnB4NXI4UHFNWWVsUHk5VU96OGxnUjRCc1BRX3NRWW94cWVSQ3hWSHZpWHNFVXo4bXFTNGNFU0FJRWFYdzY0T1I5cGxxV2VjNzdlLWZZaDJmMExXZ0RYN1B3dmlKWTktNjFjdFluX3BkaTBLOTMyaERDdTU0QnJtd3JSOXdsRDRBdDA?oc=5",
-     "source": "NewsBytes",
-     "published": "2026-12-17T07:38:02+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "AI",
       "APAC"
      ],
      "also": []
@@ -953,6 +954,21 @@
      "also": []
     },
     {
+     "title": "Malaysia Airlines says IT systems unaffected by Amadeus data breach",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUUUxVW01Q0lYU0FQYmpnSTBGTm56RWkwRXlfeGk5TWFPSGhMQl9Fdm1FQzhNWlVXSFJnc1BuS1UtdEtic1VKbHI1SXVyTVVNdWdHN0F2azhWdDU3X1VNcE9JTnU1SVZDM2RjT3FrbTlTOUtKX3lOVmVLZEFsaGJldWJHN211Z2ZNbVYtdzVxN2pNeGxQekpYd2tqZnhVb3d2MTZTelNTMUU5cW00ZWFvNk9SOHBrSjhFcW5SRlhLdXhPOUQzVmM1aTdmSnFHT2daNmNPLdIBxAFBVV95cUxNNlNSQWZvaUUyOGc3MEZuTWc1VlRfQlVWMnZMc1d3SURTZ1pDZ2hWN040aTdrVkFVTFg4ajFCVjN2OTYxUFZwdHlHSERkN0J3QmJyTE0zbzA4bFVBVDVtWHVmZVZWUm1WbUdxOUxabUduVHhzalQzQ1NpM2NZQzFOQ19qV3FMajI2dXhQanFkM2NEbzZoalFFTFE0aGdVM2ZpMnFLRlVvX3dUY1R5M3NWbkRXei0wd1NobUdiNDk0NGh1aEdY?oc=5",
+     "source": "NST Online",
+     "published": "2026-12-17T06:12:20+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
      "title": "Australia’s Woolworths suspends online shopping until 2027 as cyberattack fallout continues",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbFVmRllxRllTZ1NaRFNGR2NxNlV1bFlISXFTWnlxTTVmajdhcTgxYjVzWHJ6Q1VSQTIyVFVNTThRQTJkRXpveUNRc3FfeTFoLXpONlRUWVQ4VTg0NVdnQlhpQWFKY2tTUHdnNDdPZzR1aFZEeS13ZHdfaDBFM0swMlZHLVE2WDV1UkFSb1NpOTBzdFlqN29ZU1lKMl8tekNCcU80QWNUVlhjNWFnOTN4QXViVEVPb1JSb3hJVVlidGt4eHZSWnc?oc=5",
@@ -965,43 +981,26 @@
       "APAC"
      ],
      "also": [
-      "AP News",
-      "News of Bahrain"
+      "AP News"
      ]
-    },
-    {
-     "title": "Cyberattack fears prompt Australia and New Zealand to urge citizens to Stockpile Food, Toilet Paper and Cash",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcW1JV1ZBLW1nLTFJUzBSMGcyQUs4aW1ha1l6T2ItcTVLODQtQ3VIRkF6Wmk1dklwZEkzQ3hrYXJBakl5SVl0ZU9pREVCRFV5UVdPdGNUZjA0YUs5dkhYcGFmMkkyTXpQM0xtWGl2WmlsdmRSSXd2cjJDdXBZejJsTTU0ZTJhZW5JVTFfTW9qY05ENWFTWUt5SU56M2x5ZXl1S1Y0RnRJVXlVbXRDOWJtdVJHYlFqdWp6eGxyM25qQ25saS11djlZb2JiOTJObTBzU0ZpSnhpd280NGpvZkVOdA?oc=5",
-     "source": "Cybersecurity Insiders",
-     "published": "2026-12-17T05:40:49+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Australia warns against panic buying as Woolworths hack leaves some shelves bare",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcm45bmZLVFJQQ19IS3dPRVJrSGV4MEpVYkN0Q1cwbnp4SVh3UjVhdXVpNmVCS2dYR2pUZ21UWE83bUJkUU0xQmoxejlQRTNTa1EwNWF3WnQ4ZEJ6Y25ndTNkVTJCdEVYYm1zWHJjQV9BQVd1ZE15TlVNaXI0QVYyaVFqVlR1ZGVtQlVfOGhlTE03UUlXQVVtemVJQkpmQ1dRZVloZnpiMDZSR0V6MnhtY0lKY3FSV2NfTTFfT3pRUGdaZi1odXlZ?oc=5",
-     "source": "Reuters",
-     "published": "2026-12-17T05:38:58+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
     }
    ]
   },
   {
    "name": "Threat Research",
    "stories": [
+    {
+     "title": "Pour one out for our incident response friends",
+     "subtitle": "",
+     "link": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+     "source": "Cisco Talos",
+     "published": "2026-12-17T19:00:00+00:00",
+     "date_only": false,
+     "summary": "In this newsletter, Joe talks about our new reality of AOF-based attacks, what can we do for our responders, and how to stay sane.",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
     {
      "title": "The Future of OAuth Threats",
      "subtitle": "",
@@ -1139,38 +1138,150 @@
      "extra": "",
      "tags": [],
      "also": []
-    },
-    {
-     "title": "Planning for the holidays, and your next cybersecurity event",
-     "subtitle": "",
-     "link": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/",
-     "source": "Cisco Talos",
-     "published": "2026-12-10T19:00:00+00:00",
-     "date_only": false,
-     "summary": "Pierre offers tips on staying ahead of new security threats while making sure to acknowledge your team's hard work during this busy season.",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Zero Trust Is Not Enough for AI Security: How Agents Fail Together",
-     "subtitle": "",
-     "link": "https://research.checkpoint.com/2026/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/",
-     "source": "Check Point Research",
-     "published": "2026-12-10T15:38:28+00:00",
-     "date_only": false,
-     "summary": "As organizations move from individual AI agents to interconnected systems where agents communicate, delegate tasks and make decisions together, securing each agent individually no longer guarantees the safety of the wider system. Even when…",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
     }
    ]
   },
   {
    "name": "Government Advisories",
    "stories": [
+    {
+     "title": "Inductive Automation Ignition",
+     "subtitle": "",
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+     "source": "CISA",
+     "published": "2026-12-17T12:00:00+00:00",
+     "date_only": false,
+     "summary": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gateway…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Lantronix Inc. EDS5000",
+     "subtitle": "",
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+     "source": "CISA",
+     "published": "2026-12-17T12:00:00+00:00",
+     "date_only": false,
+     "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "DPS Telecom NetGuardian832-G5",
+     "subtitle": "",
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+     "source": "CISA",
+     "published": "2026-12-17T12:00:00+00:00",
+     "date_only": false,
+     "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 >=v5.0B|<=v5.6I.0093…",
+     "extra": "",
+     "tags": [
+      "Telecom"
+     ],
+     "also": []
+    },
+    {
+     "title": "Crebri Technologies ERP",
+     "subtitle": "",
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+     "source": "CISA",
+     "published": "2026-12-17T12:00:00+00:00",
+     "date_only": false,
+     "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri Technologies ERP are affected: ERP vers:all/* (CVE-2026-147536) CVSS…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Tenda Technology Co. HG15",
+     "subtitle": "",
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+     "source": "CISA",
+     "published": "2026-12-17T12:00:00+00:00",
+     "date_only": false,
+     "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service. The following versions of Tenda…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Tozed Kangwei ZLT X300 5G CPE Router",
+     "subtitle": "",
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+     "source": "CISA",
+     "published": "2026-12-17T12:00:00+00:00",
+     "date_only": false,
+     "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT…",
+     "extra": "",
+     "tags": [
+      "Telecom"
+     ],
+     "also": []
+    },
+    {
+     "title": "Tycon Systems TPDIN-SC48-20",
+     "subtitle": "",
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+     "source": "CISA",
+     "published": "2026-12-17T12:00:00+00:00",
+     "date_only": false,
+     "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "OFFIS DCMTK",
+     "subtitle": "",
+     "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
+     "source": "CISA",
+     "published": "2026-12-17T12:00:00+00:00",
+     "date_only": false,
+     "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit <3.6.9, <3.7.1…",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
+     "title": "Netis Systems MW5360",
+     "subtitle": "",
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+     "source": "CISA",
+     "published": "2026-12-17T12:00:00+00:00",
+     "date_only": false,
+     "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Oxford Instruments Imaris Viewer",
+     "subtitle": "",
+     "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+     "source": "CISA",
+     "published": "2026-12-17T12:00:00+00:00",
+     "date_only": false,
+     "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "LPD-MAX LPD-503",
+     "subtitle": "",
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+     "source": "CISA",
+     "published": "2026-12-17T12:00:00+00:00",
+     "date_only": false,
+     "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
     {
      "title": "Cisco Products Multiple Vulnerabilities",
      "subtitle": "",
@@ -1215,142 +1326,6 @@
      "published": "2026-12-17T02:21:32+00:00",
      "date_only": false,
      "summary": "ASD's ACSC is aware of vulnerabilities in Cisco ASA and FTD that could enable unauthenticated remote code execution on, or access to, vulnerable VPN web servers.",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Drupal Information Disclosure Vulnerability",
-     "subtitle": "",
-     "link": "https://www.hkcert.org/security-bulletin/drupal-information-disclosure-vulnerability_20261217",
-     "source": "HKCERT",
-     "published": "2026-12-16T16:00:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Mozilla Firefox Denial of Service Vulnerability",
-     "subtitle": "",
-     "link": "https://www.hkcert.org/security-bulletin/mozilla-firefox-denial-of-service-vulnerability_20261217",
-     "source": "HKCERT",
-     "published": "2026-12-16T16:00:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
-     "subtitle": "",
-     "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
-     "source": "CISA",
-     "published": "2026-12-16T12:00:00+00:00",
-     "date_only": false,
-     "summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple…",
-     "extra": "",
-     "tags": [
-      "Exploited"
-     ],
-     "also": []
-    },
-    {
-     "title": "Google Chrome Multiple Vulnerabilities",
-     "subtitle": "",
-     "link": "https://www.hkcert.org/security-bulletin/google-chrome-multiple-vulnerabilities_20261216",
-     "source": "HKCERT",
-     "published": "2026-12-16T03:00:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "[Security Blog] eClass Cyberattack Exposes Data from Around 50 Schools; HKCERT Warns Schools and Parents of Targeted Phishing Attacks",
-     "subtitle": "",
-     "link": "https://www.hkcert.org/blog/eclass-cyberattack-exposes-data-from-around-50-schools-hkcert-warns-schools-and-parents-of-targeted-phishing-attacks",
-     "source": "HKCERT",
-     "published": "2026-12-15T16:00:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Phishing"
-     ],
-     "also": []
-    },
-    {
-     "title": "Siemens Polarion",
-     "subtitle": "",
-     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
-     "source": "CISA",
-     "published": "2026-12-15T12:00:00+00:00",
-     "date_only": false,
-     "summary": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Siemens COMOS",
-     "subtitle": "",
-     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
-     "source": "CISA",
-     "published": "2026-12-15T12:00:00+00:00",
-     "date_only": false,
-     "summary": "View CSAF Summary COMOS is affected by multiple heap-based buffer overflows in the third-party component PDFium. An attacker could exploit these vulnerabilities to achieve arbitrary code execution by tricking a user into importing or…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Siemens WIBU CodeMeter Runtime",
-     "subtitle": "",
-     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
-     "source": "CISA",
-     "published": "2026-12-15T12:00:00+00:00",
-     "date_only": false,
-     "summary": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Schneider Electric PowerLogic Engineering Suite",
-     "subtitle": "",
-     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
-     "source": "CISA",
-     "published": "2026-12-15T12:00:00+00:00",
-     "date_only": false,
-     "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
-     "subtitle": "",
-     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
-     "source": "CISA",
-     "published": "2026-12-15T12:00:00+00:00",
-     "date_only": false,
-     "summary": "View CSAF Summary SENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432. The vulnerability is a use-after-free in the Linux kernel’s IPv4 TCP connection handling that could allow an unauthenticated remote attacker to cause memory…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Siemens SIMATIC S7 PLCs Web Server",
-     "subtitle": "",
-     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
-     "source": "CISA",
-     "published": "2026-12-15T12:00:00+00:00",
-     "date_only": false,
-     "summary": "View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes…",
      "extra": "",
      "tags": [],
      "also": []
