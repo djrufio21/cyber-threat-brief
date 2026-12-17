@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T19:07:46+00:00",
+ "generated": "2026-12-17T22:54:25+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -36,6 +36,23 @@
      "vendor": "Drupal",
      "product": "Core",
      "cve": "CVE-2026-154269",
+     "also": []
+    },
+    {
+     "title": "CVE-2026-133146: Ping Identity PingAM",
+     "subtitle": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+     "source": "CISA KEV",
+     "published": "2026-12-17T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default…",
+     "extra": "US federal patch deadline 20 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Ping Identity",
+     "product": "PingAM",
+     "cve": "CVE-2026-133146",
      "also": []
     },
     {
@@ -411,29 +428,93 @@
      "product": "Windows",
      "cve": "CVE-2026-145705",
      "also": []
-    },
-    {
-     "title": "CVE-2026-142119: ONLYOFFICE Workspace",
-     "subtitle": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
-     "source": "CISA KEV",
-     "published": "2026-12-15T00:00:00+00:00",
-     "date_only": true,
-     "summary": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an…",
-     "extra": "US federal patch deadline 18 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "ONLYOFFICE",
-     "product": "Workspace",
-     "cve": "CVE-2026-142119",
-     "also": []
     }
    ]
   },
   {
    "name": "Breaking Threats",
    "stories": [
+    {
+     "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+     "subtitle": "",
+     "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+     "source": "Dark Reading",
+     "published": "2026-12-17T21:30:07+00:00",
+     "date_only": false,
+     "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "AI"
+     ],
+     "also": []
+    },
+    {
+     "title": "Booking.com warns of third-party breach exposing ID verification data",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+     "source": "BleepingComputer",
+     "published": "2026-12-17T20:19:23+00:00",
+     "date_only": false,
+     "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
+     "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+     "source": "The Hacker News",
+     "published": "2026-12-17T19:48:21+00:00",
+     "date_only": false,
+     "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
+     "subtitle": "",
+     "link": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
+     "source": "The Record",
+     "published": "2026-12-17T19:33:00+00:00",
+     "date_only": false,
+     "summary": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than government surveillance.",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Redis suffers security breach exposing customer database backups",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+     "source": "BleepingComputer",
+     "published": "2026-12-17T19:24:00+00:00",
+     "date_only": false,
+     "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
+     "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+     "source": "The Hacker News",
+     "published": "2026-12-17T18:55:47+00:00",
+     "date_only": false,
+     "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the…",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": []
+    },
     {
      "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
      "subtitle": "",
@@ -616,21 +697,6 @@
      "also": []
     },
     {
-     "title": "Italian luxury fashion houses investigating suspected ransomware attacks",
-     "subtitle": "",
-     "link": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
-     "source": "The Record",
-     "published": "2026-12-17T14:15:00+00:00",
-     "date_only": false,
-     "summary": "Italian luxury fashion houses Brunello Cucinelli and Loro Piana said they are investigating suspected cyberattacks after a ransomware group claimed to have stolen data from four major brands and demanded a combined $1.55 million ransom.",
-     "extra": "",
-     "tags": [
-      "Ransomware",
-      "Breach"
-     ],
-     "also": []
-    },
-    {
      "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
      "subtitle": "",
      "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
@@ -693,74 +759,89 @@
       "Breach"
      ],
      "also": []
-    },
-    {
-     "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-     "source": "BleepingComputer",
-     "published": "2026-12-17T12:21:42+00:00",
-     "date_only": false,
-     "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
-     "source": "SecurityWeek",
-     "published": "2026-12-17T11:53:15+00:00",
-     "date_only": false,
-     "summary": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeared first on…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-     "source": "BleepingComputer",
-     "published": "2026-12-17T11:19:46+00:00",
-     "date_only": false,
-     "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
-     "source": "SecurityWeek",
-     "published": "2026-12-17T10:54:33+00:00",
-     "date_only": false,
-     "summary": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": []
-    },
-    {
-     "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
-     "source": "SecurityWeek",
-     "published": "2026-12-17T10:37:49+00:00",
-     "date_only": false,
-     "summary": "CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances. The post Code Execution Flaw in Cisco Firewalls Exploited in Attacks appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [],
-     "also": []
     }
    ]
   },
   {
    "name": "APAC Watch",
    "stories": [
+    {
+     "title": "Australia cyberattacks: Bonds data breach and AI threats",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNU3NTRHU1SlE2SjJEMnNSMFBMX3UyNmpXaWwtb0hjc0wxRVVoTmV5MEd5a2ktQWxfWlJzbUgyLXJOOVhMZV91R0c1dTVyaHBqQjcwX0ZiT183bHdGVl9Mc18tMHRGY2c0QnRQSkt0eXV6MXUxMGctdWJQODBJdFdfSGQ0bHVzRDg1QXBtSWdqbXBEMGR3Nk5yNjl6LWxLd2xQdjJlMGxYWERSNTBMd0tuNTlMVHZybGlMR2dUSGd3?oc=5",
+     "source": "KarloBag.eu",
+     "published": "2026-12-17T22:45:31+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "AI",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Coles cyberattack: AI suspected in Australia",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYV9WY01pZzJPQjVsUGRGM05BYTNLR0dYUmo2UHhmREJLeTZjOVhyQnNZS2hkMklENnZtMXdFOURCeGNCVzZrNTN1NEdTa3BFUUw4UnBUbjFuNmU1TWJKcjMwWEpuOUdZdmh5ZVh1RDRmbWd6OVA5TVVLd3Jma2dxd0NyUHB6U2x6cWlSTWxyNGw1SEhxS0hXdzUwUldaV3NlWFFOMkRCWThLbXlEOEl2VVFSckdieVduTWpBaXBR?oc=5",
+     "source": "KarloBag.eu",
+     "published": "2026-12-17T22:17:22+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "AI",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Virgin Australia says customers not affected by recent data breach",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTFNXdnJUdTdpb01obkt1Z3dmYk12aER5UWt3bmJBa3l4UW83VVROTEtMR0N5Q2lDaE5uUjBSdlBsdkZtbGEya0hBN09YZDRpVnhBc3NVR19WSnl1cEFkV2Z6SzQtYUNwb2xodC1oQW5sem9EaTEzZTZ6WjZGdzZYTWtJbWJQLUx5R09ybDFybEJ5dXZPY1hWcG9Ia0YzZC1hQm8tNWFUWUhoRkhVOEE?oc=5",
+     "source": "HR Leader",
+     "published": "2026-12-17T20:01:30+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Absolute Security Expands India Team to Meet Demand for AI-Enhanced Cyber Resilience Solutions",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQlJRTGZndGNTTnp4TnV0d1NfYTRjMHBzRm4xMFo1V2VHZFI4bXktLU1yX2lQanhzUjVLNkVBWE5yMXpFTGRtVnpVc3JIYjQ2XzVubVhxUDkzOENhZlFfZ3h4ejFBNXZEem4tT1FCaVZrOVc3eFpfUDRSUE1iZmEtZGYxbnJYV2hDQ0VZNTBfSWR1QThJWHRLdFE2TEJPTHdBNHozZy1TeWd5amNjNlJiSURhM0lvSGQyLTAzUkMxUnJKb1Mxd2FYNWF4N1JiZXJOcFlPbWxmLWvSAeYBQVVfeXFMT0NzOVZfcWlOZFlaTFFvRWJ1WTlVcGYxWUlXWnpJYWU0M2xCS1NTSHpjdFktRDRKcXRiTlB4dVNfazlpZ3NhMWZPZFlEUzdLZjlMR2JzNkR2V0tscVMxZmRxd1FTY2ljdWZXeEljV2J2dkFBRTRPVVBrX2c0MDVfZnhQTGxoSFJIdnlxWERacXJrb1VxbjJTei1FejdCTHdTbXlMMl9jb3FheXphclZvRVY4bnBIY1QxUy1oeWwtVDNvMlZmODZfYk5fcUFucU5sbXVqU0RsNmltbEYxVEVuNnMwZHdrWmc?oc=5",
+     "source": "Analytics Insight",
+     "published": "2026-12-17T19:15:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "AI",
+      "APAC"
+     ],
+     "also": [
+      "Technuter"
+     ]
+    },
+    {
+     "title": "Behind Australia's cyber attacks, a hidden battle is playing out",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR1RERGUtUHB6MDN2eUNmYUEzU29Db1gxYklva0doeklETDFpVlhaeERGVF9tN3lQSEt5V0ZqMmVfb0hNOGkwbnVScVpyOVZFOVV2VEM3d3NhUTEzdzFINUxkVW91YnZRaFcyREY0TUhDcjA0cllUdDFMWjZHcUFKVTU3aW9HNzZKWDlYXzBYdkx5TUFyUHByU21ZUjBVVkVXenY1c29n?oc=5",
+     "source": "SBS",
+     "published": "2026-12-17T18:45:41+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
     {
      "title": "Over 11,600 servers in Vietnam have not yet patched the NemesIIS security vulnerability.",
      "subtitle": "",
@@ -835,20 +916,6 @@
      "also": []
     },
     {
-     "title": "Japan's ASKUL Swings to Profit After Cyberattack, but Customer Losses Keep Recovery on Track; Full-Year Revenue Seen Up 22%",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xeXdzel8zNng3RnAyTVBSdk9iYmRVS2NfcEpvYl9Ra0pyeHAwQ3VvRDZ3ZkZlVTVRTy1GT3h5Nnh6d0syVW5fNWJMdUFMUWY4bFowTFVWOTBPRHdEVUtFaFpxM3k1OXJYQmJHSnkxYWI3cFp6d1E?oc=5",
-     "source": "finance.biggo.com",
-     "published": "2026-12-17T09:55:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
      "title": "Cybersecurity In 2026: Data Breaches, Ransomware Put India Inc’s Cyber Defences to Test",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd2dtWF9aZWlFc1ZhUWd0d3NyaFpkMENXV0pHeFp5UXlIdV9UQnI2bmJ4UUJFY3lxZUJ6YWhwWllKNVRKNTJ4dFdNMUw5eUk3UGNBTEdZTV95ZGh5c0VpQVI1N1B1amV3Y3NIcldjUktYQ1hyVW5sbDJJQWQtUUZRQ09qVHpLdjVYaEpoQlZnbEFUN0JqeTBJRVlDUlBEUWlaVzYtSERyck5wNHoxWllndmxZRkpQZWtlMWhYZ3dJVFlIRE5xXy12SUt3QXJoMFRwQUc0Q2pab0NmUQ?oc=5",
@@ -868,7 +935,7 @@
      "title": "Watch Why Australia Is an Attractive Target for Hackers",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNREZyUVRKTE9CTWs3bWJrcGJjRTc1RnQ3U2piU3lELXoybEVnZWhTc0VmbjduTlVzMkpJeDRQRWYzZ2c5NGtOOTNUMFYteFBSNHBfTWpRV2pNUDdDc25tTGJyajl2ZXFwQV9hYUp6REhyR0ZYZVlEUE1oTWJqYmlOcGdKUWZwQ3B6VkM5bmlSbFFsLWZQT1dWRFVzUWJzSjJQUEpJbjY3NA?oc=5",
-     "source": "Bloomberg",
+     "source": "Bloomberg.com",
      "published": "2026-12-17T09:19:46+00:00",
      "date_only": false,
      "summary": "",
@@ -921,68 +988,6 @@
       "APAC"
      ],
      "also": []
-    },
-    {
-     "title": "Australia's Woolworths warns of more gaps on shelves after hack",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUm52RmVIM2V0ajgzNi1RbldhUldaa0dtazBaOUpCWkc2YlJfc1VwX2JUQkJmQkVMMXdpa2ZSaUJiOC1hMXVQbkRRWTZ1M1JVdzhLTXpWaDJRcUtnRUVhS0Q5OUk4QzFSNFZjY1lxemVpWUNHZURlTmF0bzJTaC15eHZ1OG5mUWVqTk5YQk5zOA?oc=5",
-     "source": "eNCA",
-     "published": "2026-12-17T07:15:56+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": [
-      "Free Malaysia Today"
-     ]
-    },
-    {
-     "title": "About 38,000 people potentially affected by Drinkies.sg data breach: Asia Pacific Breweries",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOGlxalNuVEgxb0RRV2ozeWFxMEpOSEJtal9pM2RJemk4Y0FlX09JcUFETWNYTW04Tnp1cTRsY2h4a0FDOFZQdzVXZ1dsUDU2aklPT0RWbWpkUWdvWUpDbkVPcDBHSElZRmVFakhITEtYSVh6UThJaVNZNGM1cXdUR0ZMcG8xMEZ3TFZSYmVWVUtGRWVPSDF3VUc0ajU?oc=5",
-     "source": "CNA",
-     "published": "2026-12-17T06:44:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Malaysia Airlines says IT systems unaffected by Amadeus data breach",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUUUxVW01Q0lYU0FQYmpnSTBGTm56RWkwRXlfeGk5TWFPSGhMQl9Fdm1FQzhNWlVXSFJnc1BuS1UtdEtic1VKbHI1SXVyTVVNdWdHN0F2azhWdDU3X1VNcE9JTnU1SVZDM2RjT3FrbTlTOUtKX3lOVmVLZEFsaGJldWJHN211Z2ZNbVYtdzVxN2pNeGxQekpYd2tqZnhVb3d2MTZTelNTMUU5cW00ZWFvNk9SOHBrSjhFcW5SRlhLdXhPOUQzVmM1aTdmSnFHT2daNmNPLdIBxAFBVV95cUxNNlNSQWZvaUUyOGc3MEZuTWc1VlRfQlVWMnZMc1d3SURTZ1pDZ2hWN040aTdrVkFVTFg4ajFCVjN2OTYxUFZwdHlHSERkN0J3QmJyTE0zbzA4bFVBVDVtWHVmZVZWUm1WbUdxOUxabUduVHhzalQzQ1NpM2NZQzFOQ19qV3FMajI2dXhQanFkM2NEbzZoalFFTFE0aGdVM2ZpMnFLRlVvX3dUY1R5M3NWbkRXei0wd1NobUdiNDk0NGh1aEdY?oc=5",
-     "source": "NST Online",
-     "published": "2026-12-17T06:12:20+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Australia’s Woolworths suspends online shopping until 2027 as cyberattack fallout continues",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbFVmRllxRllTZ1NaRFNGR2NxNlV1bFlISXFTWnlxTTVmajdhcTgxYjVzWHJ6Q1VSQTIyVFVNTThRQTJkRXpveUNRc3FfeTFoLXpONlRUWVQ4VTg0NVdnQlhpQWFKY2tTUHdnNDdPZzR1aFZEeS13ZHdfaDBFM0swMlZHLVE2WDV1UkFSb1NpOTBzdFlqN29ZU1lKMl8tekNCcU80QWNUVlhjNWFnOTN4QXViVEVPb1JSb3hJVVlidGt4eHZSWnc?oc=5",
-     "source": "联合早报",
-     "published": "2026-12-17T05:52:16+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": [
-      "AP News"
-     ]
     }
    ]
   },
@@ -1207,6 +1212,20 @@
      "also": []
     },
     {
+     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+     "subtitle": "",
+     "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+     "source": "CISA",
+     "published": "2026-12-17T12:00:00+00:00",
+     "date_only": false,
+     "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability…",
+     "extra": "",
+     "tags": [
+      "Exploited"
+     ],
+     "also": []
+    },
+    {
      "title": "Tozed Kangwei ZLT X300 5G CPE Router",
      "subtitle": "",
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
@@ -1314,18 +1333,6 @@
      "published": "2026-12-17T03:00:00+00:00",
      "date_only": false,
      "summary": "",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Multiple vulnerabilities in Cisco Secure Firewall ASA and FTD",
-     "subtitle": "",
-     "link": "https://www.cyber.gov.au/alert/multiple-vulnerabilities-in-cisco-secure-firewall-asa-and-ftd",
-     "source": "ACSC Australia",
-     "published": "2026-12-17T02:21:32+00:00",
-     "date_only": false,
-     "summary": "ASD's ACSC is aware of vulnerabilities in Cisco ASA and FTD that could enable unauthenticated remote code execution on, or access to, vulnerable VPN web servers.",
      "extra": "",
      "tags": [],
      "also": []
