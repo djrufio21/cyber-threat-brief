@@ -1,9 +1,366 @@
 {
- "generated": "2026-12-16T18:06:51+00:00",
+ "generated": "2026-12-17T00:20:58+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
    "stories": [
+    {
+     "title": "CVE-2022-32793: Apple Multiple Products",
+     "subtitle": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
+     "source": "CISA KEV",
+     "published": "2026-12-16T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
+     "extra": "US federal patch deadline 19 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Apple",
+     "product": "Multiple Products",
+     "cve": "CVE-2022-32793",
+     "also": []
+    },
+    {
+     "title": "CVE-2022-26771: Apple Multiple Products",
+     "subtitle": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
+     "source": "CISA KEV",
+     "published": "2026-12-16T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
+     "extra": "US federal patch deadline 19 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Apple",
+     "product": "Multiple Products",
+     "cve": "CVE-2022-26771",
+     "also": []
+    },
+    {
+     "title": "CVE-2024-3157: Google Chromium",
+     "subtitle": "Google Chromium Out-of-Bounds Write Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
+     "source": "CISA KEV",
+     "published": "2026-12-16T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This…",
+     "extra": "US federal patch deadline 30 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Google",
+     "product": "Chromium",
+     "cve": "CVE-2024-3157",
+     "also": []
+    },
+    {
+     "title": "CVE-2026-120017: SAP NetWeaver AS ABAP and ABAP Platform",
+     "subtitle": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
+     "source": "CISA KEV",
+     "published": "2026-12-16T00:00:00+00:00",
+     "date_only": true,
+     "summary": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users…",
+     "extra": "US federal patch deadline 19 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "SAP",
+     "product": "NetWeaver AS ABAP and ABAP Platform",
+     "cve": "CVE-2026-120017",
+     "also": []
+    },
+    {
+     "title": "CVE-2025-29927: Vercel Next.js",
+     "subtitle": "Vercel Next.js Improper Authorization Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
+     "source": "CISA KEV",
+     "published": "2026-12-16T00:00:00+00:00",
+     "date_only": true,
+     "summary": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to…",
+     "extra": "US federal patch deadline 19 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Vercel",
+     "product": "Next.js",
+     "cve": "CVE-2025-29927",
+     "also": []
+    },
+    {
+     "title": "CVE-2026-86934: Claris FileMaker Server",
+     "subtitle": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
+     "source": "CISA KEV",
+     "published": "2026-12-16T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing…",
+     "extra": "US federal patch deadline 19 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Claris",
+     "product": "FileMaker Server",
+     "cve": "CVE-2026-86934",
+     "also": []
+    },
+    {
+     "title": "CVE-2026-58072: Veeam Service Provider Console",
+     "subtitle": "Veeam Service Provider Console Path Traversal Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
+     "source": "CISA KEV",
+     "published": "2026-12-16T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
+     "extra": "US federal patch deadline 19 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Veeam",
+     "product": "Service Provider Console",
+     "cve": "CVE-2026-58072",
+     "also": []
+    },
+    {
+     "title": "CVE-2026-58073: Veeam Service Provider Console",
+     "subtitle": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
+     "source": "CISA KEV",
+     "published": "2026-12-16T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.",
+     "extra": "US federal patch deadline 19 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Veeam",
+     "product": "Service Provider Console",
+     "cve": "CVE-2026-58073",
+     "also": []
+    },
+    {
+     "title": "CVE-2026-41225: F5 BIG-IP",
+     "subtitle": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
+     "source": "CISA KEV",
+     "published": "2026-12-16T00:00:00+00:00",
+     "date_only": true,
+     "summary": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
+     "extra": "US federal patch deadline 19 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "F5",
+     "product": "BIG-IP",
+     "cve": "CVE-2026-41225",
+     "also": []
+    },
+    {
+     "title": "CVE-2025-54249: Adobe Experience Manager",
+     "subtitle": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
+     "source": "CISA KEV",
+     "published": "2026-12-16T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
+     "extra": "US federal patch deadline 30 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Adobe",
+     "product": "Experience Manager",
+     "cve": "CVE-2025-54249",
+     "also": []
+    },
+    {
+     "title": "CVE-2025-4576: Liferay Portal and DXP",
+     "subtitle": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
+     "source": "CISA KEV",
+     "published": "2026-12-16T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could…",
+     "extra": "US federal patch deadline 19 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Liferay",
+     "product": "Portal and DXP",
+     "cve": "CVE-2025-4576",
+     "also": []
+    },
+    {
+     "title": "CVE-2025-4123: Grafana Grafana",
+     "subtitle": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
+     "source": "CISA KEV",
+     "published": "2026-12-16T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript…",
+     "extra": "US federal patch deadline 30 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Grafana",
+     "product": "Grafana",
+     "cve": "CVE-2025-4123",
+     "also": []
+    },
+    {
+     "title": "CVE-2025-4388: Liferay Portal and DXP",
+     "subtitle": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
+     "source": "CISA KEV",
+     "published": "2026-12-16T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
+     "extra": "US federal patch deadline 19 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Liferay",
+     "product": "Portal and DXP",
+     "cve": "CVE-2025-4388",
+     "also": []
+    },
+    {
+     "title": "CVE-2025-46337: ADOdb ADOdb",
+     "subtitle": "ADOdb SQL Injection Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
+     "source": "CISA KEV",
+     "published": "2026-12-16T00:00:00+00:00",
+     "date_only": true,
+     "summary": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
+     "extra": "US federal patch deadline 19 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "ADOdb",
+     "product": "ADOdb",
+     "cve": "CVE-2025-46337",
+     "also": []
+    },
+    {
+     "title": "CVE-2024-38474: Apache HTTP Server",
+     "subtitle": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
+     "source": "CISA KEV",
+     "published": "2026-12-16T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL…",
+     "extra": "US federal patch deadline 19 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Apache",
+     "product": "HTTP Server",
+     "cve": "CVE-2024-38474",
+     "also": []
+    },
+    {
+     "title": "CVE-2024-25608: Liferay Portal and DXP",
+     "subtitle": "Liferay Portal and DXP Open Redirect Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608",
+     "source": "CISA KEV",
+     "published": "2026-12-16T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.",
+     "extra": "US federal patch deadline 30 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Liferay",
+     "product": "Portal and DXP",
+     "cve": "CVE-2024-25608",
+     "also": []
+    },
+    {
+     "title": "CVE-2024-37152: Argo Project Argo CD",
+     "subtitle": "Argo Project Argo CD Improper Authentication Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
+     "source": "CISA KEV",
+     "published": "2026-12-16T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the…",
+     "extra": "US federal patch deadline 19 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Argo Project",
+     "product": "Argo CD",
+     "cve": "CVE-2024-37152",
+     "also": []
+    },
+    {
+     "title": "CVE-2023-45648: Apache Tomcat",
+     "subtitle": "Apache Tomcat Improper Input Validation Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
+     "source": "CISA KEV",
+     "published": "2026-12-16T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single…",
+     "extra": "US federal patch deadline 19 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Apache",
+     "product": "Tomcat",
+     "cve": "CVE-2023-45648",
+     "also": []
+    },
+    {
+     "title": "CVE-2022-0342: Zyxel Multiple Firewalls",
+     "subtitle": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
+     "source": "CISA KEV",
+     "published": "2026-12-16T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this…",
+     "extra": "US federal patch deadline 19 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Zyxel",
+     "product": "Multiple Firewalls",
+     "cve": "CVE-2022-0342",
+     "also": []
+    },
+    {
+     "title": "CVE-2026-142383: Fortinet FortiWeb",
+     "subtitle": "Fortinet FortiWeb Path Traversal Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
+     "source": "CISA KEV",
+     "published": "2026-12-16T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
+     "extra": "US federal patch deadline 19 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Fortinet",
+     "product": "FortiWeb",
+     "cve": "CVE-2026-142383",
+     "also": []
+    },
+    {
+     "title": "CVE-2026-131524: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+     "subtitle": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+     "source": "CISA KEV",
+     "published": "2026-12-16T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
+     "extra": "US federal patch deadline 19 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Cisco",
+     "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+     "cve": "CVE-2026-131524",
+     "also": []
+    },
     {
      "title": "CVE-2026-142119: ONLYOFFICE Workspace",
      "subtitle": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
@@ -71,166 +428,191 @@
      "product": "TeamCity",
      "cve": "CVE-2026-136858",
      "also": []
-    },
-    {
-     "title": "CVE-2026-147577: Fortinet FortiAnalyzer and FortiManager",
-     "subtitle": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
-     "source": "CISA KEV",
-     "published": "2026-12-10T00:00:00+00:00",
-     "date_only": true,
-     "summary": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
-     "extra": "US federal patch deadline 13 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "Fortinet",
-     "product": "FortiAnalyzer and FortiManager",
-     "cve": "CVE-2026-147577",
-     "also": []
-    },
-    {
-     "title": "CVE-2026-0342: Palo Alto Networks PAN-OS",
-     "subtitle": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
-     "source": "CISA KEV",
-     "published": "2026-12-10T00:00:00+00:00",
-     "date_only": true,
-     "summary": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make…",
-     "extra": "US federal patch deadline 24 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "Palo Alto Networks",
-     "product": "PAN-OS",
-     "cve": "CVE-2026-0342",
-     "also": []
-    },
-    {
-     "title": "CVE-2026-105519: Microsoft Windows",
-     "subtitle": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
-     "source": "CISA KEV",
-     "published": "2026-12-10T00:00:00+00:00",
-     "date_only": true,
-     "summary": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected…",
-     "extra": "US federal patch deadline 13 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "Microsoft",
-     "product": "Windows",
-     "cve": "CVE-2026-105519",
-     "also": []
-    },
-    {
-     "title": "CVE-2026-23871: Meta Platforms WhatsApp",
-     "subtitle": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
-     "source": "CISA KEV",
-     "published": "2026-12-09T00:00:00+00:00",
-     "date_only": true,
-     "summary": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp…",
-     "extra": "US federal patch deadline 23 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "Meta Platforms",
-     "product": "WhatsApp",
-     "cve": "CVE-2026-23871",
-     "also": []
-    },
-    {
-     "title": "CVE-2026-52910: Linux Kernel",
-     "subtitle": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
-     "source": "CISA KEV",
-     "published": "2026-12-09T00:00:00+00:00",
-     "date_only": true,
-     "summary": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory…",
-     "extra": "US federal patch deadline 12 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "Linux",
-     "product": "Kernel",
-     "cve": "CVE-2026-52910",
-     "also": []
-    },
-    {
-     "title": "CVE-2026-142748: Microsoft .NET Framework",
-     "subtitle": "Microsoft .NET Framework Code Injection Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
-     "source": "CISA KEV",
-     "published": "2026-12-09T00:00:00+00:00",
-     "date_only": true,
-     "summary": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an…",
-     "extra": "US federal patch deadline 12 Dec",
-     "tags": [
-      "Exploited",
-      "Ransomware"
-     ],
-     "vendor": "Microsoft",
-     "product": ".NET Framework",
-     "cve": "CVE-2026-142748",
-     "also": []
-    },
-    {
-     "title": "CVE-2026-145717: F5 BIG-IP APM",
-     "subtitle": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
-     "source": "CISA KEV",
-     "published": "2026-12-09T00:00:00+00:00",
-     "date_only": true,
-     "summary": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An…",
-     "extra": "US federal patch deadline 12 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "F5",
-     "product": "BIG-IP APM",
-     "cve": "CVE-2026-145717",
-     "also": []
-    },
-    {
-     "title": "CVE-2026-144435: F5 AI Guardrails and Red Team",
-     "subtitle": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
-     "source": "CISA KEV",
-     "published": "2026-12-09T00:00:00+00:00",
-     "date_only": true,
-     "summary": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level…",
-     "extra": "US federal patch deadline 23 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "F5",
-     "product": "AI Guardrails and Red Team",
-     "cve": "CVE-2026-144435",
-     "also": []
-    },
-    {
-     "title": "CVE-2026-131530: Cisco Secure Email Gateway",
-     "subtitle": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
-     "source": "CISA KEV",
-     "published": "2026-12-09T00:00:00+00:00",
-     "date_only": true,
-     "summary": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker…",
-     "extra": "US federal patch deadline 12 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "Cisco",
-     "product": "Secure Email Gateway",
-     "cve": "CVE-2026-131530",
-     "also": []
     }
    ]
   },
   {
    "name": "Breaking Threats",
    "stories": [
+    {
+     "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+     "source": "BleepingComputer",
+     "published": "2026-12-16T22:32:21+00:00",
+     "date_only": false,
+     "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
+     "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+     "subtitle": "",
+     "link": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+     "source": "Dark Reading",
+     "published": "2026-12-16T22:23:17+00:00",
+     "date_only": false,
+     "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": []
+    },
+    {
+     "title": "Hostelworld data breach exposes guest bookings, contact details",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+     "source": "BleepingComputer",
+     "published": "2026-12-16T21:37:40+00:00",
+     "date_only": false,
+     "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
+     "title": "Warner plans AI focus as Senate Intel Committee chair",
+     "subtitle": "",
+     "link": "https://therecord.media/warner-senate-intelligence-ai",
+     "source": "The Record",
+     "published": "2026-12-16T21:00:00+00:00",
+     "date_only": false,
+     "summary": "The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a beleaguered spy community and refocusing U.S. national security posture towards adversaries…",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": []
+    },
+    {
+     "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+     "subtitle": "",
+     "link": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+     "source": "The Record",
+     "published": "2026-12-16T20:52:00+00:00",
+     "date_only": false,
+     "summary": "Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the NemesIIS bug.",
+     "extra": "",
+     "tags": [
+      "Ransomware"
+     ],
+     "also": []
+    },
+    {
+     "title": "Resy dining reservation service taken offline after security incident",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+     "source": "BleepingComputer",
+     "published": "2026-12-16T20:46:03+00:00",
+     "date_only": false,
+     "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
+     "subtitle": "",
+     "link": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
+     "source": "The Record",
+     "published": "2026-12-16T20:43:00+00:00",
+     "date_only": false,
+     "summary": "A national cabinet meeting that will be convened next week will involve discussions about artificial intelligence and the recent cyber incidents, the prime minister said.",
+     "extra": "",
+     "tags": [
+      "AI",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+     "source": "BleepingComputer",
+     "published": "2026-12-16T20:42:34+00:00",
+     "date_only": false,
+     "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+     "subtitle": "",
+     "link": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+     "source": "Dark Reading",
+     "published": "2026-12-16T20:38:20+00:00",
+     "date_only": false,
+     "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
+     "extra": "",
+     "tags": [],
+     "also": [
+      "The Hacker News"
+     ]
+    },
+    {
+     "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+     "source": "The Hacker News",
+     "published": "2026-12-16T19:26:51+00:00",
+     "date_only": false,
+     "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+     "source": "BleepingComputer",
+     "published": "2026-12-16T19:04:36+00:00",
+     "date_only": false,
+     "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
+     "extra": "",
+     "tags": [
+      "Exploited"
+     ],
+     "also": [
+      "The Hacker News"
+     ]
+    },
+    {
+     "title": "States sue AI giants to halt development of new models",
+     "subtitle": "",
+     "link": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
+     "source": "The Record",
+     "published": "2026-12-16T18:54:00+00:00",
+     "date_only": false,
+     "summary": "The 110-page lawsuit filed in Rhode Island district court by the attorneys general of Rhode Island, New Mexico, Kentucky and New Mexico accuses companies like OpenAI and Anthropic of failing to heed the warnings of their own executives…",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": []
+    },
+    {
+     "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+     "source": "BleepingComputer",
+     "published": "2026-12-16T18:15:05+00:00",
+     "date_only": false,
+     "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+     "extra": "",
+     "tags": [],
+     "also": [
+      "The Hacker News"
+     ]
+    },
     {
      "title": "City of Omaha and surrounding county government offices closed after cyberattack",
      "subtitle": "",
@@ -352,18 +734,6 @@
      "also": []
     },
     {
-     "title": "Czech PM blames years of security failures for Interior Ministry cyberattack",
-     "subtitle": "",
-     "link": "https://therecord.media/czech-republic-cyberattack-babis",
-     "source": "The Record",
-     "published": "2026-12-16T14:45:00+00:00",
-     "date_only": false,
-     "summary": "Czech Prime Minister Andrej Babiš said a cyberattack last week on the country's Interior Ministry was a “systemic failure” that could have inflicted major damage.",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
      "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
      "subtitle": "",
      "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
@@ -373,20 +743,6 @@
      "summary": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek .",
      "extra": "",
      "tags": [],
-     "also": []
-    },
-    {
-     "title": "Scottish health board warned twice before hackers stole two decades of patient data",
-     "subtitle": "",
-     "link": "https://therecord.media/nhs-cyberattack-scotland-ransomware",
-     "source": "The Record",
-     "published": "2026-12-16T13:30:00+00:00",
-     "date_only": false,
-     "summary": "Britain’s data protection regulator fined a Scottish health board over a ransomware attack in 2024 that compromised personal information on hundreds of thousands of people — including children’s mental health records, genetic test results…",
-     "extra": "",
-     "tags": [
-      "Ransomware"
-     ],
      "also": []
     },
     {
@@ -412,404 +768,30 @@
      "extra": "",
      "tags": [],
      "also": []
-    },
-    {
-     "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
-     "source": "SecurityWeek",
-     "published": "2026-12-16T13:00:23+00:00",
-     "date_only": false,
-     "summary": "The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security. The post $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-     "source": "The Hacker News",
-     "published": "2026-12-16T12:54:08+00:00",
-     "date_only": false,
-     "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Trend Micro Hacked via NemesIIS Vulnerability",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
-     "source": "SecurityWeek",
-     "published": "2026-12-16T12:30:20+00:00",
-     "date_only": false,
-     "summary": "Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details. The post Trend Micro Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Rebuild the planet",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
-     "source": "The Hacker News",
-     "published": "2026-12-16T11:46:04+00:00",
-     "date_only": false,
-     "summary": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and company I’ve talked…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
-     "source": "SecurityWeek",
-     "published": "2026-12-16T11:31:30+00:00",
-     "date_only": false,
-     "summary": "Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI. The post Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents appeared first on…",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-     "source": "The Hacker News",
-     "published": "2026-12-16T11:24:34+00:00",
-     "date_only": false,
-     "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as…",
-     "extra": "",
-     "tags": [
-      "Exploited"
-     ],
-     "also": []
-    },
-    {
-     "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
-     "source": "SecurityWeek",
-     "published": "2026-12-16T11:18:31+00:00",
-     "date_only": false,
-     "summary": "CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems. The post Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/",
-     "source": "SecurityWeek",
-     "published": "2026-12-16T11:08:31+00:00",
-     "date_only": false,
-     "summary": "The cyberattacks across the country hit several states’ unemployment insurance portals. The post Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Microsoft confirms self-spreading worm is exploiting NemesIIS flaw",
-     "subtitle": "",
-     "link": "https://therecord.media/nemesiis-autohunt",
-     "source": "The Record",
-     "published": "2026-12-16T11:02:00+00:00",
-     "date_only": false,
-     "summary": "Unidentified hackers have developed a computer worm that exploits the critical Microsoft vulnerability NemesIIS, allowing the malware to spread automatically between vulnerable web servers, Microsoft said Tuesday.",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Microsoft fixes Windows Hello issues caused by December updates",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-     "source": "BleepingComputer",
-     "published": "2026-12-16T10:54:04+00:00",
-     "date_only": false,
-     "summary": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
-     "subtitle": "",
-     "link": "https://therecord.media/trend-micro-nemesiis-breach",
-     "source": "The Record",
-     "published": "2026-12-16T10:32:00+00:00",
-     "date_only": false,
-     "summary": "Hackers exploited the critical Microsoft vulnerability NemesIIS to steal passwords and other personal information from Trend Micro’s partner portal, the Japanese cybersecurity company said Tuesday.",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": []
     }
    ]
   },
   {
    "name": "APAC Watch",
-   "stories": [
-    {
-     "title": "Australia’s Woolworths to Suspend Online Shopping Until 2027 After Cyberattack",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb0VzR3FnX21yWXd4cG1CQm1yQmF4a2RCQTZZWXVfS25uUXpwUlN3YnZYZHk3U0Y1RjhZbkhIaS1NbHFMYi1tZVRmUlVNNDVFdXdfNTNTeVRBLVFnbEFfcHFJQmRtbEJHREZsbjAwdUFLcnN6aXV5dVpPVGVCMmVmeFN6RDhiQmdYcFFuMUNFVTV0b3N3UmJfY3FLRk5JLXBCVFJwREFkWFpuWTBBSGRlOWlNNmJOZUpsWnc?oc=5",
-     "source": "News of Bahrain",
-     "published": "2026-12-16T17:39:40+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": [
-      "RTL Today",
-      "Modern Ghana",
-      "France 24",
-      "Trentonian",
-      "The Times Herald",
-      "The Morning Call",
-      "Hartford Courant",
-      "Greeley Tribune",
-      "Daily Herald",
-      "Daily Bulletin",
-      "Daily Local",
-      "Times-Standard",
-      "East Bay Times",
-      "Los Angeles Daily News",
-      "Daily Breeze",
-      "Jamaica Gleaner",
-      "The Week",
-      "CIProud.com",
-      "Eagle-Tribune",
-      "AP News"
-     ]
-    },
-    {
-     "title": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTHlqb3VYd1Bpd3hFaW9UQUhGOTVLMXhkaHROWGxUX0NHMmlMd0JRTTNsQnRyNHd1bnNsUDJWaXQxN0I0ZlNYdmx0MnJIVE5FcjhVNy1RUzZCdkRqMUFoSXZNemhhdkVYUVhaUFkyNmZ1Y3FoRXBER1ZjWHRYeTAtU2ViMmRkTGR6VEY1N1hYRXFXZUZlX3Z0amlHRm4yVWNEQ0NDeE43dmo1aVJvc25rSzBPYURBb0h30gG-AUFVX3lxTFB5WUZLd0syVmxEUjI3RkhzUDlZNnpEZFNJcHNZWjNFdmY0aUI2OWNINWpMMDhxX1dXOUJNWENVSVR6TGd1RjU2aUxwQmFLSGIxNExhejBUU3JzTm52ZF96a01jbnZsRmlYUFU2Z2tIS3dzWjhqYTMtNUwyZmp5TkZ4eEExeUk2c2VqWmw1ODRDRHlhSUZPdG5SZDBMN2w1bVRDYWpHV3dGM2J0ckFRQktBb1h0Q3BIdHA1bHRmZ3c?oc=5",
-     "source": "Al Jazeera",
-     "published": "2026-12-16T16:30:42+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "AI",
-      "APAC"
-     ],
-     "also": [
-      "Reuters"
-     ]
-    },
-    {
-     "title": "Woolworths Cyberattack Disrupts Australian Farmers",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5KVmVsNC1DQkowWHlOV09aSkF2RV84LVlUejdJa05hMzgydUdIOENZNW9KVGQzOG82LUVSWkc5bjZXbndncDVrSmZlcnNJZ0J5SmZHdjBDUy1BVERmdjRjS01VS1JjajRPUjZ1dks2Slp6VkN4dUdV?oc=5",
-     "source": "BeritaJejaring.co.id",
-     "published": "2026-12-16T13:25:24+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Empty shelves at Australia's Woolworths after cyberattack",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcFV1NnhNVXZzZUFuMTVOWjBzNjlvZ081XzlocVo5UG1VUmFlVDl3cE1nMGxlTmdDeWhIS2pfMkZMbXJwTHg4Rml2cVMxeXBHZGUtbTVwc21nVXR4VHVyVzJ1a2NpSHRJM2I3SjVMWVVzemoxODhsbERQTzA3MURSR1F3bmJFb0IwSWo0SG55QXU3Zw?oc=5",
-     "source": "Yahoo News Singapore",
-     "published": "2026-12-16T13:11:56+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": [
-      "Euronews",
-      "Yahoo News Canada",
-      "Modern Ghana",
-      "NBC News"
-     ]
-    },
-    {
-     "title": "Australian premier says cyberattack probes focus on ‘criminal actors’",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdlhKWFZaT01IN2JfYnY5ejZCUnFtakZETjBrM0xVNXBFdG9ZSmxoWEktUkxlMWZlVThCNURwenpmZ2N5eW5NNGJaWTZzcVowNEY3U1F1V3pPQnR4SWlmdHJvbFlyYlFIU1pmSnN2V1BCR0Y3Y0hycFZqWk1nTzdHS3J2MXMtU1RmUGhBTjZNOUZFZDRMRUtzbWhkWFlDbGRFdU9rSVZZOXVfVkFPb1dWdkhWUEY?oc=5",
-     "source": "Anadolu Ajansı",
-     "published": "2026-12-16T12:56:02+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Cyberattack wave: Australia Investigates criminal links as AI threats escalate",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWFN4OVN2b24tei01TkUxazVUajYwVlo1Uy1BeHBKaFY1RDdwYm1mQzFoNnNOZkJFQnoyRHo5eVFXR2x0dVh2TEQxZEVJU3R0bEMySFJ4WVlBaERyNVExOG16UVpmNHhhSlpJLXQ1WTZ3LXByX2RjOEZmT1c0bG40dVc2OXZSc0NtRGFrbmJINEhhWWNrYWhWZXVFblB2cWRWMzhCOVdFaE9tdzRDcjd0OTBMRnIyVTBSQnlPVlI2UQ?oc=5",
-     "source": "https://internationalfinance.com/",
-     "published": "2026-12-16T11:26:42+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "AI",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Singapore’s Third-Party Cybersecurity Risks Under Scrutiny as Chan Brothers Data Breach Exposes Potential Customer Information.",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUHdwcU91XzlUSzlIS0hVZEN4SEdjNnQ2SUIyblI1NjFlT3BCWFV5cFpBajJya29EWmhJWC1PZjBtenJEc3pRSWNsZVRYMGRCcmoyMGhELXZ5R2Y1OVY0b21DSjV3MllDZzRNWHpGMUVWdVVXVi1MV1JGWlcxcElSTjhIOEdWc2pSdldOQWM0aWJDN0xTMWV5YlRBYXNEb24xbE1zRlExNXd6Z2k4cDJEbEhUTjQyYm5RYUdmTjNwMEFlb2RsTWQ5TVNJNU1yRWx5LTUtOG9Ea3NEczd6a1VjQ3VuNkRyV1FVM1FKNm9UYw?oc=5",
-     "source": "CXO Digitalpulse",
-     "published": "2026-12-16T10:54:47+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Australia's hacking crisis a sign of AI future to come",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNFVfRXN3VjEtOXF3ODRuSDVCbW9HSzRCczR5S3VtaklFaHJ5U3JRTEY1bDhOa1oxU2ZmY3pPY0lGc0JGQU1qZFN3eFYtZE5IY3ltajRVOFpCTl8xSm11YXktdklfMFpqOVZiZ3hyY0s1NVIzOGhCS2VxTHBsQjc3bA?oc=5",
-     "source": "Tech Xplore",
-     "published": "2026-12-16T10:20:01+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "AI",
-      "APAC"
-     ],
-     "also": [
-      "Kuwait Times"
-     ]
-    },
-    {
-     "title": "Australia Faces Major Cyberattack Crisis, One Attack Every Six Minutes; Woolworths Loses Over ₹1,000 Crore",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQT19IdDc4ZTVnUGdYaHpQd3NIYkVRS3hCcWxuazV0OG9TRFlPY2IyaHB1RGhZU1BmbTJmNmhySjBRMkRtVDRyaThucG8xY0ZtMm1MQ1UwUk1xQmotSlBlbk9DRGEtUExlcDV4MnpsT0ZTUndEZlItZi1pWDlLcWRMdzA4Q2RPN2VUdlZmN2ZBaVU2UHN4UHJDU1ZPZGRuOFcwbVlGajVfUlBsVmlMUEo5WXBPMWZLZDdJUEJEY1h6VkR5NzRBMWhLNE13?oc=5",
-     "source": "The 420.in",
-     "published": "2026-12-16T09:20:35+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Australias Christmas harvest in chaos after Woolworths cyberattack",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZWJWNnM1OFRYUW5SQXRibmFkNncxVFlGV3d4TjFyaDFHUmdpWmJqcmU4MDMtRXNuM0FlYm96ZTVFYmNkLTl4aERrRGR3aEEyb0V0ZWd0V1NOVkdpSXl2TC1wU2N6MVpBTVZFeG54Qkp3SjNRSEdqUl9hMnhGNGxCNGJMcEZQQ09GOXpVa1FnZE0yWlczRm1WOHBybUJhUFl1YjJBY2ZySU9rb3FvRG9MbtIBtAFBVV95cUxNWGhycHdwQktsZ2NJQU5RVkN1aC1hSktvazU5NDgwR2FqUGZQdmJhMzJBZFdKanYxa3dVcXlSWTR0NmlPSEkzYVpaNkZwQjM5UGlIV2E0bzFCMV9tNEVxTUxFSVo1V0dsUTNjMHA1eHdLWlFWYVQyUzVCTDNRZ3hxdWRvTE5qdVgxWlM1Z296bHdRWGVncUp3VzRvYWxscTBrdkdZNWI2c2xEelY3ME9LLTFUakI?oc=5",
-     "source": "Kuwait Times",
-     "published": "2026-12-16T07:55:32+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": [
-      "Barron's"
-     ]
-    },
-    {
-     "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPeS1NX0dNeGdEZEQ5LWo1Y3lVSjg2clV4cXUySWJiUHVEZnR4RGw4M0pNcTNIZHJ2eXlyUnJ0S0ZPY1RhWGJhU3dJZEZUY3hMSzhSZ3JsZlVQclMyeEtheFNiUmlnMS1wTGtldldTYlFROFQzYm9MQTFlVUNUNHhYSmluUmpaTktxTEptLWJyQ1ZBemQydlBhVk5IaFRYQ3BWR3hIUmZfT3lkNVB6M084T0N3eGZ1WTB0aU9hNGpTdmU4RmdQX0tTbUhKb0laR0JjWGhZQnVleDMwcmJESzVHaDZIclpLOFgxcjZVWnB5VWhoZklCbmpSMFhwdHZPWkVaTVYxRjVjOWZRNGc?oc=5",
-     "source": "The Guardian",
-     "published": "2026-12-16T06:22:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "South Korea's OK Savings Bank to Give All October Data Breach Customers One Year of Identity Protection, Up to 10 Million Won in Compensation",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xdVJQOHpJdFlZNm1wSUVJUnBLT25GUXJwY2wtTmxWbnIxQUVvaGZiUXp5ZnJKdHZSYmtqOWVWYWlBamM3RTNZYkl4TTR3ZGdNazRjWEQxRnRiTVhVbG5QN2Fxb29fNnczMjVjYU9jVU1IRnhpVVE?oc=5",
-     "source": "BigGo Finance",
-     "published": "2026-12-16T05:55:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "80,000 customers hit by Chan Brothers data breach, Singapore News",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNM2U3QUxkNmtzLWZWV01nMHV6a1V6Um9mMmVyQm9DTzFBTy10QjhqUWNuY1R6UkpQSzBxeG02ZkZlSndubGd6aVVaOXF5b2E2S3JUSGxCUVBSNzdaTkdSeUlJUzg0RjZrOTl5Wi1ZbDVXbTVHSFJHZUNSTlMzQVRuWC1UcF82eDRINy1r?oc=5",
-     "source": "AsiaOne",
-     "published": "2026-12-16T05:46:34+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Hackers Weaponise AI as Data Breaches Surge Across Australian Institutions",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ERi1Bc0VmSzloMWVZX0pSQXBCY3dzZU91OHczeWZ2bDJGT01kaWs0VU5uLXA4bmVEOUt5RlV2ODhocTVGNmEzajFYYkNtUno5SUhEb1FtNF9kVllybkE?oc=5",
-     "source": "The 420.in",
-     "published": "2026-12-16T04:32:46+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "Customers not affected in recent data breach, says Virgin Australia",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRUtKUnRBclUtdWVYZ0h1R2hVNy13bEs5YWFpZS1Na25EWTNCTkZ2alJ0RkkzcjRhNDN5SVAyZkN1VzhTakdEeEFaVG1YRnMzeC02aW1nemhpTHBMUDlycmhFTlpVUG5VZUltVHFMd1IxZ3lyT1EzZ0F5cDNWVzFhMTVnZmlPWkNWWmtvMUFEMmZDWUdxTTN3TEJOVVJsR0Fla0Ryd0gxdkZ0QUt4Nmc?oc=5",
-     "source": "Australian Aviation",
-     "published": "2026-12-16T04:18:29+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    }
-   ]
+   "stories": []
   },
   {
    "name": "Threat Research",
    "stories": [
+    {
+     "title": "The Future of OAuth Threats",
+     "subtitle": "",
+     "link": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
+     "source": "Unit 42",
+     "published": "2026-12-16T23:00:45+00:00",
+     "date_only": false,
+     "summary": "Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42’s analysis on securing workflows by verifying execution intent. The post The Future of OAuth Threats appeared first on Unit 42 .",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": []
+    },
     {
      "title": "Bridging PR and cyber research with Blake Thompson Heuer",
      "subtitle": "",
@@ -990,6 +972,20 @@
    "name": "Government Advisories",
    "stories": [
     {
+     "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+     "subtitle": "",
+     "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+     "source": "CISA",
+     "published": "2026-12-16T12:00:00+00:00",
+     "date_only": false,
+     "summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple…",
+     "extra": "",
+     "tags": [
+      "Exploited"
+     ],
+     "also": []
+    },
+    {
      "title": "Apple Products Multiple Vulnerabilities",
      "subtitle": "",
      "link": "https://www.hkcert.org/security-bulletin/apple-products-multiple-vulnerabilities_20261216",
@@ -1085,20 +1081,6 @@
      "summary": "View CSAF Summary SENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432. The vulnerability is a use-after-free in the Linux kernel’s IPv4 TCP connection handling that could allow an unauthenticated remote attacker to cause memory…",
      "extra": "",
      "tags": [],
-     "also": []
-    },
-    {
-     "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-     "subtitle": "",
-     "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-     "source": "CISA",
-     "published": "2026-12-15T12:00:00+00:00",
-     "date_only": false,
-     "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119…",
-     "extra": "",
-     "tags": [
-      "Exploited"
-     ],
      "also": []
     },
     {
