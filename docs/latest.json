@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T22:54:25+00:00",
+ "generated": "2026-12-18T02:30:06+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -435,6 +435,20 @@
    "name": "Breaking Threats",
    "stories": [
     {
+     "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+     "subtitle": "",
+     "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+     "source": "Dark Reading",
+     "published": "2026-12-17T22:35:32+00:00",
+     "date_only": false,
+     "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
      "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
      "subtitle": "",
      "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
@@ -476,18 +490,6 @@
      "also": []
     },
     {
-     "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
-     "subtitle": "",
-     "link": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
-     "source": "The Record",
-     "published": "2026-12-17T19:33:00+00:00",
-     "date_only": false,
-     "summary": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than government surveillance.",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
      "title": "Redis suffers security breach exposing customer database backups",
      "subtitle": "",
      "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
@@ -523,18 +525,6 @@
      "published": "2026-12-17T18:35:51+00:00",
      "date_only": false,
      "summary": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
-     "subtitle": "",
-     "link": "https://therecord.media/canada-alberta-cyberattack-data",
-     "source": "The Record",
-     "published": "2026-12-17T17:45:00+00:00",
-     "date_only": false,
-     "summary": "More than five million residents of Canada’s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed personal information.",
      "extra": "",
      "tags": [],
      "also": []
@@ -594,18 +584,6 @@
      "also": []
     },
     {
-     "title": "House votes to extend powerful surveillance law, but faces obstacles in Senate",
-     "subtitle": "",
-     "link": "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate",
-     "source": "The Record",
-     "published": "2026-12-17T14:59:00+00:00",
-     "date_only": false,
-     "summary": "The six-month reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) cleared the chamber in a 333-88 vote, teeing up a major test for the Democrat-controlled Congress next year.",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
      "subtitle": "",
      "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
@@ -640,32 +618,6 @@
      "published": "2026-12-17T14:41:17+00:00",
      "date_only": false,
      "summary": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Google agrees to $1 billion fine for requiring AI search for children",
-     "subtitle": "",
-     "link": "https://therecord.media/google-ai-overview-ftc",
-     "source": "The Record",
-     "published": "2026-12-17T14:30:00+00:00",
-     "date_only": false,
-     "summary": "Google will pay $1 billion and will no longer require schools to use a version of its search engine featuring artificial intelligence as part of a settlement with the Federal Trade Commission.",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "Suspected Chinese hackers use Telegram to target organization in Belarus",
-     "subtitle": "",
-     "link": "https://therecord.media/belarus-silver-fox-china-malware",
-     "source": "The Record",
-     "published": "2026-12-17T14:28:00+00:00",
-     "date_only": false,
-     "summary": "Researchers say it appears that the China-linked, financially motivated group known as Silver Fox has expanded its footprint beyond Asia.",
      "extra": "",
      "tags": [],
      "also": []
@@ -759,12 +711,77 @@
       "Breach"
      ],
      "also": []
+    },
+    {
+     "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+     "source": "BleepingComputer",
+     "published": "2026-12-17T12:21:42+00:00",
+     "date_only": false,
+     "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+     "subtitle": "",
+     "link": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+     "source": "SecurityWeek",
+     "published": "2026-12-17T11:53:15+00:00",
+     "date_only": false,
+     "summary": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeared first on…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+     "source": "BleepingComputer",
+     "published": "2026-12-17T11:19:46+00:00",
+     "date_only": false,
+     "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+     "subtitle": "",
+     "link": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+     "source": "SecurityWeek",
+     "published": "2026-12-17T10:54:33+00:00",
+     "date_only": false,
+     "summary": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWeek .",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
     }
    ]
   },
   {
    "name": "APAC Watch",
    "stories": [
+    {
+     "title": "Data breach at Singapore's Robinsons loyalty vendor Yotpo hits customer details, no payment data affected",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSllybS1MbW95M0t2NTkxZGdPemRxZ20tNjFIZTBvdFAwaWFFRzY3dzNUUi1vS0otMGdERkFHUUpiYUpSODV5N3FYekpfNnZCTUVqREUzWDlVbFhkd25aeklTclhsdUZUQzhPb1hZMWducGluMzFqVDhLZlZEcFB4SHAzcm5lbGYwUDhQekhza2JBVWJnRXhLYUlMa2JzdUM1bnhXVG1OMFdvRGh5VzBaSkYxbW1BMGh5ZUlGY2h5OFN1WWdDek5KV0VsUGpENDdkSlc5U0I2WmJBcWFaWTVqdDNYMUw4X2J4XzJpQzg3Q0tsV3N5cFBSRm84WXFmZw?oc=5",
+     "source": "The Star",
+     "published": "2026-12-18T02:04:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
     {
      "title": "Australia cyberattacks: Bonds data breach and AI threats",
      "subtitle": "",
@@ -812,32 +829,30 @@
      "also": []
     },
     {
-     "title": "Absolute Security Expands India Team to Meet Demand for AI-Enhanced Cyber Resilience Solutions",
+     "title": "Behind Australia's cyber attacks, a hidden battle is playing out",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQlJRTGZndGNTTnp4TnV0d1NfYTRjMHBzRm4xMFo1V2VHZFI4bXktLU1yX2lQanhzUjVLNkVBWE5yMXpFTGRtVnpVc3JIYjQ2XzVubVhxUDkzOENhZlFfZ3h4ejFBNXZEem4tT1FCaVZrOVc3eFpfUDRSUE1iZmEtZGYxbnJYV2hDQ0VZNTBfSWR1QThJWHRLdFE2TEJPTHdBNHozZy1TeWd5amNjNlJiSURhM0lvSGQyLTAzUkMxUnJKb1Mxd2FYNWF4N1JiZXJOcFlPbWxmLWvSAeYBQVVfeXFMT0NzOVZfcWlOZFlaTFFvRWJ1WTlVcGYxWUlXWnpJYWU0M2xCS1NTSHpjdFktRDRKcXRiTlB4dVNfazlpZ3NhMWZPZFlEUzdLZjlMR2JzNkR2V0tscVMxZmRxd1FTY2ljdWZXeEljV2J2dkFBRTRPVVBrX2c0MDVfZnhQTGxoSFJIdnlxWERacXJrb1VxbjJTei1FejdCTHdTbXlMMl9jb3FheXphclZvRVY4bnBIY1QxUy1oeWwtVDNvMlZmODZfYk5fcUFucU5sbXVqU0RsNmltbEYxVEVuNnMwZHdrWmc?oc=5",
-     "source": "Analytics Insight",
-     "published": "2026-12-17T19:15:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR1RERGUtUHB6MDN2eUNmYUEzU29Db1gxYklva0doeklETDFpVlhaeERGVF9tN3lQSEt5V0ZqMmVfb0hNOGkwbnVScVpyOVZFOVV2VEM3d3NhUTEzdzFINUxkVW91YnZRaFcyREY0TUhDcjA0cllUdDFMWjZHcUFKVTU3aW9HNzZKWDlYXzBYdkx5TUFyUHByU21ZUjBVVkVXenY1c29n?oc=5",
+     "source": "SBS",
+     "published": "2026-12-17T18:46:28+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Australia's first known AI-assisted hack hit Coles harder than reported",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLV91SEs1emk2eDZaWmxZX3dGclhmSnIxUFhTODBmdkd4T0d4RUdGenBvcnloV1pIY0ZjSkRyMnphUk9OMjJISUdfY1hQRlo5N3lzdURrNk0wWnJHSTRKM1NIYlhuVUFUMFRtWVFOaXRPMzJlTnpiOWRKdGVwVnlWcXhzeXBmLWtXQ3g0M3NGMG1ReW5wY2prR2pMS1FSTjN3dlk4aHJn?oc=5",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "published": "2026-12-17T18:00:00+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
      "tags": [
       "AI",
-      "APAC"
-     ],
-     "also": [
-      "Technuter"
-     ]
-    },
-    {
-     "title": "Behind Australia's cyber attacks, a hidden battle is playing out",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR1RERGUtUHB6MDN2eUNmYUEzU29Db1gxYklva0doeklETDFpVlhaeERGVF9tN3lQSEt5V0ZqMmVfb0hNOGkwbnVScVpyOVZFOVV2VEM3d3NhUTEzdzFINUxkVW91YnZRaFcyREY0TUhDcjA0cllUdDFMWjZHcUFKVTU3aW9HNzZKWDlYXzBYdkx5TUFyUHByU21ZUjBVVkVXenY1c29n?oc=5",
-     "source": "SBS",
-     "published": "2026-12-17T18:45:41+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
       "APAC"
      ],
      "also": []
@@ -852,6 +867,21 @@
      "summary": "",
      "extra": "",
      "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Absolute Security Expands India Team to Meet Demand for AI-Enhanced Cyber Resilience Solutions",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVTJXNVJPMVE5VnRCSFpWZWV0dnJud0M1YktjOHNpenRSdngtVlpFXzZTbFNfbTljcHlndW80eUt5ODBzdDBfRE9ERGRxcmx3dGd3WXp4Mk5CcGI0MFVsemhRQWE1STl6b2V4c1VsZ090b1puTzVlNS01a29yQmFJdTFOaFFPdDFyNU1vODhQNnlqZGFzZFNjeEtoMHVnNDBOMHkwdEZiQzFxUDlNaEs1djJaV2EweDBUaktsakFqb2xIcnpDV3ppVjJ6eEdleHdLSDZiN3cwSGI3MG5IZ3c?oc=5",
+     "source": "Technuter",
+     "published": "2026-12-17T14:52:29+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "AI",
       "APAC"
      ],
      "also": []
@@ -883,23 +913,6 @@
       "APAC"
      ],
      "also": []
-    },
-    {
-     "title": "Yotpo data breach hits Australian major retailers. Here's what you should know",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU3FzRDdVVHRCbGpENEVxclN0enZXbHNZbjdZU2hMUkliN0ljVHBHVmZ6cU5pZ0FYWVFqMXh1c3lIZksyWldHNUJpNE81eE5EdHFVWlFVbGV6Vnh2aTFtMEpPaGdhaHBxN0F1RFRReEozLVk3RFByb2VtQ0V3VHAzNEF4dS1PZmdlRkRRQUxGSTN3ZVU4QzBKdGV0bkFXTXk3c3lWMV92alg?oc=5",
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-     "published": "2026-12-17T10:25:09+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": [
-      "International Business Times, Singapore Edition",
-      "www.suaralandak.co.id"
-     ]
     },
     {
      "title": "Australia Rejects New Zealand's Cyberattack Stockpiling Advice as Attacks Spread",
@@ -946,6 +959,20 @@
      "also": []
     },
     {
+     "title": "Australia's Opposition Plans To Summon Woolworths Executives Over Cyberattack",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbXh5VW9Oa3g0YU4ycVJLY0phYjBobXNOczJqV0hOQWdoN28tblZYRk53SWo1NlhfcUNGbnQ4Szk3YXZtRVdaUWtoNDdRQUF1RlB6Q1F3RjBFVjdLU29FRWxPOFg0U1VrNXdKQ08zM0RTUktxQ3ZUeWppSzloNEZpckRXMy1aUThEcUtiMHZTUEFEQVdVc3RlNTJXdDBjQUUzZ0RLU2J1bzJIQ3NrM1ZpT29ZS3VBRl93cjEySGJObw?oc=5",
+     "source": "ESM Magazine",
+     "published": "2026-12-17T08:31:08+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
      "title": "Australia hit by wave of cyberattacks affecting over 60 companies and agencies",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1eU9LWVdka09nT3dNQUJuRE1jVmtUOUxKMkNfMTNfSE1jVDNQODFweGdqRlRKSlIzS0RSc3NGb2U3LTNCdVRoYzRVVTZKTEMtREdoakM4d2tQZzBNdGJ4QWw2cWdtUzI1ZHpkMFJja0d6MVJ6aXc?oc=5",
@@ -955,36 +982,6 @@
      "summary": "",
      "extra": "",
      "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "South Korea's Kakao Delays Kakao Work Transfer to Headquarters After Data Breach Affecting 5,000 Users",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jUy1kUUxYbHFLT3BRYWphenptcjNsMmxyVm9URkRuYUExQkk3SlpBam1WNTBEREg2S2pkdDgyLUxiWmQ4eUVWRmY5OXBPOXBuWWlJQkY1TzB6eWRBSnRrRDExMzVvcU5EeTJONkk4VTVORnE5bkE?oc=5",
-     "source": "finance.biggo.com",
-     "published": "2026-12-17T08:05:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "The Edge Malaysia confirms subscriber data breach, urges immediate password reset",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdjhGSUhkdC1jYjVIU3h4Z21BYnhNM1dOaTJSNktRc3dRYlZ6cU5uY1J2a21LeDllM3Nsa0NQcHV0ZmRjenZETS1UdHl6RzRBWnFDbVZNUW9EV2tDeUhGQ0JseXVkZS1fdzRZbnlTd1NBM3BDUS1VdVI5dlpTUV9kX1c2WnNtY2ZmMnZOcUkyUGRtMFhNTEVKcW1Da1FjMGNxeEtoNDRTWXNnT2NoQ2NqLW1ULTUybmpUTHlpTU9YY1FIaEFESkFZemNFT2pzU25hSlRqetIB2gFBVV95cUxOYTNJZTNIMHhWY2pMOGVvWmhJSU01dUNrbk5xLURHVWRJSloyUU5ycDR5RU9DM24zQlpqcjZNanJmUmdyTVJJZGpPYkcxTkVmU08telJyMFF4MjMybFoyRElYTzlHcVVBLW12M0M2YnNuYW15dVB5akk1TUJQdWxVVGRIYkpRTUd4RnpXQldjMF9wZUdNbWhCNzRkVFpvMjl0Z0tzaXdpTVQ0bjZJV3J1OG94YlZrZXFkSkJ0X2p5ZzNJSlJHb3QtLVFDVGw1YmhNS1pjYTlYWngyQQ?oc=5",
-     "source": "Malay Mail",
-     "published": "2026-12-17T07:41:51+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
       "APAC"
      ],
      "also": []
@@ -1130,18 +1127,6 @@
      "tags": [
       "Nation-state"
      ],
-     "also": []
-    },
-    {
-     "title": "Microsoft Releases Update to Address CVE-2026-105519",
-     "subtitle": "",
-     "link": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/",
-     "source": "Cisco Talos",
-     "published": "2026-12-11T01:30:30+00:00",
-     "date_only": false,
-     "summary": "Cisco Talos is tracking the out-of-band (OOB) disclosure of CVE-2026-105519, affecting Microsoft IIS.",
-     "extra": "",
-     "tags": [],
      "also": []
     }
    ]
