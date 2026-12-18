@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T09:51:13+00:00",
+ "generated": "2026-12-18T16:22:27+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -435,6 +435,275 @@
    "name": "Breaking Threats",
    "stories": [
     {
+     "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+     "subtitle": "",
+     "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+     "source": "The Record",
+     "published": "2026-12-18T15:22:00+00:00",
+     "date_only": false,
+     "summary": "The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017.",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+     "subtitle": "",
+     "link": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+     "source": "The Record",
+     "published": "2026-12-18T15:21:00+00:00",
+     "date_only": false,
+     "summary": "Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it was investigating a data breach.",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
+     "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+     "source": "BleepingComputer",
+     "published": "2026-12-18T15:00:10+00:00",
+     "date_only": false,
+     "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously…",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": []
+    },
+    {
+     "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
+     "subtitle": "",
+     "link": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
+     "source": "Dark Reading",
+     "published": "2026-12-18T15:00:00+00:00",
+     "date_only": false,
+     "summary": "If your team can't report time to ownership, you need to build that metric.",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+     "subtitle": "",
+     "link": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+     "source": "SecurityWeek",
+     "published": "2026-12-18T14:36:17+00:00",
+     "date_only": false,
+     "summary": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record…",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
+     "title": "Fake Job Interview Led to 1Password Data Breach",
+     "subtitle": "",
+     "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+     "source": "SecurityWeek",
+     "published": "2026-12-18T14:31:09+00:00",
+     "date_only": false,
+     "summary": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led to 1Password Data Breach appeared first on SecurityWeek .",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": [
+      "BleepingComputer",
+      "The Hacker News"
+     ]
+    },
+    {
+     "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
+     "subtitle": "",
+     "link": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
+     "source": "The Record",
+     "published": "2026-12-18T14:20:00+00:00",
+     "date_only": false,
+     "summary": "In an alert published on Thursday evening, the FBI said North Korean hacking group TraderTraitor has used CITA Lab to “lure targets into fraudulent employment interviews and ‘code review tests’ that surreptitiously installed malware on…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
+     "subtitle": "",
+     "link": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
+     "source": "Dark Reading",
+     "published": "2026-12-18T14:00:00+00:00",
+     "date_only": false,
+     "summary": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
+     "extra": "",
+     "tags": [
+      "Supply chain"
+     ],
+     "also": []
+    },
+    {
+     "title": "Microsoft Security Scan Triggered Major Azure Outage",
+     "subtitle": "",
+     "link": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+     "source": "SecurityWeek",
+     "published": "2026-12-18T12:53:57+00:00",
+     "date_only": false,
+     "summary": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered Major Azure Outage appeared first on SecurityWeek .",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
+     "subtitle": "",
+     "link": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
+     "source": "SecurityWeek",
+     "published": "2026-12-18T12:20:42+00:00",
+     "date_only": false,
+     "summary": "Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms. The post Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks…",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": []
+    },
+    {
+     "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+     "source": "The Hacker News",
+     "published": "2026-12-18T12:02:23+00:00",
+     "date_only": false,
+     "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in…",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": []
+    },
+    {
+     "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+     "subtitle": "",
+     "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+     "source": "SecurityWeek",
+     "published": "2026-12-18T11:41:57+00:00",
+     "date_only": false,
+     "summary": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access. The post Critical Ping Identity Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+     "source": "The Hacker News",
+     "published": "2026-12-18T11:37:38+00:00",
+     "date_only": false,
+     "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target…",
+     "extra": "",
+     "tags": [
+      "Nation-state"
+     ],
+     "also": []
+    },
+    {
+     "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
+     "subtitle": "",
+     "link": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+     "source": "The Record",
+     "published": "2026-12-18T11:26:00+00:00",
+     "date_only": false,
+     "summary": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home addresses to medical prescriptions, often through breaches at shared…",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
+     "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+     "source": "The Hacker News",
+     "published": "2026-12-18T11:25:19+00:00",
+     "date_only": false,
+     "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to…",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": []
+    },
+    {
+     "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+     "source": "BleepingComputer",
+     "published": "2026-12-18T11:24:48+00:00",
+     "date_only": false,
+     "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+     "extra": "",
+     "tags": [
+      "Zero-day"
+     ],
+     "also": []
+    },
+    {
+     "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+     "source": "The Hacker News",
+     "published": "2026-12-18T11:13:35+00:00",
+     "date_only": false,
+     "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+     "subtitle": "",
+     "link": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+     "source": "SecurityWeek",
+     "published": "2026-12-18T11:04:15+00:00",
+     "date_only": false,
+     "summary": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw Comes Under Attack appeared first on SecurityWeek .",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+     "source": "BleepingComputer",
+     "published": "2026-12-18T10:20:40+00:00",
+     "date_only": false,
+     "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
+     "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
+     "subtitle": "",
+     "link": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
+     "source": "The Record",
+     "published": "2026-12-18T09:17:00+00:00",
+     "date_only": false,
+     "summary": "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research from blockchain analysis firm Chainalysis.",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
      "subtitle": "",
      "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
@@ -489,22 +758,6 @@
      "also": []
     },
     {
-     "title": "1Password links November security breach to fake job interview",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-     "source": "BleepingComputer",
-     "published": "2026-12-18T08:13:51+00:00",
-     "date_only": false,
-     "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": [
-      "The Hacker News"
-     ]
-    },
-    {
      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
      "subtitle": "",
      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
@@ -515,257 +768,6 @@
      "extra": "",
      "tags": [],
      "also": []
-    },
-    {
-     "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-     "source": "The Hacker News",
-     "published": "2026-12-18T05:21:43+00:00",
-     "date_only": false,
-     "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3)…",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-     "source": "The Hacker News",
-     "published": "2026-12-18T05:18:19+00:00",
-     "date_only": false,
-     "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the…",
-     "extra": "",
-     "tags": [
-      "Exploited"
-     ],
-     "also": []
-    },
-    {
-     "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
-     "subtitle": "",
-     "link": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
-     "source": "The Record",
-     "published": "2026-12-18T00:00:00+00:00",
-     "date_only": false,
-     "summary": "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research from blockchain analysis firm Chainalysis.",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
-     "subtitle": "",
-     "link": "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
-     "source": "The Record",
-     "published": "2026-12-18T00:00:00+00:00",
-     "date_only": false,
-     "summary": "A Russian national was sentenced to 100 months in prison after pleading guilty to charges related to multiple cyberattacks he launched on U.S. and European energy infrastructure and hotels.",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
-     "subtitle": "",
-     "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
-     "source": "Dark Reading",
-     "published": "2026-12-17T22:35:32+00:00",
-     "date_only": false,
-     "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": []
-    },
-    {
-     "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
-     "subtitle": "",
-     "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
-     "source": "Dark Reading",
-     "published": "2026-12-17T21:30:07+00:00",
-     "date_only": false,
-     "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "Booking.com warns of third-party breach exposing ID verification data",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-     "source": "BleepingComputer",
-     "published": "2026-12-17T20:19:23+00:00",
-     "date_only": false,
-     "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": []
-    },
-    {
-     "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-     "source": "The Hacker News",
-     "published": "2026-12-17T19:48:21+00:00",
-     "date_only": false,
-     "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
-     "subtitle": "",
-     "link": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
-     "source": "The Record",
-     "published": "2026-12-17T19:33:00+00:00",
-     "date_only": false,
-     "summary": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than government surveillance.",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Redis suffers security breach exposing customer database backups",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-     "source": "BleepingComputer",
-     "published": "2026-12-17T19:24:00+00:00",
-     "date_only": false,
-     "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": []
-    },
-    {
-     "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-     "source": "The Hacker News",
-     "published": "2026-12-17T18:55:47+00:00",
-     "date_only": false,
-     "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the…",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
-     "source": "SecurityWeek",
-     "published": "2026-12-17T18:35:51+00:00",
-     "date_only": false,
-     "summary": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
-     "subtitle": "",
-     "link": "https://therecord.media/canada-alberta-cyberattack-data",
-     "source": "The Record",
-     "published": "2026-12-17T17:45:00+00:00",
-     "date_only": false,
-     "summary": "More than five million residents of Canada’s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed personal information.",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Germany sends Android device alerts to Keenadu malware victims",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-     "source": "BleepingComputer",
-     "published": "2026-12-17T17:32:37+00:00",
-     "date_only": false,
-     "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-     "source": "BleepingComputer",
-     "published": "2026-12-17T16:38:25+00:00",
-     "date_only": false,
-     "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-     "source": "BleepingComputer",
-     "published": "2026-12-17T15:29:51+00:00",
-     "date_only": false,
-     "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": [
-      "The Hacker News"
-     ]
-    },
-    {
-     "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-     "source": "BleepingComputer",
-     "published": "2026-12-17T15:01:11+00:00",
-     "date_only": false,
-     "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify…",
-     "extra": "",
-     "tags": [
-      "Ransomware"
-     ],
-     "also": []
-    },
-    {
-     "title": "House votes to extend powerful surveillance law, but faces obstacles in Senate",
-     "subtitle": "",
-     "link": "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate",
-     "source": "The Record",
-     "published": "2026-12-17T14:59:00+00:00",
-     "date_only": false,
-     "summary": "The six-month reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) cleared the chamber in a 333-88 vote, teeing up a major test for the Democrat-controlled Congress next year.",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-     "source": "The Hacker News",
-     "published": "2026-12-17T14:55:00+00:00",
-     "date_only": false,
-     "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories…",
-     "extra": "",
-     "tags": [],
-     "also": []
     }
    ]
   },
@@ -773,11 +775,31 @@
    "name": "APAC Watch",
    "stories": [
     {
-     "title": "South Korea Plans 20-Year Jail Terms for Hackers as Data Breaches Surge",
+     "title": "South Korea to double prison terms for hackers, to 20 years",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa0FUbEpzeVhqN2pNT3dLOWo2VjFMTEl1TFFfZTJtX01oRDd3c3pBMjNQVWlkcXFJV242Q3JqTGdTV3UtSzRFa3BCbnZVcld0MVFBV3pmOGNJcVpYLS1NSEhidkVHQ29IRTNySjg3bmpPb19KZ2lONkVIZmJTeDA4TVlMMlpjbzZrLWxhQ0dMQTY5bi1EbVdDcw?oc=5",
-     "source": "International Business Times, Singapore Edition",
-     "published": "2026-12-18T09:49:32+00:00",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWW44WWZtX21rSU9jZzNRSzVxRV80LVVqeHJiZ0lueFgyNVZKeGUzcDMtcFRtbmc1Tk9ld004YTJqQU9qY3RMVEhmQXI5R3hkUzlKQVJwWVZXNDh5S0FMa25ldmZ3YTRiX2IzcVdlMDZyZWF1MDcwTzVuVlJKemthQTJhMldITVhleHRpQl9yY3lHbEgtbHhCRzlNZC04U2RLQVRRVWhn?oc=5",
+     "source": "AsiaNews",
+     "published": "2026-12-18T15:04:07+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC",
+      "Breach"
+     ],
+     "also": [
+      "Cryptopolitan",
+      "NewsBytes",
+      "International Business Times, Singapore Edition",
+      "Cybernews"
+     ]
+    },
+    {
+     "title": "MyRepublic hit by data breach involving customers' personal information, Singapore News",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mazNsenVsbGNPb1NldW5WSmxtUFdkbG9xTm5FLU5iMUJ2S3hqMERHN1hPZ3ZYZEU0Q1RId0hQWm1jNmNkeW5FVlZpamprYnZsWU1HNWFTdFpGWmYtOXJTMDVtYzFENGw0Q255UUd5VGZRcEk?oc=5",
+     "source": "AsiaOne",
+     "published": "2026-12-18T13:00:00+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -786,7 +808,66 @@
       "APAC"
      ],
      "also": [
-      "朝日新聞"
+      "CXO Digitalpulse"
+     ]
+    },
+    {
+     "title": "Konami Suffers Major Data Breach Affecting Over 2 Million Accounts on Its Japan Online Store",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU0J0a1BwZmh6eDdKM003dXJaanllaWY3SWFuak9QSUpxLVBEdk1yY2IwQlY5Nkt6VXVDbDJUUWhZN0lZNnRvdnVZOVFjMnZqVEd0MFY2YTNqWEdyWFhYNzBhUUJTQU0yZkpjM3BUdklrWHlBSkwzaXNnOEFTOUlYYk5SNWVaSEot0gGOAUFVX3lxTE9BR0ZEZVROUVA5OWRMTzZCUEV6NC15emY4Y2NkRlVDRjBtOVdLZ1V0UzRDVzI5cm15QTBVU0Q3VFQxZFZlUUxEWG42LV9scUszdktLRHFkaUhTdGZxd20xaUx2S3VuaXcxLWZEV0VtbDN5M3VxMXVYNXYxT245VnJseEJyOWJPSnNxUlZJbFE?oc=5",
+     "source": "Beebom",
+     "published": "2026-12-18T12:58:18+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Coles hack was probably AI-assisted, investigators say in Australian first",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ1k2eVBNQmlxTzRHTDdVSTRTMGplNkxLZklnNzFtZHhWMlh4YXJqU3ZiUzFId2FEX0xrV0gzVVk5VkdseTFBTExlMkRBaXlRVDNqcmtIWWNINW9fSVlESmFJZkdOcXZBQzBLSXM0QXRjU2VzcWRxYWFMX0pLWmpETzFCWlA0UzYyMU9yR0g3NzdsVmNfSGFfeGh6Z1UzZ1lEYW51SERWdmx3em9RTnc?oc=5",
+     "source": "Daily Voice Of Asia",
+     "published": "2026-12-18T12:27:27+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": []
+    },
+    {
+     "title": "Cyberattack compromises 11,600 files at Australia’s Queensland Justice Department",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kcFdPbXNsQnducFVLU1Q2dUNvUmNaMmpSRWtoRTFTN1hkRnpabG5rY2JjU3FwR0Jic0NMTHdpMm94LWJkc3dUSkEzZU1pZk9BRUlV?oc=5",
+     "source": "سانا",
+     "published": "2026-12-18T12:03:40+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Australia urges shoppers not to stockpile after cyberattack disrupts Woolworths supplies",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONjVMQlF0Zk15bTF4Tjk3WEgzQ1hFbTRPVm9OS2NHZ2p4X3AwY2FlOEI5UzFqRkVSU20yYXBkaFEwT0d5Qm5UeFJFSkJpQ1FGbm93US1tSi1pM3RscEFMcVc5YlUzRUtqaG82RE9Jd0ppdWl0OW52NE96OG81aEhLUVZsTWJpS2psWkNjV0VpR3o3WlhkcjB3WmQwMTNwRnBPRUx3dXpNOGJuUzA?oc=5",
+     "source": "وكالة فيديو الإخبارية",
+     "published": "2026-12-18T10:03:16+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": [
+      "Modern Ghana"
      ]
     },
     {
@@ -794,7 +875,7 @@
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWnMtVkhBVTNDUm03Tm8zdDR6TFRmQVRONkc2VzJwVWJ6Njl3ZXlFX2haV3oybTFlN2ZqMmxENEFNWkVHQ0xlVU5RYzRDR1NVdUp3WVY4WHZibER0bV8yYTBNMTRhVEtnZDZrYXprNmFOUUt4WkRCWWlyZ2VNU25WYTc3RDdQbHhWcFZVLUlxdkhCVkF0dlE?oc=5",
      "source": "MLQ.ai",
-     "published": "2026-12-18T09:33:45+00:00",
+     "published": "2026-12-18T09:35:35+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -817,8 +898,7 @@
       "APAC"
      ],
      "also": [
-      "DW.com",
-      "Modern Ghana"
+      "DW.com"
      ]
     },
     {
@@ -838,46 +918,27 @@
     {
      "title": "Hackers target 11,600-plus vulnerable servers in Vietnam to plant malware, steal data",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5JU2Z1aGozQ2sxaF9aa1NpbWtpODBnUjVPUUY0TmNwWGd2QXlvaUw3MUxlN2VJeFI3cXAzWWtaWjkxVTZCQnV1RDROZkpGLTlaU1ctcVJpb2VUaWs2cUZkQVIzOA?oc=5",
-     "source": "jiji press",
-     "published": "2026-12-18T08:27:37+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSDQyNWw5YU9PNFRDa24zdldoY1VmMmdqSDdYZWptVmJQUHdXWm9FT28tRmUtT1hUN0poR3JHX2FPNW9WR0FYak0ya3J5d284WEFzeElkZnFlR2FzelFNdVZzc2NuSEFyc0NIeWRVaGNveThoc09OX2R6MEQ0X3FzTXFLLVk2eDNJOWpOOUExQUNmVWhVblZmQjdMWGFJTjFpTWVXaDg1dFBuS3dqaW92V3hLUkV2ZlUxYTFPRWhkZmtucUZDSklSZnlB?oc=5",
+     "source": "Tuoi Tre News | The News Gateway to Vietnam",
+     "published": "2026-12-18T06:18:00+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
      "tags": [
       "APAC"
-     ],
-     "also": [
-      "Vietnam.vn"
-     ]
-    },
-    {
-     "title": "Coles hack was probably AI-assisted, investigators say in Australian first",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ1k2eVBNQmlxTzRHTDdVSTRTMGplNkxLZklnNzFtZHhWMlh4YXJqU3ZiUzFId2FEX0xrV0gzVVk5VkdseTFBTExlMkRBaXlRVDNqcmtIWWNINW9fSVlESmFJZkdOcXZBQzBLSXM0QXRjU2VzcWRxYWFMX0pLWmpETzFCWlA0UzYyMU9yR0g3NzdsVmNfSGFfeGh6Z1UzZ1lEYW51SERWdmx3em9RTnc?oc=5",
-     "source": "Daily Voice Of Asia",
-     "published": "2026-12-18T08:21:42+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "AI"
      ],
      "also": []
     },
     {
-     "title": "Drinkies.sg Data Breach Exposes Potential Personal Information of 38,000 Customers, Raising Fresh Concerns Over Singapore’s Cybersecurity Resilience.",
+     "title": "Australian banks face $20b capital hit under cyberattack stress test scenario",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPcVVvLWlaX2lnVFlpVWczdFpudlFnd1h6dkNsVlB1d1ZJVmRJREdmbnFDQlRsNWVXSzRNU0lJRm1saVdRa1p3RUhZRkxGUkxwRUgycnFqRzR0QUFYbkdSX0dSZFlkSExkMGphVWNZLUxuODVEQ3EyUHZiZ29KLWF5V3dPTzZ2Z1JyYkxOS1h1YUo3dzJlWThvYkNXQ096aF9XRkxsYUJoRUtxOGF5cUJxdFV0MUNFZ1pNNTFLMF9LaXNQWnc4TURSdi1ZcDBxQ3pnZ253b3N6UHNOd005Rm9uTUxPdFNKYzdDdklCZ21GWjRvc24zeEJpVkJMTDAySllCLTB3bnRoeHNfZw?oc=5",
-     "source": "CXO Digitalpulse",
-     "published": "2026-12-18T06:45:10+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUjQyRGRXVmNyQ2ZmZGpnLXN6aTQ3M3diXy1BaUFZSWk3bGFDSWp4ZFVtVDhNTzlnRHcxTXhoaERxcUl5WWRaWm5ibnpWa2dTa0t3SXhrYmhYR05IT0FfODc2V2xLaUFqcE5KbXV4ellJMXo4Qzl5TExwOXdqWERCRi1RSlo1MFVSSjMxQnoyX1Qzc3pzSzJVMEo3UmE0UFhmVTNnNW9Nb1Z3UFdkclNWRlNhS0pKamVCTV94S0s4OHNLWFk5UE5PN0FR?oc=5",
+     "source": "AFR",
+     "published": "2026-12-18T05:45:00+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
+     "tags": [],
      "also": []
     },
     {
@@ -933,71 +994,26 @@
       "APAC"
      ],
      "also": []
-    },
-    {
-     "title": "South Korea plans tougher penalties for hacking, steps up cybersecurity",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96LTkxT2h4X0JRejl5Vk1NRTViQS03RVhvbVRGWE5lR2NhSTlWcEU2bnhicEliMmZEQl9OTGlpNXJ4eDlZM3VVeWpJRGJMSmMzX0s1NFdjSnZoUlZGNHlxY2tTS25yVHdYbWJpamVDMVVJSjd4VThXRDdB?oc=5",
-     "source": "Telangana Today",
-     "published": "2026-12-18T03:56:33+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "S. Korea plans new measures to neutralise hackers, raise fines for cyberattacks",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ0Z1ckk1VDZjY0NXbUowVTByMjRKam13alRLS05kT3k0Ymw0WUNJRngyYllWdmVZQ3lDazllNWR1UzVad1h0WFptTXFFbGpLVy03b3BFNnhNOWFFMEtqbVVqREVrTHhoZ2U2VURaWUlBU2xmQkZMQm9HbTYxSmduaEVITHc4ODNtUUpBemZIUGlPcGRqRXV6bHBrU3dDRUdnWGpKOWhRNDhLUS1kVGZaRS02TzVsRTNGWFdnQWc5LURXNjZQ?oc=5",
-     "source": "The Hawk",
-     "published": "2026-12-18T03:39:22+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": [
-      "Yonhap News Agency"
-     ]
-    },
-    {
-     "title": "Urgent warning: 11,627 Vietnamese servers have not patched the NemesIIS mega-vulnerability.",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObU5FdHgxNlhLTG5ITmU1dGVXXzJnLVlJYVhPdTJmU3J6bU8xanY2SEFuT2FhUXF2VTdScTB2NzNObjFxbXo4cUVaV00yVkdsc0c3Nm53RUVBUFdGZ0lJMWxNZ1lscVZSY0VBZnVMWTV0VmQ3NmRiTXJQN3pxeXRNdmp2MzRlNnB2UTZUelBPckZBcmVvdnVyOA?oc=5",
-     "source": "Vietnam.vn",
-     "published": "2026-12-18T02:46:29+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Data breach at Singapore's Robinsons loyalty vendor Yotpo hits customer details, no payment data affected",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSllybS1MbW95M0t2NTkxZGdPemRxZ20tNjFIZTBvdFAwaWFFRzY3dzNUUi1vS0otMGdERkFHUUpiYUpSODV5N3FYekpfNnZCTUVqREUzWDlVbFhkd25aeklTclhsdUZUQzhPb1hZMWducGluMzFqVDhLZlZEcFB4SHAzcm5lbGYwUDhQekhza2JBVWJnRXhLYUlMa2JzdUM1bnhXVG1OMFdvRGh5VzBaSkYxbW1BMGh5ZUlGY2h5OFN1WWdDek5KV0VsUGpENDdkSlc5U0I2WmJBcWFaWTVqdDNYMUw4X2J4XzJpQzg3Q0tsV3N5cFBSRm84WXFmZw?oc=5",
-     "source": "The Star",
-     "published": "2026-12-18T02:04:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
     }
    ]
   },
   {
    "name": "Threat Research",
    "stories": [
+    {
+     "title": "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
+     "subtitle": "",
+     "link": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
+     "source": "Unit 42",
+     "published": "2026-12-18T15:00:21+00:00",
+     "date_only": false,
+     "summary": "Explore how Com-affiliated attackers hijack enterprise identities for cloud lateral movement and extortion, and learn how defenders detect them. The post The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral…",
+     "extra": "",
+     "tags": [
+      "Ransomware"
+     ],
+     "also": []
+    },
     {
      "title": "Pour one out for our incident response friends",
      "subtitle": "",
