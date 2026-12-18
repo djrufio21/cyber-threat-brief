@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T02:30:06+00:00",
+ "generated": "2026-12-18T09:51:13+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -435,6 +435,142 @@
    "name": "Breaking Threats",
    "stories": [
     {
+     "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+     "source": "BleepingComputer",
+     "published": "2026-12-18T09:16:32+00:00",
+     "date_only": false,
+     "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+     "subtitle": "",
+     "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+     "source": "SecurityWeek",
+     "published": "2026-12-18T09:12:30+00:00",
+     "date_only": false,
+     "summary": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first on SecurityWeek .",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+     "subtitle": "",
+     "link": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+     "source": "SecurityWeek",
+     "published": "2026-12-18T09:06:31+00:00",
+     "date_only": false,
+     "summary": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared first on SecurityWeek…",
+     "extra": "",
+     "tags": [
+      "Exploited"
+     ],
+     "also": [
+      "The Hacker News"
+     ]
+    },
+    {
+     "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+     "source": "The Hacker News",
+     "published": "2026-12-18T08:56:08+00:00",
+     "date_only": false,
+     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog…",
+     "extra": "",
+     "tags": [
+      "Exploited"
+     ],
+     "also": []
+    },
+    {
+     "title": "1Password links November security breach to fake job interview",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+     "source": "BleepingComputer",
+     "published": "2026-12-18T08:13:51+00:00",
+     "date_only": false,
+     "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": [
+      "The Hacker News"
+     ]
+    },
+    {
+     "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+     "source": "The Hacker News",
+     "published": "2026-12-18T06:00:54+00:00",
+     "date_only": false,
+     "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+     "source": "The Hacker News",
+     "published": "2026-12-18T05:21:43+00:00",
+     "date_only": false,
+     "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3)…",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": []
+    },
+    {
+     "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+     "source": "The Hacker News",
+     "published": "2026-12-18T05:18:19+00:00",
+     "date_only": false,
+     "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the…",
+     "extra": "",
+     "tags": [
+      "Exploited"
+     ],
+     "also": []
+    },
+    {
+     "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
+     "subtitle": "",
+     "link": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
+     "source": "The Record",
+     "published": "2026-12-18T00:00:00+00:00",
+     "date_only": false,
+     "summary": "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research from blockchain analysis firm Chainalysis.",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
+     "subtitle": "",
+     "link": "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
+     "source": "The Record",
+     "published": "2026-12-18T00:00:00+00:00",
+     "date_only": false,
+     "summary": "A Russian national was sentenced to 100 months in prison after pleading guilty to charges related to multiple cyberattacks he launched on U.S. and European energy infrastructure and hotels.",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
      "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
      "subtitle": "",
      "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
@@ -490,6 +626,18 @@
      "also": []
     },
     {
+     "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
+     "subtitle": "",
+     "link": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
+     "source": "The Record",
+     "published": "2026-12-17T19:33:00+00:00",
+     "date_only": false,
+     "summary": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than government surveillance.",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
      "title": "Redis suffers security breach exposing customer database backups",
      "subtitle": "",
      "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
@@ -525,6 +673,18 @@
      "published": "2026-12-17T18:35:51+00:00",
      "date_only": false,
      "summary": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek .",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
+     "subtitle": "",
+     "link": "https://therecord.media/canada-alberta-cyberattack-data",
+     "source": "The Record",
+     "published": "2026-12-17T17:45:00+00:00",
+     "date_only": false,
+     "summary": "More than five million residents of Canada’s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed personal information.",
      "extra": "",
      "tags": [],
      "also": []
@@ -584,6 +744,18 @@
      "also": []
     },
     {
+     "title": "House votes to extend powerful surveillance law, but faces obstacles in Senate",
+     "subtitle": "",
+     "link": "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate",
+     "source": "The Record",
+     "published": "2026-12-17T14:59:00+00:00",
+     "date_only": false,
+     "summary": "The six-month reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) cleared the chamber in a 333-88 vote, teeing up a major test for the Democrat-controlled Congress next year.",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
      "subtitle": "",
      "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
@@ -594,179 +766,218 @@
      "extra": "",
      "tags": [],
      "also": []
-    },
-    {
-     "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-     "source": "The Hacker News",
-     "published": "2026-12-17T14:49:19+00:00",
-     "date_only": false,
-     "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without…",
-     "extra": "",
-     "tags": [
-      "Supply chain",
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "Redis Development Systems Hacked, Customer Data Exposed",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
-     "source": "SecurityWeek",
-     "published": "2026-12-17T14:41:17+00:00",
-     "date_only": false,
-     "summary": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
-     "source": "BleepingComputer",
-     "published": "2026-12-17T14:27:54+00:00",
-     "date_only": false,
-     "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-     "source": "The Hacker News",
-     "published": "2026-12-17T14:24:20+00:00",
-     "date_only": false,
-     "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked…",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-     "source": "The Hacker News",
-     "published": "2026-12-17T13:51:19+00:00",
-     "date_only": false,
-     "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "TikTok fined $2 bilion in Europe over addictive design",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-     "source": "BleepingComputer",
-     "published": "2026-12-17T13:24:48+00:00",
-     "date_only": false,
-     "summary": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-     "source": "The Hacker News",
-     "published": "2026-12-17T12:57:41+00:00",
-     "date_only": false,
-     "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-     "source": "The Hacker News",
-     "published": "2026-12-17T12:40:00+00:00",
-     "date_only": false,
-     "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and…",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
-     "source": "SecurityWeek",
-     "published": "2026-12-17T12:34:51+00:00",
-     "date_only": false,
-     "summary": "Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases. The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": []
-    },
-    {
-     "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-     "source": "BleepingComputer",
-     "published": "2026-12-17T12:21:42+00:00",
-     "date_only": false,
-     "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
-     "source": "SecurityWeek",
-     "published": "2026-12-17T11:53:15+00:00",
-     "date_only": false,
-     "summary": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeared first on…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-     "source": "BleepingComputer",
-     "published": "2026-12-17T11:19:46+00:00",
-     "date_only": false,
-     "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
-     "source": "SecurityWeek",
-     "published": "2026-12-17T10:54:33+00:00",
-     "date_only": false,
-     "summary": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": []
     }
    ]
   },
   {
    "name": "APAC Watch",
    "stories": [
+    {
+     "title": "South Korea Plans 20-Year Jail Terms for Hackers as Data Breaches Surge",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa0FUbEpzeVhqN2pNT3dLOWo2VjFMTEl1TFFfZTJtX01oRDd3c3pBMjNQVWlkcXFJV242Q3JqTGdTV3UtSzRFa3BCbnZVcld0MVFBV3pmOGNJcVpYLS1NSEhidkVHQ29IRTNySjg3bmpPb19KZ2lONkVIZmJTeDA4TVlMMlpjbzZrLWxhQ0dMQTY5bi1EbVdDcw?oc=5",
+     "source": "International Business Times, Singapore Edition",
+     "published": "2026-12-18T09:49:32+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": [
+      "朝日新聞"
+     ]
+    },
+    {
+     "title": "Hackers took 69 projects from South Korea's AI Government Lab code site",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWnMtVkhBVTNDUm03Tm8zdDR6TFRmQVRONkc2VzJwVWJ6Njl3ZXlFX2haV3oybTFlN2ZqMmxENEFNWkVHQ0xlVU5RYzRDR1NVdUp3WVY4WHZibER0bV8yYTBNMTRhVEtnZDZrYXprNmFOUUt4WkRCWWlyZ2VNU25WYTc3RDdQbHhWcFZVLUlxdkhCVkF0dlE?oc=5",
+     "source": "MLQ.ai",
+     "published": "2026-12-18T09:33:45+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "AI",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Don’t leave Christmas dinner to the last minute, supermarket chain Coles warns shoppers in Australia amid Woolworths cyberattack",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxON2p0UFU1Vl9PZW0zbV91Nl9aRGptSnE0dTlZSkQ0NXJZX0prUjQ1OTlOWFRvTlhzalRUREdtakZCcWRpb0VlcGJ5dEZJZVBMZk1NdlRmTzNlVkNHZjFmYXhXMms4RlViREFHTm0xZ2ZtZDVwRENrSV9lUWQxcWdpa3ZzcmtacEZvYzFQYW9GTUVCaVJCLVZOQ0FYTGZZSndxUGF5cFZZNmJsRUFnZ0VzSWppOUgwNVZVelAzaURLdFRBazhPVXJXblVxc3c4bGFEVjd6cVdfblJMOW5zWm41eDVDcHBpV2tDMlZqUFVMNDBNd3QzT1p6ZkY4RVpwMEJMUFZJdG1PejlMb3c4TFHSAZMCQVVfeXFMT29MSHJhMm1nRTRjSzJuQVQ5WUtaYlNndDlWRUpsZHh6cWpCc2NSYVJ2bE42R3Rna2ZrdTlJVGttSkVpMU40NFR0SllHOEFfTFMtaUNMN1lWQVByYVhQN01HbmNlS0UwQk1qeVdZY2Z1b1Q2SmJxcjlwaFlTdDFHY1ZKUmFtXzF5M3JvRDJzMlZnXzBoc1czek5od0xnTDFMaWxWVEpWT3dSc0ljNU1oZ2dXeUp1UHN3Y1JSUUV2THJCY3JaSmNnZV9mUkJKaDJqeUNmUjNZd0Nob2xCem5SR1hESk90Mk04MlQ0ZHRpdXFHNXR0aF9qTmN6SEpjUHdzYnlTcEtQZWhsdy1TLWRyV1BFY28?oc=5",
+     "source": "Malay Mail",
+     "published": "2026-12-18T08:42:41+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": [
+      "DW.com",
+      "Modern Ghana"
+     ]
+    },
+    {
+     "title": "Data of 38,000 Drinkies.sg customers potentially exposed in cyberattack, Singapore News",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1iYTA5UHppZXJfV0QyV0YzeERlWElPdFdnai00ZzFBM3VQTTl5T0N0dTZuc1pUODFxRkplQU5Bb0U1bjZpOFplcTFKa3lxdDljZHVzU2p2X2MzMkFBWVhNQ1Fhck4xVWFqcFVjbTdXV2Y1c0M1WTlIX1Y4SXk?oc=5",
+     "source": "AsiaOne",
+     "published": "2026-12-18T08:36:45+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Hackers target 11,600-plus vulnerable servers in Vietnam to plant malware, steal data",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5JU2Z1aGozQ2sxaF9aa1NpbWtpODBnUjVPUUY0TmNwWGd2QXlvaUw3MUxlN2VJeFI3cXAzWWtaWjkxVTZCQnV1RDROZkpGLTlaU1ctcVJpb2VUaWs2cUZkQVIzOA?oc=5",
+     "source": "jiji press",
+     "published": "2026-12-18T08:27:37+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": [
+      "Vietnam.vn"
+     ]
+    },
+    {
+     "title": "Coles hack was probably AI-assisted, investigators say in Australian first",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ1k2eVBNQmlxTzRHTDdVSTRTMGplNkxLZklnNzFtZHhWMlh4YXJqU3ZiUzFId2FEX0xrV0gzVVk5VkdseTFBTExlMkRBaXlRVDNqcmtIWWNINW9fSVlESmFJZkdOcXZBQzBLSXM0QXRjU2VzcWRxYWFMX0pLWmpETzFCWlA0UzYyMU9yR0g3NzdsVmNfSGFfeGh6Z1UzZ1lEYW51SERWdmx3em9RTnc?oc=5",
+     "source": "Daily Voice Of Asia",
+     "published": "2026-12-18T08:21:42+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": []
+    },
+    {
+     "title": "Drinkies.sg Data Breach Exposes Potential Personal Information of 38,000 Customers, Raising Fresh Concerns Over Singapore’s Cybersecurity Resilience.",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPcVVvLWlaX2lnVFlpVWczdFpudlFnd1h6dkNsVlB1d1ZJVmRJREdmbnFDQlRsNWVXSzRNU0lJRm1saVdRa1p3RUhZRkxGUkxwRUgycnFqRzR0QUFYbkdSX0dSZFlkSExkMGphVWNZLUxuODVEQ3EyUHZiZ29KLWF5V3dPTzZ2Z1JyYkxOS1h1YUo3dzJlWThvYkNXQ096aF9XRkxsYUJoRUtxOGF5cUJxdFV0MUNFZ1pNNTFLMF9LaXNQWnc4TURSdi1ZcDBxQ3pnZ253b3N6UHNOd005Rm9uTUxPdFNKYzdDdklCZ21GWjRvc24zeEJpVkJMTDAySllCLTB3bnRoeHNfZw?oc=5",
+     "source": "CXO Digitalpulse",
+     "published": "2026-12-18T06:45:10+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Japan's Internal Affairs Ministry Moves to Detect Cyberattack Command Servers, Weighs Legislation That Would Touch Secrecy of Communications",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tc2tJSXNZRDNaNnhiQm0wS3U4SEdGZzhiUllhWDNIWGl1MUlnMXI0RlNwVU1jWEE1UXBQSjdVcnFrQkgtMEVPRjhWbkZLMC1BUzd1amJWaXJOOGgwZkZ0eGtpc2h2eUZvaUZPRHFkQ3REcUZjaGc?oc=5",
+     "source": "BigGo Finance",
+     "published": "2026-12-18T05:25:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Inside South Korea's plans to punish hackers double",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTTlFVnk0M0M0N05ERC10bURBN1FNaW9pR3pmNm5Vb2w4N3I2emd3S1FHNFlmekpBVTJkbVVoTDlfMFBIaVlvYW9tSGxtajRCOERyUTgxSm9iVnozRzF2bktSYVJ3X2gzY1FmbS12eExwSHVpSTZnSjdsWi03ejd4dUVZX3VRTmkxOGRrdTh3ZW9aQWxnWFdZ0gGTAUFVX3lxTE9mSHJVUlNUS3J0V2N4alZCeF9xVUR5SmFrVVJ4U2RzWmFEQ1JiQzVrSmM2Z2paUFpQMjV2T1Y4QzdDbjZUejh0MWRXTGthVW0wUW4wSE4ta3NhUHZjNnpOaGNBejU5YTY0bU56S2JmdWJ4d2xNUEVzRmd5Z25DQzQ0eVpaWkVLcC1zZV9rbmdrMG52dw?oc=5",
+     "source": "The News International",
+     "published": "2026-12-18T05:04:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Government urges Australians to avoid Christmas panic buying amid cyberattack concerns",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVUlYX2dTUjJuT2NHa09NSExWM1FtdHM0a2NvUDZoclpuT2JkdkR6UkZOXzJUeU9jMW9MeGV1R2RxMHM3WkZqNEdYemZNdDVKUVlEckg5Qlpsb2NQNllzVndKbnRTLU9rTU5SNTU5cnVmMThKVERiZ09Ic1Q3U2hNX0NlRFNSNDJWNXpMYVh3LWczOGVWQnZWNDZ5Nko4Ylhpaldodl81V05YRjJlT1c2UDNabjZ4cDQwTG1DUFhwSGFXNnhWcHhEcw?oc=5",
+     "source": "Neos Kosmos",
+     "published": "2026-12-18T05:01:07+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "What is Yotpo? The company in midst of cyberattack linked to some of Australia’s biggest brands",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZzk1cHVMSTJmTDcxODF5VmVNRzhaM3VyV29Sc2JJbXhMaUtyekZjVXJJWUxmdGpkVWFxaC1tclRLSlNOcjBkZXBoOUlXaXQ3TVd6U3lnMEVXRnB2c0FOS2lYd0RXdW1scV9LV3RaUkZ5ZV91UHJHOHVPRk1BMWpwcldaRzJ0c0ZVZmJJai1xbzlVZmFXVlRjUFF2d0NLQTRxeGo1YUQtTXlGRU9hUEZrNWJ4TTlwRUI2UW9kZDRFN2pPVFZxSlBNekRTcUdiTkVUc1JKR2F1QzRWVzFyaU80T1Q0bTdUa3FR?oc=5",
+     "source": "Nine.com.au",
+     "published": "2026-12-18T04:21:03+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "South Korea plans tougher penalties for hacking, steps up cybersecurity",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96LTkxT2h4X0JRejl5Vk1NRTViQS03RVhvbVRGWE5lR2NhSTlWcEU2bnhicEliMmZEQl9OTGlpNXJ4eDlZM3VVeWpJRGJMSmMzX0s1NFdjSnZoUlZGNHlxY2tTS25yVHdYbWJpamVDMVVJSjd4VThXRDdB?oc=5",
+     "source": "Telangana Today",
+     "published": "2026-12-18T03:56:33+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "S. Korea plans new measures to neutralise hackers, raise fines for cyberattacks",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ0Z1ckk1VDZjY0NXbUowVTByMjRKam13alRLS05kT3k0Ymw0WUNJRngyYllWdmVZQ3lDazllNWR1UzVad1h0WFptTXFFbGpLVy03b3BFNnhNOWFFMEtqbVVqREVrTHhoZ2U2VURaWUlBU2xmQkZMQm9HbTYxSmduaEVITHc4ODNtUUpBemZIUGlPcGRqRXV6bHBrU3dDRUdnWGpKOWhRNDhLUS1kVGZaRS02TzVsRTNGWFdnQWc5LURXNjZQ?oc=5",
+     "source": "The Hawk",
+     "published": "2026-12-18T03:39:22+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": [
+      "Yonhap News Agency"
+     ]
+    },
+    {
+     "title": "Urgent warning: 11,627 Vietnamese servers have not patched the NemesIIS mega-vulnerability.",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObU5FdHgxNlhLTG5ITmU1dGVXXzJnLVlJYVhPdTJmU3J6bU8xanY2SEFuT2FhUXF2VTdScTB2NzNObjFxbXo4cUVaV00yVkdsc0c3Nm53RUVBUFdGZ0lJMWxNZ1lscVZSY0VBZnVMWTV0VmQ3NmRiTXJQN3pxeXRNdmp2MzRlNnB2UTZUelBPckZBcmVvdnVyOA?oc=5",
+     "source": "Vietnam.vn",
+     "published": "2026-12-18T02:46:29+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
     {
      "title": "Data breach at Singapore's Robinsons loyalty vendor Yotpo hits customer details, no payment data affected",
      "subtitle": "",
@@ -778,210 +989,6 @@
      "extra": "",
      "tags": [
       "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Australia cyberattacks: Bonds data breach and AI threats",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNU3NTRHU1SlE2SjJEMnNSMFBMX3UyNmpXaWwtb0hjc0wxRVVoTmV5MEd5a2ktQWxfWlJzbUgyLXJOOVhMZV91R0c1dTVyaHBqQjcwX0ZiT183bHdGVl9Mc18tMHRGY2c0QnRQSkt0eXV6MXUxMGctdWJQODBJdFdfSGQ0bHVzRDg1QXBtSWdqbXBEMGR3Nk5yNjl6LWxLd2xQdjJlMGxYWERSNTBMd0tuNTlMVHZybGlMR2dUSGd3?oc=5",
-     "source": "KarloBag.eu",
-     "published": "2026-12-17T22:45:31+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "AI",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Coles cyberattack: AI suspected in Australia",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYV9WY01pZzJPQjVsUGRGM05BYTNLR0dYUmo2UHhmREJLeTZjOVhyQnNZS2hkMklENnZtMXdFOURCeGNCVzZrNTN1NEdTa3BFUUw4UnBUbjFuNmU1TWJKcjMwWEpuOUdZdmh5ZVh1RDRmbWd6OVA5TVVLd3Jma2dxd0NyUHB6U2x6cWlSTWxyNGw1SEhxS0hXdzUwUldaV3NlWFFOMkRCWThLbXlEOEl2VVFSckdieVduTWpBaXBR?oc=5",
-     "source": "KarloBag.eu",
-     "published": "2026-12-17T22:17:22+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "AI",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Virgin Australia says customers not affected by recent data breach",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTFNXdnJUdTdpb01obkt1Z3dmYk12aER5UWt3bmJBa3l4UW83VVROTEtMR0N5Q2lDaE5uUjBSdlBsdkZtbGEya0hBN09YZDRpVnhBc3NVR19WSnl1cEFkV2Z6SzQtYUNwb2xodC1oQW5sem9EaTEzZTZ6WjZGdzZYTWtJbWJQLUx5R09ybDFybEJ5dXZPY1hWcG9Ia0YzZC1hQm8tNWFUWUhoRkhVOEE?oc=5",
-     "source": "HR Leader",
-     "published": "2026-12-17T20:01:30+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Behind Australia's cyber attacks, a hidden battle is playing out",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR1RERGUtUHB6MDN2eUNmYUEzU29Db1gxYklva0doeklETDFpVlhaeERGVF9tN3lQSEt5V0ZqMmVfb0hNOGkwbnVScVpyOVZFOVV2VEM3d3NhUTEzdzFINUxkVW91YnZRaFcyREY0TUhDcjA0cllUdDFMWjZHcUFKVTU3aW9HNzZKWDlYXzBYdkx5TUFyUHByU21ZUjBVVkVXenY1c29n?oc=5",
-     "source": "SBS",
-     "published": "2026-12-17T18:46:28+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Australia's first known AI-assisted hack hit Coles harder than reported",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLV91SEs1emk2eDZaWmxZX3dGclhmSnIxUFhTODBmdkd4T0d4RUdGenBvcnloV1pIY0ZjSkRyMnphUk9OMjJISUdfY1hQRlo5N3lzdURrNk0wWnJHSTRKM1NIYlhuVUFUMFRtWVFOaXRPMzJlTnpiOWRKdGVwVnlWcXhzeXBmLWtXQ3g0M3NGMG1ReW5wY2prR2pMS1FSTjN3dlk4aHJn?oc=5",
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-     "published": "2026-12-17T18:00:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "AI",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Over 11,600 servers in Vietnam have not yet patched the NemesIIS security vulnerability.",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSXE0NmEzNk04MXJUQ2xOV3NubzNRd0tzYzJiLUNiSHRlRUhoeWhzNXZscFdNTmdWa0thTUJieDkxMmN5Qk9HYkw0bW5GNWxsaVlHaU9Td2MtSHc4QXNtVTN2RXIycFRUc0g5ejYyNE5Wd09aLXFvdHA1RUx2SVhBRGoxZjRjVFlEdUdudk5pcE5RYkpP?oc=5",
-     "source": "Vietnam.vn",
-     "published": "2026-12-17T15:41:58+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Absolute Security Expands India Team to Meet Demand for AI-Enhanced Cyber Resilience Solutions",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVTJXNVJPMVE5VnRCSFpWZWV0dnJud0M1YktjOHNpenRSdngtVlpFXzZTbFNfbTljcHlndW80eUt5ODBzdDBfRE9ERGRxcmx3dGd3WXp4Mk5CcGI0MFVsemhRQWE1STl6b2V4c1VsZ090b1puTzVlNS01a29yQmFJdTFOaFFPdDFyNU1vODhQNnlqZGFzZFNjeEtoMHVnNDBOMHkwdEZiQzFxUDlNaEs1djJaV2EweDBUaktsakFqb2xIcnpDV3ppVjJ6eEdleHdLSDZiN3cwSGI3MG5IZ3c?oc=5",
-     "source": "Technuter",
-     "published": "2026-12-17T14:52:29+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "AI",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Hackers targeted over 11,600 unpatched servers in Vietnam to install malware and steal data.",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMjFBR1p2d0dSdE9jUDNETTJVc3VydlIwekVXYkEyckxrOVpHWlBya3NtX09ENmNScUlfS2FhWEpEMzRsSkIyeDlweWtuRW1ra25iWjhYXzZ1cDJzeU9NcEZiYTl6cEJRckdpWXE3WHZSLTBNdkFlWVE0cFBweHA2aUFGdGlmTkFtdDl0WW9MZFN5N2p5RUs4em5VbnJEZEpJYkJ3SWFHajJNMlhlWnJxZTc5cjVEUVVN?oc=5",
-     "source": "Vietnam.vn",
-     "published": "2026-12-17T13:14:55+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Australia tells shoppers to avoid panic buying after cyberattack | Daily Sabah",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVGU2M0pIQWRKdXZGUWYyd2xyYjVPX2lmS2tOc1NYQkk4cDhySDVpWV9FMFhHbHNhRDRwaFNMejVfc09kY3dkektQV3o0d0Zwb0xiMDVRSEFqUlk3QW9lQnppVGxYUzNPM0oyM1hKeENEd2FTZUI3WmZPeXQwY3lYWl9KWk1OWDJJMGJBLV9VdkJ6VFNpUUdJcmtXNWZ3R0FYcjUxaU50Tmx3cThi0gGyAUFVX3lxTE9nUUNRUy1RbmZlTld1WkpiT2xKazU1a1o1cDE5V2NIQXpJSFdIcE5tSDlORm8wdklOeWlpcDIxbHZJUXBaVHRYZHBzRHA5SXNFd1V3WXRjWkVvbTBEeFItdy00YXVoUEx5QnJQSUg4aTRSS0RlSDdKZnBWVlU1TnFYRkwtX3lUaEtUSGFGN2tQWFNSaHZnN1BuNVdSRGNhTENUeXh4THlyNjZURHd4TWl5alE?oc=5",
-     "source": "Daily Sabah",
-     "published": "2026-12-17T12:15:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Australia Rejects New Zealand's Cyberattack Stockpiling Advice as Attacks Spread",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaFRtN1J5eVNIVFpEaUNFdVFFNHpvMTBhRjlEVFVRWkFuaWhrMXZjN1c5T1ZSbmxjaUFCb21aeWVzZ1RESjhYYksyQ0xTRjlmNm9rOXhta0RxZUd2eGhRcW43XzJaVHpVYTYwMEM1MFJfbWo0UzZVM19sYnBRajRZS2pxQWNlS0dWTmlNRG5qQTZYWDZhT3BtZnAwd2ZXemY2eTB3cEZid08?oc=5",
-     "source": "International Business Times, Singapore Edition",
-     "published": "2026-12-17T10:16:01+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Cybersecurity In 2026: Data Breaches, Ransomware Put India Inc’s Cyber Defences to Test",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd2dtWF9aZWlFc1ZhUWd0d3NyaFpkMENXV0pHeFp5UXlIdV9UQnI2bmJ4UUJFY3lxZUJ6YWhwWllKNVRKNTJ4dFdNMUw5eUk3UGNBTEdZTV95ZGh5c0VpQVI1N1B1amV3Y3NIcldjUktYQ1hyVW5sbDJJQWQtUUZRQ09qVHpLdjVYaEpoQlZnbEFUN0JqeTBJRVlDUlBEUWlaVzYtSERyck5wNHoxWllndmxZRkpQZWtlMWhYZ3dJVFlIRE5xXy12SUt3QXJoMFRwQUc0Q2pab0NmUQ?oc=5",
-     "source": "TradingView",
-     "published": "2026-12-17T09:26:07+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Ransomware",
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Watch Why Australia Is an Attractive Target for Hackers",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNREZyUVRKTE9CTWs3bWJrcGJjRTc1RnQ3U2piU3lELXoybEVnZWhTc0VmbjduTlVzMkpJeDRQRWYzZ2c5NGtOOTNUMFYteFBSNHBfTWpRV2pNUDdDc25tTGJyajl2ZXFwQV9hYUp6REhyR0ZYZVlEUE1oTWJqYmlOcGdKUWZwQ3B6VkM5bmlSbFFsLWZQT1dWRFVzUWJzSjJQUEpJbjY3NA?oc=5",
-     "source": "Bloomberg.com",
-     "published": "2026-12-17T09:19:46+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Australia's Opposition Plans To Summon Woolworths Executives Over Cyberattack",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbXh5VW9Oa3g0YU4ycVJLY0phYjBobXNOczJqV0hOQWdoN28tblZYRk53SWo1NlhfcUNGbnQ4Szk3YXZtRVdaUWtoNDdRQUF1RlB6Q1F3RjBFVjdLU29FRWxPOFg0U1VrNXdKQ08zM0RTUktxQ3ZUeWppSzloNEZpckRXMy1aUThEcUtiMHZTUEFEQVdVc3RlNTJXdDBjQUUzZ0RLU2J1bzJIQ3NrM1ZpT29ZS3VBRl93cjEySGJObw?oc=5",
-     "source": "ESM Magazine",
-     "published": "2026-12-17T08:31:08+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Australia hit by wave of cyberattacks affecting over 60 companies and agencies",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1eU9LWVdka09nT3dNQUJuRE1jVmtUOUxKMkNfMTNfSE1jVDNQODFweGdqRlRKSlIzS0RSc3NGb2U3LTNCdVRoYzRVVTZKTEMtREdoakM4d2tQZzBNdGJ4QWw2cWdtUzI1ZHpkMFJja0d6MVJ6aXc?oc=5",
-     "source": "UkrMedia News",
-     "published": "2026-12-17T08:18:34+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
       "APAC"
      ],
      "also": []
@@ -1135,6 +1142,54 @@
    "name": "Government Advisories",
    "stories": [
     {
+     "title": "Google Chrome Multiple Vulnerabilities",
+     "subtitle": "",
+     "link": "https://www.hkcert.org/security-bulletin/google-chrome-multiple-vulnerabilities_20261218",
+     "source": "HKCERT",
+     "published": "2026-12-18T01:00:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Node.js Remote Code Execution Vulnerability",
+     "subtitle": "",
+     "link": "https://www.hkcert.org/security-bulletin/node-js-remote-code-execution-vulnerability_20261218",
+     "source": "HKCERT",
+     "published": "2026-12-18T01:00:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "PHP Multiple Vulnerabilities",
+     "subtitle": "",
+     "link": "https://www.hkcert.org/security-bulletin/php-multiple-vulnerabilities_20261218",
+     "source": "HKCERT",
+     "published": "2026-12-18T01:00:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "VMWare Products Multiple Vulnerabilities",
+     "subtitle": "",
+     "link": "https://www.hkcert.org/security-bulletin/vmware-products-multiple-vulnerabilities_20261218",
+     "source": "HKCERT",
+     "published": "2026-12-18T01:00:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
      "title": "Inductive Automation Ignition",
      "subtitle": "",
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
@@ -1270,54 +1325,6 @@
      "published": "2026-12-17T12:00:00+00:00",
      "date_only": false,
      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "LPD-MAX LPD-503",
-     "subtitle": "",
-     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
-     "source": "CISA",
-     "published": "2026-12-17T12:00:00+00:00",
-     "date_only": false,
-     "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Cisco Products Multiple Vulnerabilities",
-     "subtitle": "",
-     "link": "https://www.hkcert.org/security-bulletin/cisco-products-multiple-vulnerabilities_20261217",
-     "source": "HKCERT",
-     "published": "2026-12-17T03:00:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "F5 BIG-IP Remote Code Execution Vulnerability",
-     "subtitle": "",
-     "link": "https://www.hkcert.org/security-bulletin/f5-big-ip-remote-code-execution-vulnerability_20261217",
-     "source": "HKCERT",
-     "published": "2026-12-17T03:00:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "ONLYOFFICE Workspace Remote Code Execution Vulnerability",
-     "subtitle": "",
-     "link": "https://www.hkcert.org/security-bulletin/onlyoffice-workspace-remote-code-execution-vulnerability_20261217",
-     "source": "HKCERT",
-     "published": "2026-12-17T03:00:00+00:00",
-     "date_only": false,
-     "summary": "",
      "extra": "",
      "tags": [],
      "also": []
