@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T00:47:18+00:00",
+ "generated": "2026-12-19T06:29:56+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -629,8 +629,7 @@
       "Breach"
      ],
      "also": [
-      "BleepingComputer",
-      "The Hacker News"
+      "BleepingComputer"
      ]
     },
     {
@@ -773,51 +772,11 @@
    "name": "APAC Watch",
    "stories": [
     {
-     "title": "Australian supermarkets ration Christmas as cyber fallout spreads",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMEN4X0VpRGx0N05tUVBKUXVVXzI0SURBZWdhUUJrZ2hTUFVHTTVMaEVZY0R0QUZhaVlHUEdUeGV6YXlWcEw0aUJZS3ZnanZOdXZHQTV5S2xhSkw0Z0xKczk1Mi1jU1NPbmtpa3BOcWN1WUZFSmdTUzgtWHd1TEZCalg2YkFvSGhyaVIzQ0ExRFNtTFRnRFRUMDB0VWZWUW9p?oc=5",
-     "source": "Daily Voice Of Asia",
-     "published": "2026-12-19T00:43:42+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Yotpo hack: Kmart latest Australian retailer exposed in global cyberattack",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR0ZPdXJYb1dPWkQweXBYZlhPWnBfQTlfamY4ZmttLVZrb2MtLVRNVmdsbllaVEk1TVJhOHJHVUNTX1BMSXFCVG9wMXdNYlBjZFF2NXRVREk1b3hzWkFqRm5vanlRMFNJT1BteWxYRzBaZFlIS0FRd1JLVjVwNEJqNFBQdE8xR2NVcHk2U01FR1JMWTFXNm53MUp3bElvZUlENlVaSXd1cm1LMTFSTHNtTlR2clV1Ump1SmN3cmhnSG3SAcYBQVVfeXFMTV9mVHBwSGpFZDR1dVVkcFN4YXdURktLeENBNmJZUVAxVkRQTmpHZ0NSUHg1RWdhd3VqRTI0eGhqME5aa1JXNEhwN0pNN3hCZ0pJRFlLLVZDNzN5S3ZNcTlYV2pCUDhMTnpqVldNUEZzUGhJNGloYVVvYjhmUU9aSmZnVWkyTDE3ZTM5VXI2YXMtUDB0NmNuQVBZYTg2U0pIZnZ5bTQ1a0VUajNCdFhCcWQ1Y3l4MTdSTDg5b3lmN2F3cjU0cU53?oc=5",
-     "source": "7NEWS",
-     "published": "2026-12-18T21:29:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Christmas chaos in Australia as cyberattack hits supermarket giant",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR1FJRG1waXlvb1dYSWlHRGtrUkZpa01FdV83UHRfWkphS0lUWmVibkZTeEY2dWVSNGdqZTdyd05RdVNVMmpCczBZLUhuWi1CeXpsNXBwY1BrSk1zSHdUMFdxZjg3NnhHbTNqMjZyQkgtbm9OOGVEdEJQUHk1aVdnU2RRLUF3c0tzZ18yQUxORVQ1eHRZcEVFdGFYRVpXMTdfODU2NlNB?oc=5",
-     "source": "DW.com",
-     "published": "2026-12-18T20:44:46+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": [
-      "Malay Mail"
-     ]
-    },
-    {
      "title": "South Korea doubles jail terms for hackers as cyberattacks surge",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeHNEcUpYMmx0U3g4Mnc1NmJrMUhIZjlpQS1sMmdIOXBYb2xkcVA5N3FGQnNBNERYdkhwZEV5TXVHQXFqTDF4MGZwMXRpWlVDZ0VMSTdpR3g0a0NDb1JnV01ZY2R0Wk9IN0J2NVRMQXFpRG15aXZIdlBvSnFVRW42cWFqQWFfZkRTVEZNZUUwbFNnTG9PS1QwUndTeVJrTGp4?oc=5",
      "source": "Bol News",
-     "published": "2026-12-18T18:30:18+00:00",
+     "published": "2026-12-19T05:23:18+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -828,8 +787,91 @@
      "also": [
       "The 420.in",
       "AsiaNews",
-      "International Business Times, Singapore Edition"
+      "International Business Times, Singapore Edition",
+      "Cybernews"
      ]
+    },
+    {
+     "title": "Cyberattack hits Kmart Australia, exposing customer names and email addresses",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQN01fckdRTEJ5ODR3N0VTaERURUtVejZsZGg4UTlZcTlKMHRoVDVfQllVZHcxOGNxSVU4bjAta3J2ZloyanBtLTg2Z1kxUzVSMGtmSXNUY2QwY0lFZ1ByVTB5SE9oM2hvS0lCcl9qdkZEbGJYaWk3MlRhWTFrYlBDaDZVWmw0R0RFcWhoYUhNbDJIMmlKRFFGM3RUXy1ldw?oc=5",
+     "source": "Latest news from Azerbaijan",
+     "published": "2026-12-19T04:58:38+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Golf Australia latest victim of Australia’s cyber hacking crisis",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNaW9qU01nUEhfVktaV1BSbmxLZFlaZ2FwVDFwTXlzQzlFa0NDWHdsbnBDcll3Ym1Da0RfZEs2WUd6ZWxzMXI1bDdTaExzN053V3pNWDdCQVVJVHRaaFhhdi1yc1BmMkNoSURRVE1KWjZGZ2Q4cGhXb3NCbWgtbjJDcU9zTmVyZlA3MmpDbnJSb1RSNXlIMUJoNFpZdzZYal9lV1RDNml1bmlJc1lZbTFZQmhDQTNPV2hqVFlyOHc3eDJtLW9EZS1zVE04TUtjRUVWQ3NEX2Z2cGh3MHNvOHlnemRnSDlGTE9pb25Ib3k4VFJNQnNRQmlteV9ueVZXRnVIb2xWMnQ5NERsbFh5YlpFWTRVdUxKMjA?oc=5",
+     "source": "The Australian",
+     "published": "2026-12-19T03:48:10+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Australian retailer Kmart apologises after customers hit in cyberattack",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaXd5SHNyUUg0WnBXQ2w4cXNhLW5BOVFvczl2N3NzRDMzdHJ0aHJTbzVYSk5OaXdZUzZnYWJFc0tVcVMtRGgzTmFoeXdXRklwRFBTMlVhUDg3V0x6MWxqQ041aDBhVVBxaTNXYTkwTEpvRjBzck9sSTFJcENkZEtmUjRTSzVucTNSV3VJbGw2eGVyWEh0NWhCNQ?oc=5",
+     "source": "CNA",
+     "published": "2026-12-19T03:06:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [],
+     "also": [
+      "7NEWS"
+     ]
+    },
+    {
+     "title": "Poor cybersecurity awareness tops cyberattack risks in Vietnam",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVkMwTmdYNmJ2cmt2Rjl0cjBYcDFCV3ZLdkxOZHdCREJQelFzWUE2ZGEtV1BuVlZmWWVyaEVLSHNvcjkyNVRzanMzWXh2NE5tb0NoQ2VXV2ZMSzdFYlJYZFd2MVV4S3d3N2VJNG9yenpJOFM3R01hZV9oT1h6TVNoMTdyQzFtZC1ONDZ2U0dGcUpZS01PMEVnVVo5dVRUbWtPUWc?oc=5",
+     "source": "Báo VietNamNet",
+     "published": "2026-12-19T01:28:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Woolworths grocery shortages across Australia after cyberattack",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdW8zZU1EMFE5NGFQV1FYTU0zWmNXZjNOcEdQTG5nVEpOdTdDa3JmY2JyTEJfRzNxdHlGd1RLUEJuQS11QjdkaW5kZ3FCYTBwTlgtYlQxdEVRTWg5RGpaaEItTWtNWTJYR1NIcWR5Tzd4bmpCYV9oQnZFSlFxMk42b1JfRlg0S000RnNjRDVITm1mcmxUMmxUVmRvUE1WQ3JKVGtUejZLZlBvZlU4S2lpMUJUQ2ZqbU1GWENRQURn?oc=5",
+     "source": "KarloBag.eu",
+     "published": "2026-12-19T01:22:22+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Australian supermarkets ration Christmas as cyber fallout spreads",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMEN4X0VpRGx0N05tUVBKUXVVXzI0SURBZWdhUUJrZ2hTUFVHTTVMaEVZY0R0QUZhaVlHUEdUeGV6YXlWcEw0aUJZS3ZnanZOdXZHQTV5S2xhSkw0Z0xKczk1Mi1jU1NPbmtpa3BOcWN1WUZFSmdTUzgtWHd1TEZCalg2YkFvSGhyaVIzQ0ExRFNtTFRnRFRUMDB0VWZWUW9p?oc=5",
+     "source": "Daily Voice Of Asia",
+     "published": "2026-12-19T00:43:42+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [],
+     "also": []
     },
     {
      "title": "Coles hack was probably AI-assisted, investigators say in Australian first",
@@ -919,9 +961,7 @@
      "tags": [
       "APAC"
      ],
-     "also": [
-      "Modern Ghana"
-     ]
+     "also": []
     },
     {
      "title": "Hackers took 69 projects from South Korea's AI Government Lab code site",
@@ -939,62 +979,20 @@
      "also": []
     },
     {
-     "title": "south-korea-hacking-penalties-data-breaches-ai",
+     "title": "Christmas chaos in Australia as cyberattack hits supermarket giant",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jbzMxNnlpZWhHRm9YblppYkcxa19CQUtrZUlQVlRCSXZ4ck5DSG00aW5TcG5yOURPaDIwSXBFSW9xUmlNaW1LS0RwaUR3bDNjMjN3M3VGcjZvUUttZGJ3ai0ycHJHajNfRS14V2hIdTlXeWNTQlI1d3Q0QVRqcUE?oc=5",
-     "source": "Cybernews",
-     "published": "2026-12-18T09:05:16+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "AI",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Some cyberattacks on Malaysia launched from Ukraine, says Malaysia’s PM Anwar",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMlNHRnJLeG1DOFNJNEExcVhSdFNrNnh1V1hGZlRQR0FLLThjYXoxNWd5SDAzTExiamVwZVBERldpSnVqSXBUbjBPV1Vnd0owWUR5UG1ZMGZodjl3T2ZQTVJ3SmxweXEteVhqNW1tSmhUZ3ZLU0hEcFJLUW9meml0MkMwS29BdElDUDJSOTJBLXhHd1lrZUJlSlZUT0t5ZHQxM0x3VHVMczc2THhqdi1RSGdNcEQwcHFF?oc=5",
-     "source": "The Straits Times",
-     "published": "2026-12-18T08:45:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR1FJRG1waXlvb1dYSWlHRGtrUkZpa01FdV83UHRfWkphS0lUWmVibkZTeEY2dWVSNGdqZTdyd05RdVNVMmpCczBZLUhuWi1CeXpsNXBwY1BrSk1zSHdUMFdxZjg3NnhHbTNqMjZyQkgtbm9OOGVEdEJQUHk1aVdnU2RRLUF3c0tzZ18yQUxORVQ1eHRZcEVFdGFYRVpXMTdfODU2NlNB?oc=5",
+     "source": "DW.com",
+     "published": "2026-12-18T08:50:53+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
      "tags": [
       "APAC"
      ],
-     "also": []
-    },
-    {
-     "title": "Data of 38,000 Drinkies.sg customers potentially exposed in cyberattack, Singapore News",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1iYTA5UHppZXJfV0QyV0YzeERlWElPdFdnai00ZzFBM3VQTTl5T0N0dTZuc1pUODFxRkplQU5Bb0U1bjZpOFplcTFKa3lxdDljZHVzU2p2X2MzMkFBWVhNQ1Fhck4xVWFqcFVjbTdXV2Y1c0M1WTlIX1Y4SXk?oc=5",
-     "source": "AsiaOne.com",
-     "published": "2026-12-18T08:36:45+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Hackers target 11,600-plus vulnerable servers in Vietnam to plant malware, steal data",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSDQyNWw5YU9PNFRDa24zdldoY1VmMmdqSDdYZWptVmJQUHdXWm9FT28tRmUtT1hUN0poR3JHX2FPNW9WR0FYak0ya3J5d284WEFzeElkZnFlR2FzelFNdVZzc2NuSEFyc0NIeWRVaGNveThoc09OX2R6MEQ0X3FzTXFLLVk2eDNJOWpOOUExQUNmVWhVblZmQjdMWGFJTjFpTWVXaDg1dFBuS3dqaW92V3hLUkV2ZlUxYTFPRWhkZmtucUZDSklSZnlB?oc=5",
-     "source": "Tuoi Tre News | The News Gateway to Vietnam",
-     "published": "2026-12-18T06:18:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
+     "also": [
+      "Malay Mail"
+     ]
     }
    ]
   },
@@ -1105,21 +1103,6 @@
      "extra": "",
      "tags": [
       "Breach"
-     ],
-     "also": []
-    },
-    {
-     "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
-     "subtitle": "",
-     "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
-     "source": "Microsoft Threat Intelligence",
-     "published": "2026-12-12T03:20:24+00:00",
-     "date_only": false,
-     "summary": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive…",
-     "extra": "",
-     "tags": [
-      "Nation-state",
-      "AI"
      ],
      "also": []
     }
