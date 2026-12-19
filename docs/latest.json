@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T18:35:53+00:00",
+ "generated": "2026-12-19T22:19:23+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -453,7 +453,7 @@
      "source": "BleepingComputer",
      "published": "2026-12-19T15:17:34+00:00",
      "date_only": false,
-     "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+     "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
      "extra": "",
      "tags": [
       "Breach"
@@ -535,76 +535,40 @@
       "Breach"
      ],
      "also": []
-    },
-    {
-     "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
-     "subtitle": "",
-     "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
-     "source": "Dark Reading",
-     "published": "2026-12-18T21:36:22+00:00",
-     "date_only": false,
-     "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "FreshBooks takes accounting platform offline after security threat",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-     "source": "BleepingComputer",
-     "published": "2026-12-18T21:11:31+00:00",
-     "date_only": false,
-     "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-     "source": "BleepingComputer",
-     "published": "2026-12-18T20:12:09+00:00",
-     "date_only": false,
-     "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Side-channel attack could leak 1Password vault data to any site",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-     "source": "BleepingComputer",
-     "published": "2026-12-18T19:54:51+00:00",
-     "date_only": false,
-     "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": []
-    },
-    {
-     "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
-     "subtitle": "",
-     "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
-     "source": "Dark Reading",
-     "published": "2026-12-18T18:38:26+00:00",
-     "date_only": false,
-     "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
-     "extra": "",
-     "tags": [],
-     "also": []
     }
    ]
   },
   {
    "name": "APAC Watch",
    "stories": [
+    {
+     "title": "Wave of fresh cyberattacks exposes sensitive data across Europe, Australia",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lZG5UdExOYVo2QjlwZ3E1ZmNSTW5PSDFPNC1MMFlGWGxxSFlhcTdmNjJRcUpBWG01d2FXZDF3QWx5MUVvVmVhQmJMYXFCdExhVGFINHB1Ql8?oc=5",
+     "source": "TRT World",
+     "published": "2026-12-19T19:53:51+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Aldi Australia Cyberattack: Customer Data Safe",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbnEwYmhzdFRpNHJpVDlZN1pxOWhybl9tbnhCeW1lcWdITzdiemQ0c0ZZUFpHdUZBVGtwRUlET1lmdVlhbnN2bHhSLWo1MTVURFRDT1BoLWdxODlrQlNBNTgxXzMtTDNvS3ZQT0t0ejVwVlpMOXNFRUxJWkoyYllKODZlZGtQUllySlJDQ040SFlrejQ?oc=5",
+     "source": "Daily Beirut",
+     "published": "2026-12-19T19:17:17+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
     {
      "title": "South Korea doubles jail terms for hackers as cyberattacks surge",
      "subtitle": "",
@@ -615,16 +579,19 @@
      "summary": "",
      "extra": "",
      "tags": [
-      "APAC"
+      "APAC",
+      "Breach"
      ],
-     "also": []
+     "also": [
+      "Hokanews"
+     ]
     },
     {
      "title": "Kmart Yotpo data breach exposes customer details amid cyber attacks in Australia",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNak1JNjQtX0tiM0ZUNWRKa2s4b2N3aHp6SGdWWGZJbjloNXJ2TEEwZzlWYU9BM1dNb2phQ2tvMGpRdHdfOXhxMkFITXNkcGlwTVZsQ192RkNaZzhoVXkwOWR1eEtTc1N2bUtuWlI0bm5oQXRmYndiZjR0OGwxeW1PM2RSUVhTMlI3YWhIRmVPd3JlZ3hiM2RqX3lRc2tFZ1VyTkF6ZFpyNE5wNDg?oc=5",
      "source": "Beinsure",
-     "published": "2026-12-19T14:29:44+00:00",
+     "published": "2026-12-19T16:57:05+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -636,6 +603,20 @@
      "also": [
       "Startup Fortune"
      ]
+    },
+    {
+     "title": "Bank of Maharashtra faces cyberattack; ₹92 cr siphoned, BCCI, govt scheme accounts compromised | India News",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOV0lOWWR4TFV4ckR1M3ZPZFJ4SHlRMlp5T0F4N3lWVEkxX3dzeld2UWlFU2JodEZHYjVoQ1Z5dU01RWhHZm9kbloxMmdic19OeWFJQXQyX2VnM3VVYnZmNWF6RDNqdkJYT1pSTVdEdjZqZEViQnRJbmV3WEtPa0tUejV5ZVVMcDVuWWFFZ1RkU2s2dU50aUQ0TW5qU3EtMjFRZmpyTWR6elVXcEFaSzRRUkJEWllRWXFiNXVfOEtqRW5pYzltX2k5bmFNOU0yU2MtNFZSQlF6M0JyaWhXZUNR0gHkAUFVX3lxTE5oS1J4czRlbFNuaHZaTnlaRmJqVlF3dS1ISkZQTUpULXlaWE1VNFJ2NmNTRW02Wm5DNE9uN2lhUFV1WXdjdVctbWRUdWxXRy0zT1NLZ2tZejRZekRsWkNxZW81Q2lleEdwVTBzQ0s3eVFwVi1wdDdrUTBBZWJmQUFFcUlTcFNWWkpGNXBuWEVYVmFqXzRLMVJwdkgyLXVaMURvZVlzUmJUMFA2LUlkUDlONVUyVUUxTlNlVUtrMzVrTW5GS2k0d2xSZ1dWajlqR0ljVVI4UWFOVnJGRS1hRkRzY1pCMw?oc=5",
+     "source": "Hindustan Times",
+     "published": "2026-12-19T14:25:26+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
     },
     {
      "title": "Grocery chain Aldi suffers cybersecurity incident in Australia",
@@ -768,53 +749,15 @@
     {
      "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxORWlQbl9QSV9CTWVOWmJrRTF1eW1hWTk2U3VLUU1XdHNaREJOZTlvUXZsOERNYUZmY3Jqck14SThwaTlNcW14a054Y1dUaDJTNVRBMGlPUkZyTnJIa3FoUEdsWi16Zkg4Nnl6N09jd25sRUdvdm1CQWpkUnNhTDRKOFEwdFlEaXVRS1ZYOXltMm1EVTk0NjFpbmd4cVNTdTdoUExUanRlNWp1Y1BLdWpNNXNUMVRBd2dIQjREcUo0SUlMcnUwRVdZTzVFZ0FKdGlSVWxYcjZmajFxb1phS2Nmc0JXdjZiLTRsYWdyRkJaM0VHNGkwd2R2SVhWczZUZUNESnpYbEFXbC0tYmU0Vm1Dei1ubU9oaW4xbjJF?oc=5",
-     "source": "New Castle News",
-     "published": "2026-12-19T05:25:23+00:00",
+     "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxObWJKclliMEZSeEw1Mjh0V2VubUZqVDNzNjNRVEl4Z1hzaEY2Xzg1UEFEYUJfY2RKRmUwOGhLSFl2X05RaVhabHN6MjZ5bmFqMWhPUVg2TjlWS2RRbnpmenRCVnRhWmVITmVhZXBmTmdXSFNJal9SZmh1Q0kwVmc5eHE2aTItQlVyU3FmZFd3WjlqeHZiSzdUV01KcXBlZGYyNUYxOE12VWktOTRWbHc1NzdSUTR1WF8wVERodTU0em9mLTJ3VjNhZXF6TEJZSnFBeEZrdzNrWXNYNEctSUhfRGQwTFhvblYzOTBhbUw1dFZ2bEwxWVppX09DTmxUa3JLb1pqam1pRFl5RG1LN0VPazh5R2JCMHA3?oc=5",
+     "source": "sharonherald.com",
+     "published": "2026-12-19T05:40:52+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
      "tags": [
       "APAC"
      ],
-     "also": []
-    },
-    {
-     "title": "Cyberattack hits Kmart Australia, exposing customer names and email addresses",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQN01fckdRTEJ5ODR3N0VTaERURUtVejZsZGg4UTlZcTlKMHRoVDVfQllVZHcxOGNxSVU4bjAta3J2ZloyanBtLTg2Z1kxUzVSMGtmSXNUY2QwY0lFZ1ByVTB5SE9oM2hvS0lCcl9qdkZEbGJYaWk3MlRhWTFrYlBDaDZVWmw0R0RFcWhoYUhNbDJIMmlKRFFGM3RUXy1ldw?oc=5",
-     "source": "Latest news from Azerbaijan",
-     "published": "2026-12-19T04:58:38+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Australian retailers Kmart, Aldi disclose cyberattacks",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONk1lamh4a2p2QUJxaUJPUzFNNEZBRzZsTEpJMEhjR050YTExSVFxdkNPLVZjUk5HWDZoYXFvT09XOHNGdWNSQS1adW5xaHNHQ0Z6c3hZOVphMDVSR1R4OTU0a3NvOW1CT1o4ZzlIQm9jZXlLY1JiUWpLeVJaQXJYODdaNlhLRnBHS2N5U3J6cThLdlYxUXdTSlRzdEhZUDRtb09JVjlSX3VSakVTMDM1ZExpMGhadzlZ?oc=5",
-     "source": "The Straits Times",
-     "published": "2026-12-19T03:45:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Australian retailer Kmart apologises after customers hit in cyberattack",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaXd5SHNyUUg0WnBXQ2w4cXNhLW5BOVFvczl2N3NzRDMzdHJ0aHJTbzVYSk5OaXdZUzZnYWJFc0tVcVMtRGgzTmFoeXdXRklwRFBTMlVhUDg3V0x6MWxqQ041aDBhVVBxaTNXYTkwTEpvRjBzck9sSTFJcENkZEtmUjRTSzVucTNSV3VJbGw2eGVyWEh0NWhCNQ?oc=5",
-     "source": "CNA",
-     "published": "2026-12-19T03:06:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
      "also": []
     }
    ]
