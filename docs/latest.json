@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T13:23:44+00:00",
+ "generated": "2026-12-19T18:35:53+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -435,6 +435,32 @@
    "name": "Breaking Threats",
    "stories": [
     {
+     "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+     "source": "BleepingComputer",
+     "published": "2026-12-19T15:26:32+00:00",
+     "date_only": false,
+     "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+     "source": "BleepingComputer",
+     "published": "2026-12-19T15:17:34+00:00",
+     "date_only": false,
+     "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
      "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
      "subtitle": "",
      "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
@@ -573,15 +599,20 @@
      "extra": "",
      "tags": [],
      "also": []
-    },
+    }
+   ]
+  },
+  {
+   "name": "APAC Watch",
+   "stories": [
     {
-     "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
+     "title": "South Korea doubles jail terms for hackers as cyberattacks surge",
      "subtitle": "",
-     "link": "https://therecord.media/italy-social-media-ban-children",
-     "source": "The Record",
-     "published": "2026-12-18T18:32:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeHNEcUpYMmx0U3g4Mnc1NmJrMUhIZjlpQS1sMmdIOXBYb2xkcVA5N3FGQnNBNERYdkhwZEV5TXVHQXFqTDF4MGZwMXRpWlVDZ0VMSTdpR3g0a0NDb1JnV01ZY2R0Wk9IN0J2NVRMQXFpRG15aXZIdlBvSnFVRW42cWFqQWFfZkRTVEZNZUUwbFNnTG9PS1QwUndTeVJrTGp4?oc=5",
+     "source": "Bol News",
+     "published": "2026-12-19T16:59:57+00:00",
      "date_only": false,
-     "summary": "Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban.",
+     "summary": "",
      "extra": "",
      "tags": [
       "APAC"
@@ -589,140 +620,23 @@
      "also": []
     },
     {
-     "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+     "title": "Kmart Yotpo data breach exposes customer details amid cyber attacks in Australia",
      "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-     "source": "The Hacker News",
-     "published": "2026-12-18T17:45:31+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNak1JNjQtX0tiM0ZUNWRKa2s4b2N3aHp6SGdWWGZJbjloNXJ2TEEwZzlWYU9BM1dNb2phQ2tvMGpRdHdfOXhxMkFITXNkcGlwTVZsQ192RkNaZzhoVXkwOWR1eEtTc1N2bUtuWlI0bm5oQXRmYndiZjR0OGwxeW1PM2RSUVhTMlI3YWhIRmVPd3JlZ3hiM2RqX3lRc2tFZ1VyTkF6ZFpyNE5wNDg?oc=5",
+     "source": "Beinsure",
+     "published": "2026-12-19T14:29:44+00:00",
      "date_only": false,
-     "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-     "source": "The Hacker News",
-     "published": "2026-12-18T17:44:35+00:00",
-     "date_only": false,
-     "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
-     "subtitle": "",
-     "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-     "source": "The Record",
-     "published": "2026-12-18T15:22:00+00:00",
-     "date_only": false,
-     "summary": "The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017.",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
-     "subtitle": "",
-     "link": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
-     "source": "The Record",
-     "published": "2026-12-18T15:21:00+00:00",
-     "date_only": false,
-     "summary": "Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it was investigating a data breach.",
+     "summary": "",
      "extra": "",
      "tags": [
-      "Breach"
+      "Breach",
+      "APAC",
+      "Phishing"
      ],
-     "also": []
+     "also": [
+      "Startup Fortune"
+     ]
     },
-    {
-     "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-     "source": "BleepingComputer",
-     "published": "2026-12-18T15:00:10+00:00",
-     "date_only": false,
-     "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously…",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
-     "subtitle": "",
-     "link": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
-     "source": "Dark Reading",
-     "published": "2026-12-18T15:00:00+00:00",
-     "date_only": false,
-     "summary": "If your team can't report time to ownership, you need to build that metric.",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
-     "source": "SecurityWeek",
-     "published": "2026-12-18T14:36:17+00:00",
-     "date_only": false,
-     "summary": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record…",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": []
-    },
-    {
-     "title": "Fake Job Interview Led to 1Password Data Breach",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
-     "source": "SecurityWeek",
-     "published": "2026-12-18T14:31:09+00:00",
-     "date_only": false,
-     "summary": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led to 1Password Data Breach appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": []
-    },
-    {
-     "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
-     "subtitle": "",
-     "link": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
-     "source": "The Record",
-     "published": "2026-12-18T14:20:00+00:00",
-     "date_only": false,
-     "summary": "In an alert published on Thursday evening, the FBI said North Korean hacking group TraderTraitor has used CITA Lab to “lure targets into fraudulent employment interviews and ‘code review tests’ that surreptitiously installed malware on…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
-     "subtitle": "",
-     "link": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
-     "source": "Dark Reading",
-     "published": "2026-12-18T14:00:00+00:00",
-     "date_only": false,
-     "summary": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
-     "extra": "",
-     "tags": [
-      "Supply chain"
-     ],
-     "also": []
-    }
-   ]
-  },
-  {
-   "name": "APAC Watch",
-   "stories": [
     {
      "title": "Grocery chain Aldi suffers cybersecurity incident in Australia",
      "subtitle": "",
@@ -797,17 +711,15 @@
      "also": []
     },
     {
-     "title": "Kmart Australia customer data breach phishing emails",
+     "title": "Golf Australia latest victim of Australia’s cyber hacking crisis",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbGNPdlVCS0hWcHRDUjRfaTMyRFhrRTZkZ0hBRHgwb0pfb0h3cFBqTnZ5TmRKYUJCcEV4UlZnR0tReTJHaXV1dGszekJad1A3R1lZUHM1d1EtQjBPa0dXYVZfRWJ0NXB5cmdiM0FaaEU5UHNvQXFSajBsaGNpa1NXbUdkWlFodnplUGpGMw?oc=5",
-     "source": "Startup Fortune",
-     "published": "2026-12-19T09:06:44+00:00",
+     "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNaW9qU01nUEhfVktaV1BSbmxLZFlaZ2FwVDFwTXlzQzlFa0NDWHdsbnBDcll3Ym1Da0RfZEs2WUd6ZWxzMXI1bDdTaExzN053V3pNWDdCQVVJVHRaaFhhdi1yc1BmMkNoSURRVE1KWjZGZ2Q4cGhXb3NCbWgtbjJDcU9zTmVyZlA3MmpDbnJSb1RSNXlIMUJoNFpZdzZYal9lV1RDNml1bmlJc1lZbTFZQmhDQTNPV2hqVFlyOHc3eDJtLW9EZS1zVE04TUtjRUVWQ3NEX2Z2cGh3MHNvOHlnemRnSDlGTE9pb25Ib3k4VFJNQnNRQmlteV9ueVZXRnVIb2xWMnQ5NERsbFh5YlpFWTRVdUxKMjA?oc=5",
+     "source": "The Australian",
+     "published": "2026-12-19T07:54:15+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
      "tags": [
-      "Breach",
-      "Phishing",
       "APAC"
      ],
      "also": []
@@ -839,6 +751,21 @@
      "also": []
     },
     {
+     "title": "The texts every Aussie needs to ignore after data leak by Woolworths and Australia Post",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWFJVU3BmWTJEWUFudG44OUVLeUI5OHJaUEtTVE5yOFJXd1FlQ1QyQlQtT0dRb1B4U3JYTzFIdFd3YTczNHlXdWdLajQxM01rTVJka2JqMVI1SDdzVVpnbXpjbU5UVFM5ZWpwdDdIb3g3aWdfdDNCRGlJODNlTFhCd3dtc2E2RzBGN0Nj?oc=5",
+     "source": "Daily Mail",
+     "published": "2026-12-19T06:30:32+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
      "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxORWlQbl9QSV9CTWVOWmJrRTF1eW1hWTk2U3VLUU1XdHNaREJOZTlvUXZsOERNYUZmY3Jqck14SThwaTlNcW14a054Y1dUaDJTNVRBMGlPUkZyTnJIa3FoUEdsWi16Zkg4Nnl6N09jd25sRUdvdm1CQWpkUnNhTDRKOFEwdFlEaXVRS1ZYOXltMm1EVTk0NjFpbmd4cVNTdTdoUExUanRlNWp1Y1BLdWpNNXNUMVRBd2dIQjREcUo0SUlMcnUwRVdZTzVFZ0FKdGlSVWxYcjZmajFxb1phS2Nmc0JXdjZiLTRsYWdyRkJaM0VHNGkwd2R2SVhWczZUZUNESnpYbEFXbC0tYmU0Vm1Dei1ubU9oaW4xbjJF?oc=5",
@@ -853,43 +780,11 @@
      "also": []
     },
     {
-     "title": "South Korea doubles jail terms for hackers as cyberattacks surge",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeHNEcUpYMmx0U3g4Mnc1NmJrMUhIZjlpQS1sMmdIOXBYb2xkcVA5N3FGQnNBNERYdkhwZEV5TXVHQXFqTDF4MGZwMXRpWlVDZ0VMSTdpR3g0a0NDb1JnV01ZY2R0Wk9IN0J2NVRMQXFpRG15aXZIdlBvSnFVRW42cWFqQWFfZkRTVEZNZUUwbFNnTG9PS1QwUndTeVJrTGp4?oc=5",
-     "source": "Bol News",
-     "published": "2026-12-19T05:23:18+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC",
-      "Breach"
-     ],
-     "also": [
-      "The 420.in",
-      "AsiaNews"
-     ]
-    },
-    {
      "title": "Cyberattack hits Kmart Australia, exposing customer names and email addresses",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQN01fckdRTEJ5ODR3N0VTaERURUtVejZsZGg4UTlZcTlKMHRoVDVfQllVZHcxOGNxSVU4bjAta3J2ZloyanBtLTg2Z1kxUzVSMGtmSXNUY2QwY0lFZ1ByVTB5SE9oM2hvS0lCcl9qdkZEbGJYaWk3MlRhWTFrYlBDaDZVWmw0R0RFcWhoYUhNbDJIMmlKRFFGM3RUXy1ldw?oc=5",
      "source": "Latest news from Azerbaijan",
      "published": "2026-12-19T04:58:38+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Golf Australia latest victim of Australia’s cyber hacking crisis",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNaW9qU01nUEhfVktaV1BSbmxLZFlaZ2FwVDFwTXlzQzlFa0NDWHdsbnBDcll3Ym1Da0RfZEs2WUd6ZWxzMXI1bDdTaExzN053V3pNWDdCQVVJVHRaaFhhdi1yc1BmMkNoSURRVE1KWjZGZ2Q4cGhXb3NCbWgtbjJDcU9zTmVyZlA3MmpDbnJSb1RSNXlIMUJoNFpZdzZYal9lV1RDNml1bmlJc1lZbTFZQmhDQTNPV2hqVFlyOHc3eDJtLW9EZS1zVE04TUtjRUVWQ3NEX2Z2cGh3MHNvOHlnemRnSDlGTE9pb25Ib3k4VFJNQnNRQmlteV9ueVZXRnVIb2xWMnQ5NERsbFh5YlpFWTRVdUxKMjA?oc=5",
-     "source": "The Australian",
-     "published": "2026-12-19T03:48:10+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -920,20 +815,6 @@
      "summary": "",
      "extra": "",
      "tags": [],
-     "also": []
-    },
-    {
-     "title": "Poor cybersecurity awareness tops cyberattack risks in Vietnam",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVkMwTmdYNmJ2cmt2Rjl0cjBYcDFCV3ZLdkxOZHdCREJQelFzWUE2ZGEtV1BuVlZmWWVyaEVLSHNvcjkyNVRzanMzWXh2NE5tb0NoQ2VXV2ZMSzdFYlJYZFd2MVV4S3d3N2VJNG9yenpJOFM3R01hZV9oT1h6TVNoMTdyQzFtZC1ONDZ2U0dGcUpZS01PMEVnVVo5dVRUbWtPUWc?oc=5",
-     "source": "Báo VietNamNet",
-     "published": "2026-12-19T01:28:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
      "also": []
     }
    ]
