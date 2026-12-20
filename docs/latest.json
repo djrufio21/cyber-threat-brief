@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T18:37:10+00:00",
+ "generated": "2026-12-20T22:34:20+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -491,11 +491,11 @@
    "name": "APAC Watch",
    "stories": [
     {
-     "title": "Australia Investigates Cyberattack on Home Affairs Department, Shuts Down Online Services",
+     "title": "Cyberattack targets Australia’s Department of Home Affairs",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVm1XeGdnTDhWOEVoYTJBZnJhNm95OUxtZHU4MlBEaEN1RlhpMGRnZFNwa0ZwMUxZY0lRU3BLRjVUaU1vbjMwd0l2Q1JMZ2lfclI5YnZSYVB0Rm1qMGRqNXl5NkpoeDNCem1LRWRZV3JPR1ZJaUIycW5yb3ozN3BCRTJEUDA1LUdRaGRFRWFtaUx3YlMwdXBQQi1McE9fYnVHSFEyNjVQYWFkWUxRYXhIeTBldFFPcFk0bnJtR013WDMtN2g5ejBtZWZIQzNFRlV5ZVVr?oc=5",
-     "source": "Morocco World News",
-     "published": "2026-12-20T18:05:47+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WOUI1eFN3cGU3Y0p4bjZtWlZ3MWhZVTg2dUlzMlBZNG9nNHRPU3dSa0Vyb0JkUXF6RHZfM3UzSFpNVlQ5ZkM0eEZyRDhvZ1daVXpv?oc=5",
+     "source": "سانا",
+     "published": "2026-12-20T21:31:15+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -504,34 +504,65 @@
       "Breach"
      ],
      "also": [
+      "Morocco World News",
       "The 420.in",
-      "NEWS.am",
       "Minute Mirror",
       "Taipei Times",
-      "ClashReport",
+      "The News International",
+      "Sada Elbalad English",
       "CNA",
       "Startup Fortune",
+      "The Business Standard",
       "The Pioneer",
       "The Annapurna Express",
-      "cwibc.co.id",
-      "Euronews",
+      "Euronews.com",
       "Latest news from Azerbaijan",
       "Yahoo News New Zealand",
       "www.suaralandak.co.id",
       "Al Jazeera",
+      "Türkiye Today",
+      "India Today",
       "NewsBytes",
       "DW.com",
       "News of Bahrain",
       "PUKmedia",
-      "Gulf News",
+      "WION",
       "MLQ.ai",
       "BusinessToday Malaysia",
-      "Modern Ghana",
       "UA.NEWS",
       "The Economic Times",
       "The Straits Times",
-      "Reuters"
+      "The Times of India"
      ]
+    },
+    {
+     "title": "Rolex Australia Hit By Data Breach, Here’s What Actually Happened",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85dTN6MkNfWlBLTm1EM3o2QUtwT1N1Vk1mOENOSjdQQmU4RHA5UkxrTVBOLURPM1ZMeGhqbDRLVE5ZN0lsamJPSThGOEF0NWxjNmQ5Q2tsaXBzdUgtLU1CZklFTGU?oc=5",
+     "source": "DMARGE",
+     "published": "2026-12-20T19:44:47+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Australia is being swamped by cyber attacks, but it's far from alone",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZUJYREllRmYzSEJjTmRrV3BLbXpBZ1pIS0R1b3Awa3hJQXF4YmQxZ0xIVjFEUXZzNFFrbUJqc2N6SVhlVTgxMFQ1QzZ2ZXNYQ281ckUxXzBnQUhNMXlHcEI3M0JIMjVkSjBLdE9aTk4zN1RxSVFOQW1JZXQwd2VFS1FMcFlFZEwxY05wenN5bi1Ccll6ZGJaWUxQZw?oc=5",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "published": "2026-12-20T18:45:53+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
     },
     {
      "title": "Cyberattack Hits Australian Home Affairs Dept as Hackers Target Over 90 Organisations",
@@ -559,7 +590,6 @@
      ],
      "also": [
       "Business Recorder",
-      "Investify",
       "Khaleej Times"
      ]
     },
@@ -578,40 +608,21 @@
      "also": []
     },
     {
-     "title": "Cyberattack targets Australia's national security department amid mounting attacks",
+     "title": "Australia Home Affairs Takes Online Portals Offline in Cyberattack",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSHBVRDBqQm41cjRhXzczQzF4bEhrTnlQY2pqRXpHaXNCZk4yTWQ5QWdYSWNZVTkxYmVITW43Y2o0aXZqeW5pYjRJS1Z3amtmdEFzRlE3djV1bVprcDF5OW42SEVwcU1aanFJeEVBb3JyVGxIQVd1c3lOQnNvaWFqOE9Tc2lNOUtZaFhkMDhZSmIzcW9fVXNiZ2FyNzZfNXNMTUtpNWVCbHdQcC1SWFk3bWc0ODY4WDZWS21YTEpjZ3HSAbwBQVVfeXFMTUhtai0xU2E3WHhhaHQ0VDFXaGhHdE5ubzhLYlBTempTcjJXYTZOMUxESEc5bm1tRzlPYTlwdkViU1A4bDk5QmcxUW9vUHNDdDdnTTB1VVhoWGxld2NTdzlmYkh0OGNNbXY5OEFBTWtFU0RzdGROM2s2TnB1OU1NYkNRTTRaMmE1Z3A5WER4ei1EV2hhamJmY1FZeTNsU2I4MF9wTzk4Y3g2ZnI3eXBBWVRJSDJ6RmY2WlF6M3Y?oc=5",
-     "source": "The News International",
-     "published": "2026-12-20T14:01:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdFpLZlpwZ2llX3R1TzBzZFFyb29IeHFkSFNzUFV4QnpNWXc1U2w0X0VROXFqTTI0VXhTV1lPanF1eDFpNGx0bG1rZ1FEdkRaVFcwU3JDVnpfY2F4UW50SGlldDZNcVctRVl0ZE5feC1OUF9RRERXZXRha0tJeWVjNkdNMEFHNTYzNjNuTktuR0JRYy1PTUdYNFlET1hPN2hWd3FzTGpBcVVNTG1IbU5SenZfN2RzTzBqZ3RlRThMcDc1Q1NM?oc=5",
+     "source": "ClashReport",
+     "published": "2026-12-20T13:31:00+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
      "tags": [
-      "APAC"
+      "APAC",
+      "Breach"
      ],
      "also": [
-      "Sahara Reporters",
-      "Sky News"
-     ]
-    },
-    {
-     "title": "Australia’s Home Affairs Department Hit by Cyber Incident",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lbWl6UXdfcWQwZ3l0eERTbUpEbVlFMUM1N1R4c0Z1LXlON2ItWEFvOERqaVliMG1mRmhuamVLQW9adkYyVGJ6MGxKaEZTNENtV1djeE5GcWFLLUlKRDlxbkNUZ0tJLVB3MHc2RUlKaTRGM0FDQTljam51RlNOQQ?oc=5",
-     "source": "Sada Elbalad English",
-     "published": "2026-12-20T13:38:42+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": [
-      "The Business Standard",
-      "Türkiye Today",
-      "India Today",
-      "WION",
-      "The Times of India"
+      "cwibc.co.id",
+      "NEWS.am"
      ]
     },
     {
@@ -619,7 +630,7 @@
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeF9NaW0xWEpKZ2VveDNqbERzZ21GTW0zVHhlZUhfN0FWYUJxbURrV2RCMHZVNjloWGxpeVhwRGpITml0RHZFeGY2YjRNYkxZUnVVMXl1ZENEYklqV2g4allrTjh1YU9MOEw4QmtKQjFISFNoS0pydDZ6dExFbDVidlVlYWJCSzlqVWNxYXJTS3dnNFNMQk1Ucg?oc=5",
      "source": "News of Bahrain",
-     "published": "2026-12-20T12:38:52+00:00",
+     "published": "2026-12-20T12:41:08+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -657,6 +668,20 @@
      "extra": "",
      "tags": [
       "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Empty shelves, food purchases on hold: a group of hackers is stealing Christmas from Australia",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQmx4T0lBdUQtV3NERllYbGNtOFQxdkFSLWphZHp5ZTlOeUxCT2psY0VaNldBa1NfVE1IbERHZzNXMTdvUGRYZXV6ZlRocFpQOVF1QTdzRkl6b2lfTUFoUUJGVXdHTE9NUHd0Q1h4VnRxQnBzUXcwUnZWdjlsaDRZV0VIZUVKX29hQnJHUlc4Y1NYeWZZSi1GVUctTVhZZDVwM3VJdmJiUTBNMzVPaV9mWUdSWVdrN1prWUtHQlhpcHp2bmN5UkRZOU9zaVhRWHpDZUFBV2FLbEM4N3hGMUxDUUM4aFlDcEZwS3c?oc=5",
+     "source": "la Repubblica",
+     "published": "2026-12-20T11:23:49+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
       "APAC"
      ],
      "also": []
@@ -713,34 +738,6 @@
      "extra": "",
      "tags": [
       "AI",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Australia investigates cyber incident amid wave of hacks",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSzYtOU9QempYMHBnd25ndDFoZVdrZ3FfX3lBcGRVdUQtMnNqdDlCVlE2R0t0U0JwTW1YRzZqSnA5VHNLT1BkbVZ6a1BCMEk3VjJRdGtFUUpQTUFOM0d2cERwT2d6c1h0cVBHUlBPYi03ZWFpcnFveXgyZE1sdThqZUJ5NUYydHEtYzhXWVRYUERablFUSnV4ZTFBM2FQUTd0VGsxQg?oc=5",
-     "source": "Türkiye Today",
-     "published": "2026-12-20T07:41:37+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Bank of India Detects Cyberattack Attempt on Kenya Mobile Banking App, Suspends Services - Gulistan News",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5YZmZlN3dVbUZ2MDRTWTBDTHF0UXFrYmtFRDl5dTFDZ09uUm9HSEUzczFxa0FkSkl4QmlZ?oc=5",
-     "source": "Howl.link",
-     "published": "2026-12-20T07:12:55+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
       "APAC"
      ],
      "also": []
