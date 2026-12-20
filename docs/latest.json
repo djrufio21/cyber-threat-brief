@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T13:33:56+00:00",
+ "generated": "2026-12-20T18:37:10+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -435,6 +435,45 @@
    "name": "Breaking Threats",
    "stories": [
     {
+     "title": "Senate approves FISA renewal, sending it to Trump",
+     "subtitle": "",
+     "link": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+     "source": "The Record",
+     "published": "2026-12-20T16:43:00+00:00",
+     "date_only": false,
+     "summary": "Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
+     "subtitle": "",
+     "link": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+     "source": "The Record",
+     "published": "2026-12-20T16:22:00+00:00",
+     "date_only": false,
+     "summary": "Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up by Congress — and it’s unclear whether she will be before Democrats retake the majority in January.",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+     "source": "BleepingComputer",
+     "published": "2026-12-20T15:26:44+00:00",
+     "date_only": false,
+     "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+     "extra": "",
+     "tags": [
+      "Nation-state",
+      "Breach"
+     ],
+     "also": []
+    },
+    {
      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
      "subtitle": "",
      "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
@@ -445,32 +484,6 @@
      "extra": "",
      "tags": [],
      "also": []
-    },
-    {
-     "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-     "source": "BleepingComputer",
-     "published": "2026-12-19T15:26:32+00:00",
-     "date_only": false,
-     "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-     "source": "BleepingComputer",
-     "published": "2026-12-19T15:17:34+00:00",
-     "date_only": false,
-     "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": []
     }
    ]
   },
@@ -478,11 +491,66 @@
    "name": "APAC Watch",
    "stories": [
     {
+     "title": "Australia Investigates Cyberattack on Home Affairs Department, Shuts Down Online Services",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVm1XeGdnTDhWOEVoYTJBZnJhNm95OUxtZHU4MlBEaEN1RlhpMGRnZFNwa0ZwMUxZY0lRU3BLRjVUaU1vbjMwd0l2Q1JMZ2lfclI5YnZSYVB0Rm1qMGRqNXl5NkpoeDNCem1LRWRZV3JPR1ZJaUIycW5yb3ozN3BCRTJEUDA1LUdRaGRFRWFtaUx3YlMwdXBQQi1McE9fYnVHSFEyNjVQYWFkWUxRYXhIeTBldFFPcFk0bnJtR013WDMtN2g5ejBtZWZIQzNFRlV5ZVVr?oc=5",
+     "source": "Morocco World News",
+     "published": "2026-12-20T18:05:47+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC",
+      "Breach"
+     ],
+     "also": [
+      "The 420.in",
+      "NEWS.am",
+      "Minute Mirror",
+      "Taipei Times",
+      "ClashReport",
+      "CNA",
+      "Startup Fortune",
+      "The Pioneer",
+      "The Annapurna Express",
+      "cwibc.co.id",
+      "Euronews",
+      "Latest news from Azerbaijan",
+      "Yahoo News New Zealand",
+      "www.suaralandak.co.id",
+      "Al Jazeera",
+      "NewsBytes",
+      "DW.com",
+      "News of Bahrain",
+      "PUKmedia",
+      "Gulf News",
+      "MLQ.ai",
+      "BusinessToday Malaysia",
+      "Modern Ghana",
+      "UA.NEWS",
+      "The Economic Times",
+      "The Straits Times",
+      "Reuters"
+     ]
+    },
+    {
+     "title": "Cyberattack Hits Australian Home Affairs Dept as Hackers Target Over 90 Organisations",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13cHRBNEMxc2l5SmZ3Z2tHV0kyOXFubDVkUVZ2SktoMGFlOVlhSmNXcXhKM1g0YmdrQ043TUdXbzI4WkQwT1BFckRUWVRFWXpTVEtwYldwUTF5amdTZ0syVGQyWUI0SlBHbnY4ZEYxUlVhd015QXQ0Z3N1S3ZSZw?oc=5",
+     "source": "Nigerian Eye",
+     "published": "2026-12-20T15:44:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
      "title": "India cricket board says funds recovered after bank cyberattack",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSy00OTlGRGdKcS01Sy12ajliam1KclIxRk1zZ0VnZ1JjS1JBVE5IZVNhbkg2MlBtOGFZM0VTdkdPLU5DcnZEdjZ3ejM5ZW82MERtTllhQlVib2tzTXAtNVlaZHJWQzh0N0ludVR0a1M4VFZYX1piUV9sVE1Eal9uWlkzQVppdkZsazVQazRMQ2Z1dXBCVjJJSGVfOUM4NzBKWWVjMUlHWk5sRzDSAbABQVVfeXFMTzA3aEJ4cWtPbWR1c1JWZTZLM0VLSmJPaWRGZEx5OFEtaFk1anJHbmNlYWxZVmRPaF9hS1hsOElPLWZzblc5RkNaMVU2V05jZXptZGdRblVTcExwRkRDQnRfQ2htdXF5cDd5YW5vS2htTnNjR3IwVEZZUkJobmZ4d3JrVERDendVcDV2d0FIUE1IRjdScTR1ZlJwTDBuY1RxS0k0V2ZNMGVWT1MzUlB5N0c?oc=5",
      "source": "Al Jazeera",
-     "published": "2026-12-20T13:01:37+00:00",
+     "published": "2026-12-20T14:37:32+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -490,8 +558,60 @@
       "APAC"
      ],
      "also": [
+      "Business Recorder",
       "Investify",
       "Khaleej Times"
+     ]
+    },
+    {
+     "title": "Woolworths Cyberattack Disrupts Australian Grocery Supply Chains",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0and2bGRCUDhMMm5KV1VOZzFxUjlDOVhuQUMyLXp1RF8zcDE0amV4V1FZVG16R1o4Y3p6YUxGQlhWYmpIRGw2QmJhU2Q4amZYOG5CMGlQQVlDcVQ3Zm5ndlQ1TEF5b3FoUEVKNnZXejdIdw?oc=5",
+     "source": "cwibc.co.id",
+     "published": "2026-12-20T14:02:29+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Supply chain"
+     ],
+     "also": []
+    },
+    {
+     "title": "Cyberattack targets Australia's national security department amid mounting attacks",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSHBVRDBqQm41cjRhXzczQzF4bEhrTnlQY2pqRXpHaXNCZk4yTWQ5QWdYSWNZVTkxYmVITW43Y2o0aXZqeW5pYjRJS1Z3amtmdEFzRlE3djV1bVprcDF5OW42SEVwcU1aanFJeEVBb3JyVGxIQVd1c3lOQnNvaWFqOE9Tc2lNOUtZaFhkMDhZSmIzcW9fVXNiZ2FyNzZfNXNMTUtpNWVCbHdQcC1SWFk3bWc0ODY4WDZWS21YTEpjZ3HSAbwBQVVfeXFMTUhtai0xU2E3WHhhaHQ0VDFXaGhHdE5ubzhLYlBTempTcjJXYTZOMUxESEc5bm1tRzlPYTlwdkViU1A4bDk5QmcxUW9vUHNDdDdnTTB1VVhoWGxld2NTdzlmYkh0OGNNbXY5OEFBTWtFU0RzdGROM2s2TnB1OU1NYkNRTTRaMmE1Z3A5WER4ei1EV2hhamJmY1FZeTNsU2I4MF9wTzk4Y3g2ZnI3eXBBWVRJSDJ6RmY2WlF6M3Y?oc=5",
+     "source": "The News International",
+     "published": "2026-12-20T14:01:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": [
+      "Sahara Reporters",
+      "Sky News"
+     ]
+    },
+    {
+     "title": "Australia’s Home Affairs Department Hit by Cyber Incident",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lbWl6UXdfcWQwZ3l0eERTbUpEbVlFMUM1N1R4c0Z1LXlON2ItWEFvOERqaVliMG1mRmhuamVLQW9adkYyVGJ6MGxKaEZTNENtV1djeE5GcWFLLUlKRDlxbkNUZ0tJLVB3MHc2RUlKaTRGM0FDQTljam51RlNOQQ?oc=5",
+     "source": "Sada Elbalad English",
+     "published": "2026-12-20T13:38:42+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": [
+      "The Business Standard",
+      "Türkiye Today",
+      "India Today",
+      "WION",
+      "The Times of India"
      ]
     },
     {
@@ -509,90 +629,22 @@
      "also": []
     },
     {
-     "title": "Australia Hit By Fresh Cyberattack As AI-Driven Hacking Threats Escalate",
+     "title": "IKEA customer info in Singapore exposed after data breach at third-party vendor Yotpo",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ3QzekNhV1J5SVAwTVBKLXpwQ284SFd2Yy1CWjBxQVl2dEJQTlNYX3hxXy16SjFjR2FyOE9IZXVPaXd4T25CbVplUVJ3SExwd2ZJS2pqY3pJOEQzSnZodXhFY1cwNjRXdm5XWk9uVVRkWThNcFVlNEpsdkl4MW9rRUFSRGx6UW43eEtIeXN3ckpMWl8yZGNCbjRvYmxEUzFULXdKcFFIemc?oc=5",
-     "source": "News Mobile",
-     "published": "2026-12-20T12:37:51+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTU9KNFl1UjRTNGE2X2hpQ2VFU3FBRjNRMHI2Mlg4STZWWmZWeTVTRDhCYmlqWG1kbkRRU2R4UEIyTVlXYlY5ODRUc0htU0hYYlJXb2t4SDJDd0dhZGlCU0xhNzBTRTh2MHZ0QjhNNVQ2MHp4cHBNUURuYUtaTVYyTnNxblZZblZCTjF6UEFTUmpqNFNFNnh3VXlnNTh0RmJCZmxNbkNkV2M2THItcGsxNDVQNTZlc1c2ai1GNDhfeENaY0ttU2pRaWt5QzhxUmx0Ym1ldjRmSGxkMTh6RWQtZk53?oc=5",
+     "source": "The Star",
+     "published": "2026-12-20T12:07:00+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
      "tags": [
-      "AI",
+      "Breach",
       "APAC"
      ],
-     "also": []
-    },
-    {
-     "title": "Australia cyberattack: Home Affairs Department affected amid wave of hacks across nation",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOM0gyTkgtcWZ2NkExY0V0TTgweERvcHg4R1ZrZzE5em5RX0VCQ2VjenR2LW5DLW1MVVR5RFp6UTFETzZBaVRTSFdONnlqaTh3cDEwb0VJOWl6UFQ4bnJxWWtmRzVYVVF0eS00cksybTlLTnBDTU9wOWRfY2JzT1JKcUZuX2ZUZzQ1Y2c0aWowRHF6aEJTV0h0QmJTVEpYc0JXcS04RnEzWnFjTlctNnJXNGFURkE3NzFuU1QwMUJxS2xONFdpS20zUTl3?oc=5",
-     "source": "CNA",
-     "published": "2026-12-20T12:29:48+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC",
-      "Breach"
-     ],
      "also": [
-      "The Pioneer",
-      "The Annapurna Express",
-      "cwibc.co.id",
-      "Euronews.com",
-      "Yahoo News New Zealand",
-      "www.suaralandak.co.id",
-      "Al Jazeera",
-      "News9live",
-      "WE News English",
-      "DW.com",
-      "News of Bahrain",
-      "PUKmedia",
-      "Howl.link",
-      "Gulf News",
-      "MLQ.ai",
       "BusinessToday Malaysia",
-      "Modern Ghana"
+      "CNA"
      ]
-    },
-    {
-     "title": "Australia's Home Affairs department takes online forms offline after a cyberattack",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVlpjb3c3dTBlZnZrS3ZzTDBTeXluNUtjRldvWUgwakVUYW96UFJHcUtHYWpVYVlYQWtGaGk0Z2pOWVN4bmo0b3ZrVWlSWU9JNzIweGhQck42Mk1tLUJ6ZVpxWXJoNTZWSXdhY19hbGlUYXJlaXNLOF9kUTdyazhIb3dtWHhaRWNaM3dSVThGenBaWXFwdzE0R3dMNUtQSHpNRk1IS2RaY001eVNVNnc?oc=5",
-     "source": "Startup Fortune",
-     "published": "2026-12-20T11:58:16+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": [
-      "Latest news from Azerbaijan",
-      "Türkiye Today",
-      "India Today",
-      "NewsBytes",
-      "UA.NEWS",
-      "The Economic Times",
-      "The Straits Times",
-      "The Times of India",
-      "Reuters"
-     ]
-    },
-    {
-     "title": "Australia's Home Affairs probes cyber incident amid nationwide cyberattack surge",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWEdaMGNnLXMwV3BNUVdJMUNMb0MyODBxUUNsc2lDeE9TMi10UTJxalJrSGRMMklhekMyNFBCOXR0M2FNX2tNNm52d1RhRlJCWHJrck5iZmtueUdUa0VGTEdEYmlabEtKdzhhZk9QTjU4Y29NbnVFblJ3cnhQSVlHZTEzQlBSaDFPd0dKN3htdUZHSXZDWmNnUTVtQy1qNDhPdnRrVzhEWWN3Y3ozQlJ3S0hIOW1vZmMtTWhPYlF3aw?oc=5",
-     "source": "The Business Standard",
-     "published": "2026-12-20T11:50:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
     },
     {
      "title": "South Korea's Korea Hydro & Nuclear Power Suffers Cyberattack, Personal Data of 17,000 Employees Leaked; Nuclear Control Network Physically Isolated",
@@ -605,37 +657,6 @@
      "extra": "",
      "tags": [
       "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Ikea Singapore Reports Of Customer Data Breach Involving Third Party Vendor",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa2NqRlNfaFVGaEFrSjc5UHdGLWl0VmpPWndnU0NiX1o0b2Q3b1NoRHVNOGd4SnZjSkNNcnZOMUZwT2ZfUkZyQXJYa0U4UTl0SzNxa3J5Zzl0S1NsaFNOYVdFdHZ5Y1B3bGowZUlqRWF3ZHgzSnlFQmhBNXdycXJQNF8zYnAtaHd3bHRoM2ZHcTBhQ2V2SjBtSmo3RXp1aWdmZjA3bEVnZHBuYVN6b2JyQk1JcDJ1Z1hyaUZBMQ?oc=5",
-     "source": "BusinessToday Malaysia",
-     "published": "2026-12-20T10:49:41+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": [
-      "CNA"
-     ]
-    },
-    {
-     "title": "India's cricket board recovers Ksh57M stolen in cyberattack",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOTNSVEhLS1VMQmZUZkh0aVVsd0tTWHBkMjZNVGVXQW12eWtoWlpUYWhOZjRfNTZiRjdlTmx0bkNMRTNybVN6bVFuVlRNRHFabW9ZaTZQcnRVOXNNNVdhR0o2dUVFZDVPbUo1ZkZyaXdKVEFnUEs1LXNGUk9wLTU0OFpvaDF2TXZUVGV3T1ZLeUJkVFozeUJIVXBENEpqTFk?oc=5",
-     "source": "Citizen Digital",
-     "published": "2026-12-20T09:49:24+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
       "APAC"
      ],
      "also": []
@@ -655,11 +676,11 @@
      "also": []
     },
     {
-     "title": "Australia's Immigration Department Hit by Cyberattack as 60+ Organizations Face Security Breaches",
+     "title": "Biggest Cyber Attacks in India in 2026 From SBI and Tata Electronics to Kudankulam Leak and Bank of Baroda",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ29halBUeURjWFkwcFhPY2xDbDg3a3FCc2o3SjI2R0ZoYzkxai0xcVFjOUtVN3Vjd2VvcHNYSWthcEt6NmJFU2JfdzhEZ183ZjZ5WGJnQnkzVTRBaGR1dXFfc1VRNUMxVTZoaWJ1SHkxSmlSODRibzJRYnFDZERPdDBKUkRUejhLV3FkamRYeUNiV3Uya2o4QVBuS3hIMDhfRUpQdU9wNHQ4OEFxSkRwdFdNYk1IWWthQTZLZkV3?oc=5",
-     "source": "International Business Times, Singapore Edition",
-     "published": "2026-12-20T09:05:21+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORmw3QlpxdGd5TWdjcUE1OHdFV0pmMFpVRmwzNDhVWlNrY1ctRVd4emZhSThfcmdZNHRPam5tNUxzalNDdkM4Q3pNbEhMT2dKQklJVmhpakdXTUFZR2pybTBXbzFpb1FHWTQ5b2JfbHVRam9OVkxtemU4c0syQVZLY29qVHEtU3FiSU1uSk5XRkRjcnFwVVlpTHZuLXljX1U4b3J5MmRBU2xrc1NqakhUeXBKM1ZVMU9CMW9wLVFnNEx0UkRwb1U3X1k0aG01bHJRYm1aelhGTDZ5MGNzZlQ0THdkYw?oc=5",
+     "source": "Kotak Neo",
+     "published": "2026-12-20T09:04:35+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -667,10 +688,7 @@
       "Breach",
       "APAC"
      ],
-     "also": [
-      "Sahara Reporters",
-      "Sky News"
-     ]
+     "also": []
     },
     {
      "title": "Hackers 'steal' Christmas from Australian farmers.",
