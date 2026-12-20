@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T22:19:23+00:00",
+ "generated": "2026-12-20T01:10:20+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -521,26 +521,26 @@
      "extra": "",
      "tags": [],
      "also": []
-    },
-    {
-     "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-     "source": "BleepingComputer",
-     "published": "2026-12-18T22:41:27+00:00",
-     "date_only": false,
-     "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": []
     }
    ]
   },
   {
    "name": "APAC Watch",
    "stories": [
+    {
+     "title": "Australia’s Home Affairs Unit Hacked in Non-Stop Wave of Attacks",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR0ZhNTdsdGJ5V1VVYlZjREl6UE1td2JLSF9ubEFSaURmNGFjMzJmWmxzRHNMRmtEQUpNcC1aYnBrb2d0cHZycmFpWGN5MGFWczJiUHhHbF90MVk4a0tzMTBiUXFfVThTbFB1b1NwNDRrR3hpYnlUU19yUUYybXdfcmR6V21YZzlZSjBOSF9raFpTY3UtaEplZ1ZoWTg4T29tbTlhQ0NscTg2SXAzYVVxWGEzLVQ1Zw?oc=5",
+     "source": "Bloomberg",
+     "published": "2026-12-19T23:47:27+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
     {
      "title": "Wave of fresh cyberattacks exposes sensitive data across Europe, Australia",
      "subtitle": "",
@@ -732,32 +732,15 @@
      "also": []
     },
     {
-     "title": "The texts every Aussie needs to ignore after data leak by Woolworths and Australia Post",
+     "title": "North Korean Hackers Used Fake Firm in $6.3 Billion Binance Attack",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWFJVU3BmWTJEWUFudG44OUVLeUI5OHJaUEtTVE5yOFJXd1FlQ1QyQlQtT0dRb1B4U3JYTzFIdFd3YTczNHlXdWdLajQxM01rTVJka2JqMVI1SDdzVVpnbXpjbU5UVFM5ZWpwdDdIb3g3aWdfdDNCRGlJODNlTFhCd3dtc2E2RzBGN0Nj?oc=5",
-     "source": "Daily Mail",
-     "published": "2026-12-19T06:30:32+00:00",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZFM3NGduUHVGQXV4UE9pUTRTbnF1bTdQSllpbUFVOWJTMEJHU1l3RDBOOHRkcUZ2MlR5OE1jaGJCVGwwMnlQZ1czNGNHQWhsbU9UUjRHdThRVW5adE51Wm9VM2Z3bE5kR2JlSE1uSnJGcGdpVWJQNkVaV29YdENRdDNzRFBScGI0YXZqN0FDQ1YzbUZieWJoTWd5OFVHMllQeGtSTWxB0gGrAUFVX3lxTE9MSXJpVEVXREUzZ0VMTkdlc0xEOGVjYUViTjBjRVk1QUVibTRBZWRYWVJvNFZGcFZXeE9mb255VlFSN1NmQmxfU2pTa1otZUNXbEtuTDA5aDBnZDZHczFLVnBMSHBfRXNqeE8yZ09TVzd1Q0hqejFtbzB5cy1LcThRV01aQjhHS2tsbGFqdzYwNlA3d093eVdRRFYyU0V4ZE1MeDNrTXJjQWFGZw?oc=5",
+     "source": "CoinTrust",
+     "published": "2026-12-19T06:29:27+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxObWJKclliMEZSeEw1Mjh0V2VubUZqVDNzNjNRVEl4Z1hzaEY2Xzg1UEFEYUJfY2RKRmUwOGhLSFl2X05RaVhabHN6MjZ5bmFqMWhPUVg2TjlWS2RRbnpmenRCVnRhWmVITmVhZXBmTmdXSFNJal9SZmh1Q0kwVmc5eHE2aTItQlVyU3FmZFd3WjlqeHZiSzdUV01KcXBlZGYyNUYxOE12VWktOTRWbHc1NzdSUTR1WF8wVERodTU0em9mLTJ3VjNhZXF6TEJZSnFBeEZrdzNrWXNYNEctSUhfRGQwTFhvblYzOTBhbUw1dFZ2bEwxWVppX09DTmxUa3JLb1pqam1pRFl5RG1LN0VPazh5R2JCMHA3?oc=5",
-     "source": "sharonherald.com",
-     "published": "2026-12-19T05:40:52+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
+     "tags": [],
      "also": []
     }
    ]
