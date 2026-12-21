@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T22:34:20+00:00",
+ "generated": "2026-12-21T02:21:06+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -491,6 +491,80 @@
    "name": "APAC Watch",
    "stories": [
     {
+     "title": "South Korea: Cyberattack on HRD Korea Government Portals Exposes Personal Data of 80,839 Users",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZi1uXzhWN1B6MDNfcm9XU3BhLVAyNlpvNDJLTzNZNXBCRlFSOURvbEJRYm4wRXNNODZEX1JLTmtjaUV1Z0Q1WlVDbjRsZnM0ZDVwd3dGTUczQ2NnZVRIeE5tSUVIZW1SdEYwSENxT0FFbEdhTjRaUnB0X0JmNG9tNGhZS25iUFhSQmRXd01FUUNFemhsVENkcWxNYUhycjhWLXY1REFwZkJjemFZLWRJSEx6ZlR4S2JhQnM3OUxn?oc=5",
+     "source": "KarloBag.eu",
+     "published": "2026-12-21T01:31:39+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Ikea Singapore customer data exposed in breach involving third-party vendor Yotpo",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOemJpaHZEd1VYcHVoMnhxWlpsbGJkQnZRYlhSY0Q0Mk5ocEVUQ0ZNaDFKRkxHcnhEeGtPVzEyY3BOZzNNSnplYnJIYTRYbXQ5NzU0NFMyRHBnQmgzUXpfLVhNSUpQVTBoemIyMzNmMmtqbTJpU1R0NXlxcFpIUl9ZUmwzNmxVTVV3YVNKMUZyMjNEMTlUWkpzLTZNMkR1djlNX0pza1Fqbw?oc=5",
+     "source": "CNA",
+     "published": "2026-12-21T01:10:41+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": [
+      "The Star",
+      "BusinessToday Malaysia"
+     ]
+    },
+    {
+     "title": "Singapore’s Aspial Lifestyle confirms app user data extracted in suspected cyberattack",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWHZtZlpLU1g0cVVvQTAxWGdIRkNSaktYVVhmeUZNY1RnNkJIZzRnOEk2a0VXZmNjY21fTzFIQ19jR0prNWJWS2xnUDhub0QtUm5mQTlqTVFXUmxfVFdqLWFYbklwaWRyZ1RXU3hiTmI0S1phdlJQYkx0ODFYQ0hUNjRhRWprSXl6QV9VQ1kxUEtLNEFuRDNqd2owZzJJUWJzNkdHQ3FiV3J3UlpqekgwcVgxWGtQOHE4SlFuVWhsOFRmZmZoWFlYX0NWN3JYNTJhT25oOWpQVnB2RlHSAeABQVVfeXFMT2R5VVdJRmFYMkR6UWxSNm1QSm5qTDhmUkwwRnVyVHpveFptVGhKQ19uNWNSQkVOQVVBdzZRNVd0MldEVVpFUGRBTjRNVVZzOFJSS3NwYjNteTBVNERWS1RiTW9tSGVIT0RCMWJJdlNYR3VwVUUwVnJFcmVLRlpyMWprUjBnUWltQlBMbktfeWVhc0gtVkJKRUJ1R0luME4wN1l0S2l5QUJwR1pNM2Eyc201Q2ppbkRIM3pfa1hzMnVMa3ZqakRtanl4N1c2TUlSaElOTmRsUkdUbG1hNFk3LXg?oc=5",
+     "source": "Moneycontrol.com",
+     "published": "2026-12-21T00:27:34+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Hackers expose weak links in India's banking",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMjZwcnFUS19JblV4Q3k0TzBXTHpHYmN3ZDg2Mlo2cjd3ZWRiRmxhNTBRdzRUcFNVYlhpMmtvdTN0LU1yZ3JDMkhvU3FfUk80Q1YySmxrVHMzekhxdzVmaFIzLTl3Zkcxc1pIWXNTSVQ4Q2JQc2pPYjRBNVFrVld2NjZBd2Jja3AwZVpiRWlvdnVveV9QNHMwOTlEOXZNaXp4Z2x3VHdONWhfNEN4T3d5WXlfM2s0bEZLY0duMUpnTWtKQdIBxwFBVV95cUxNd0JFZEUyU2JQcVRzNW9Mdjhhb2psdGs1LTE3allfb1hFUnhlV0xsUFJqNjgzZnJjZ01DRzVlcGNHbE1GdEk5V1ktalZJcjl2ZmFxN3otUmYtbVJMUGt3Ul9jZmYxTGdQRzRnSW5Vbjc0bVQ1SnJ1dTlIN2M3SFpXdExOZGNZeXlwN2FiRDN3aXRUZFhqc3ptUHYxbkdhelpIZWFzUFprMlVhLXU4d1RocFU4VVlQd3hYVktBZDFpcGlJQi03a2dR?oc=5",
+     "source": "Livemint",
+     "published": "2026-12-21T00:20:29+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Australia’s Cyber Hackers Don’t Take Weekends Off",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ1R6RE5FV0haZGhNX3ZiOHBpWTBwUHFXdG91QjJhamFLU0FfVkc4SklaaE1VVTM2Y3U4RW5HLXp2ZllDcFNzUmdvVm1sdjdqcUpheUstQ181ZnBpVGl3WlVnU2tEd1h0c3RnU3owV244T191VlYwTGQ1d0lhaGVnZFFuU0NIM0ZTNkIySGllbi0tNlBnWVE?oc=5",
+     "source": "Bloomberg.com",
+     "published": "2026-12-20T21:48:57+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
      "title": "Cyberattack targets Australia’s Department of Home Affairs",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WOUI1eFN3cGU3Y0p4bjZtWlZ3MWhZVTg2dUlzMlBZNG9nNHRPU3dSa0Vyb0JkUXF6RHZfM3UzSFpNVlQ5ZkM0eEZyRDhvZ1daVXpv?oc=5",
@@ -511,12 +585,12 @@
       "The News International",
       "Sada Elbalad English",
       "CNA",
+      "bdglobaltimes.com",
       "Startup Fortune",
       "The Business Standard",
       "The Pioneer",
       "The Annapurna Express",
-      "Euronews.com",
-      "Latest news from Azerbaijan",
+      "Euronews",
       "Yahoo News New Zealand",
       "www.suaralandak.co.id",
       "Al Jazeera",
@@ -527,12 +601,11 @@
       "News of Bahrain",
       "PUKmedia",
       "WION",
+      "The New Indian Express",
       "MLQ.ai",
       "BusinessToday Malaysia",
       "UA.NEWS",
-      "The Economic Times",
-      "The Straits Times",
-      "The Times of India"
+      "The Economic Times"
      ]
     },
     {
@@ -565,6 +638,23 @@
      "also": []
     },
     {
+     "title": "BCCI says $436,000 recovered after $10m India bank cyberattack",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5ckpvQlJmWDlGQ0cycVNWVHVlcUplbEpueFhhRHJLR0FRNUt0UnFvSGlRRDFPOVUwTVFXSXlOTF9CYUN5djFEUTh0SVMtbVdIZ0VZb2ZfbE5tRko0SWpabHFWelNtLUFHWGhtRWxpWHhMUQ?oc=5",
+     "source": "New Age BD",
+     "published": "2026-12-20T18:00:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": [
+      "Al Jazeera",
+      "Business Recorder"
+     ]
+    },
+    {
      "title": "Cyberattack Hits Australian Home Affairs Dept as Hackers Target Over 90 Organisations",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13cHRBNEMxc2l5SmZ3Z2tHV0kyOXFubDVkUVZ2SktoMGFlOVlhSmNXcXhKM1g0YmdrQ043TUdXbzI4WkQwT1BFckRUWVRFWXpTVEtwYldwUTF5amdTZ0syVGQyWUI0SlBHbnY4ZEYxUlVhd015QXQ0Z3N1S3ZSZw?oc=5",
@@ -575,23 +665,6 @@
      "extra": "",
      "tags": [],
      "also": []
-    },
-    {
-     "title": "India cricket board says funds recovered after bank cyberattack",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSy00OTlGRGdKcS01Sy12ajliam1KclIxRk1zZ0VnZ1JjS1JBVE5IZVNhbkg2MlBtOGFZM0VTdkdPLU5DcnZEdjZ3ejM5ZW82MERtTllhQlVib2tzTXAtNVlaZHJWQzh0N0ludVR0a1M4VFZYX1piUV9sVE1Eal9uWlkzQVppdkZsazVQazRMQ2Z1dXBCVjJJSGVfOUM4NzBKWWVjMUlHWk5sRzDSAbABQVVfeXFMTzA3aEJ4cWtPbWR1c1JWZTZLM0VLSmJPaWRGZEx5OFEtaFk1anJHbmNlYWxZVmRPaF9hS1hsOElPLWZzblc5RkNaMVU2V05jZXptZGdRblVTcExwRkRDQnRfQ2htdXF5cDd5YW5vS2htTnNjR3IwVEZZUkJobmZ4d3JrVERDendVcDV2d0FIUE1IRjdScTR1ZlJwTDBuY1RxS0k0V2ZNMGVWT1MzUlB5N0c?oc=5",
-     "source": "Al Jazeera",
-     "published": "2026-12-20T14:37:32+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": [
-      "Business Recorder",
-      "Khaleej Times"
-     ]
     },
     {
      "title": "Woolworths Cyberattack Disrupts Australian Grocery Supply Chains",
@@ -626,6 +699,20 @@
      ]
     },
     {
+     "title": "Hackers steal 50,000 digital keys, India second worst hit",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOREZJb0hQbDk0aE5jQ2hGbXN2RW1kT2FMWTh2NlA4RWc5N2Nsd1c0bWJhSDJSTEZjaTR6NHFRclRRcUZHOVdPZUJ1TVpGQjdqWjhKcG9TT0E1eTBaUERLRktxVW1qdEpxU2txQzdTclBRMWdLbkFFUW1LOFBidkN1UjVyQ0xKbFB0UHE2cldJdFd2MFk?oc=5",
+     "source": "India Business Trade",
+     "published": "2026-12-20T12:53:47+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
      "title": "South Korea is planning a major crackdown on cybercrime, proposing tou",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeF9NaW0xWEpKZ2VveDNqbERzZ21GTW0zVHhlZUhfN0FWYUJxbURrV2RCMHZVNjloWGxpeVhwRGpITml0RHZFeGY2YjRNYkxZUnVVMXl1ZENEYklqV2g4allrTjh1YU9MOEw4QmtKQjFISFNoS0pydDZ6dExFbDVidlVlYWJCSzlqVWNxYXJTS3dnNFNMQk1Ucg?oc=5",
@@ -640,24 +727,6 @@
      "also": []
     },
     {
-     "title": "IKEA customer info in Singapore exposed after data breach at third-party vendor Yotpo",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTU9KNFl1UjRTNGE2X2hpQ2VFU3FBRjNRMHI2Mlg4STZWWmZWeTVTRDhCYmlqWG1kbkRRU2R4UEIyTVlXYlY5ODRUc0htU0hYYlJXb2t4SDJDd0dhZGlCU0xhNzBTRTh2MHZ0QjhNNVQ2MHp4cHBNUURuYUtaTVYyTnNxblZZblZCTjF6UEFTUmpqNFNFNnh3VXlnNTh0RmJCZmxNbkNkV2M2THItcGsxNDVQNTZlc1c2ai1GNDhfeENaY0ttU2pRaWt5QzhxUmx0Ym1ldjRmSGxkMTh6RWQtZk53?oc=5",
-     "source": "The Star",
-     "published": "2026-12-20T12:07:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": [
-      "BusinessToday Malaysia",
-      "CNA"
-     ]
-    },
-    {
      "title": "South Korea's Korea Hydro & Nuclear Power Suffers Cyberattack, Personal Data of 17,000 Employees Leaked; Nuclear Control Network Physically Isolated",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tUTVxTkdJaGNpdjd6eFFKM3BKb25MaTVnV01RRFdtb21DWlpSdlFmYUtha3NtbGhRa3pkdGhBV3BmTXp6T21VM1FZckpjZEZRQmMtbENaV01VTWdPMU1HS1QzRHlQRi1yd3lGS0dNSmZQdGFsWUE?oc=5",
@@ -668,76 +737,6 @@
      "extra": "",
      "tags": [
       "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Empty shelves, food purchases on hold: a group of hackers is stealing Christmas from Australia",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQmx4T0lBdUQtV3NERllYbGNtOFQxdkFSLWphZHp5ZTlOeUxCT2psY0VaNldBa1NfVE1IbERHZzNXMTdvUGRYZXV6ZlRocFpQOVF1QTdzRkl6b2lfTUFoUUJGVXdHTE9NUHd0Q1h4VnRxQnBzUXcwUnZWdjlsaDRZV0VIZUVKX29hQnJHUlc4Y1NYeWZZSi1GVUctTVhZZDVwM3VJdmJiUTBNMzVPaV9mWUdSWVdrN1prWUtHQlhpcHp2bmN5UkRZOU9zaVhRWHpDZUFBV2FLbEM4N3hGMUxDUUM4aFlDcEZwS3c?oc=5",
-     "source": "la Repubblica",
-     "published": "2026-12-20T11:23:49+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Cyberattack on Bank of Maharashtra results in 92.5 crore rupees fraud from corporate accounts - India Today",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRGxWYmprUlE1WVRLQzJnZ2dKWUtGNXktM3oyenRCMF9EUm0wUHFuSXpmYVA4ZW9PQnppZ0pVdVFaeDZvUG1BWlpNemFYV3MwRkJndFNrNVN1RlNvc3JXNjBTOHFuVzVOckpIc2NIWWRXUFhvbXI2clZIenp2eXpWclhOcUdFR1Vyajl1eU9Wbmp2dldBWkhpa0w2cnI3YXh5bW9mb3pVR05sZ1hBU3ZOSTd4T0VCYlpsaGZUQmI4ejVNV1VpTmhSUDZXY9IB0AFBVV95cUxQNnhNWXl6WDFBM2NzUENpaGloVGdBVmJubXdzaG9ybHhkTHFuOEJ6enBiX09BcjlCV0ZrYWxxa1JNVmF1RklrQVQtdU4zVjJmU0s2YjBObWE3ZU9oUGliQjhaR3pwZlRMczIxaTEzamd3a05kbURscHpfWWlLVy16ZWRjdGZMVXVaaG1YdHZqdDRsRGNUT0RyZ1J0MW9JUlllRWFPaXRsNk1tamg4WUpKd3pITzhpRnJkN3AxbG1nemt5UTNLOUxoZGNhTEFITmpJ?oc=5",
-     "source": "India Today",
-     "published": "2026-12-20T09:27:59+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Biggest Cyber Attacks in India in 2026 From SBI and Tata Electronics to Kudankulam Leak and Bank of Baroda",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORmw3QlpxdGd5TWdjcUE1OHdFV0pmMFpVRmwzNDhVWlNrY1ctRVd4emZhSThfcmdZNHRPam5tNUxzalNDdkM4Q3pNbEhMT2dKQklJVmhpakdXTUFZR2pybTBXbzFpb1FHWTQ5b2JfbHVRam9OVkxtemU4c0syQVZLY29qVHEtU3FiSU1uSk5XRkRjcnFwVVlpTHZuLXljX1U4b3J5MmRBU2xrc1NqakhUeXBKM1ZVMU9CMW9wLVFnNEx0UkRwb1U3X1k0aG01bHJRYm1aelhGTDZ5MGNzZlQ0THdkYw?oc=5",
-     "source": "Kotak Neo",
-     "published": "2026-12-20T09:04:35+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Hackers 'steal' Christmas from Australian farmers.",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE82QW90QXM3d0VEOU11bDlJaGtZTDBjRnhIeFVVNnY0Y2JjWlh2QnUxQ3pZY0pJRThrMVNPekVnYWgwOGxVRlVGSkVaczdnc1lkRjU5TWhQMmRvcXdCbEFSSlM2UnB5TjhzaV9JMG5qZmVJaS1KN1J6Tl90R0M?oc=5",
-     "source": "Vietnam.vn",
-     "published": "2026-12-20T08:48:58+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Australia’s hacking crisis a sign of AI future to come",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTnQtemRoMC00OWxabExpUHBSODNSR0RtLXNOTlhTRkRtQUJjdDB3b0dMYWJzcHkzdlVQWF82ZVc1WlNYZGJFODFEMDl3cndETFoxOUlRbmo4X0tBcHI1RXZHWnZoRmZjdVVSOEVkLV9zU1c1LWYyNFZWTWxqR3FtTHMzUl9yQ0dpZEg2eWFXZVVRMjhaczVtU3pBcUhQT3NucEJtazhiQno3bFk?oc=5",
-     "source": "Qatar Tribune",
-     "published": "2026-12-20T08:34:14+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "AI",
       "APAC"
      ],
      "also": []
@@ -860,6 +859,18 @@
    "name": "Government Advisories",
    "stories": [
     {
+     "title": "ChromeOS Multiple Vulnerabilities",
+     "subtitle": "",
+     "link": "https://www.hkcert.org/security-bulletin/chromeos-multiple-vulnerabilities_20261221",
+     "source": "HKCERT",
+     "published": "2026-12-21T03:00:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
      "subtitle": "",
      "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
@@ -871,54 +882,6 @@
      "tags": [
       "Exploited"
      ],
-     "also": []
-    },
-    {
-     "title": "Google Chrome Multiple Vulnerabilities",
-     "subtitle": "",
-     "link": "https://www.hkcert.org/security-bulletin/google-chrome-multiple-vulnerabilities_20261218",
-     "source": "HKCERT",
-     "published": "2026-12-18T01:00:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Node.js Remote Code Execution Vulnerability",
-     "subtitle": "",
-     "link": "https://www.hkcert.org/security-bulletin/node-js-remote-code-execution-vulnerability_20261218",
-     "source": "HKCERT",
-     "published": "2026-12-18T01:00:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "PHP Multiple Vulnerabilities",
-     "subtitle": "",
-     "link": "https://www.hkcert.org/security-bulletin/php-multiple-vulnerabilities_20261218",
-     "source": "HKCERT",
-     "published": "2026-12-18T01:00:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "VMWare Products Multiple Vulnerabilities",
-     "subtitle": "",
-     "link": "https://www.hkcert.org/security-bulletin/vmware-products-multiple-vulnerabilities_20261218",
-     "source": "HKCERT",
-     "published": "2026-12-18T01:00:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
      "also": []
     }
    ]
