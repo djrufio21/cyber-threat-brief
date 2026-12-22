@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T19:13:41+00:00",
+ "generated": "2026-12-22T01:37:51+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -435,7 +435,87 @@
    "name": "Breaking Threats",
    "stories": [
     {
-     "title": "AI-Powered ARTEX attacks target US chipmakers, federal agencies",
+     "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+     "subtitle": "",
+     "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+     "source": "Krebs on Security",
+     "published": "2026-12-21T23:05:56+00:00",
+     "date_only": false,
+     "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime…",
+     "extra": "",
+     "tags": [
+      "Ransomware"
+     ],
+     "also": []
+    },
+    {
+     "title": "Yazio data breach exposes personal data of 26.5 million users",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+     "source": "BleepingComputer",
+     "published": "2026-12-21T23:00:16+00:00",
+     "date_only": false,
+     "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
+     "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+     "subtitle": "",
+     "link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+     "source": "Dark Reading",
+     "published": "2026-12-21T21:48:37+00:00",
+     "date_only": false,
+     "summary": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
+     "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
+     "subtitle": "",
+     "link": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
+     "source": "The Record",
+     "published": "2026-12-21T21:20:00+00:00",
+     "date_only": false,
+     "summary": "Two men who already face prosecution in France for cybercrimes have been named in an unsealed U.S. indictment that details their participation in the ShinyHunters gang and the BreachForums forum.",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+     "source": "BleepingComputer",
+     "published": "2026-12-21T21:02:55+00:00",
+     "date_only": false,
+     "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": []
+    },
+    {
+     "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+     "subtitle": "",
+     "link": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
+     "source": "Dark Reading",
+     "published": "2026-12-21T19:31:58+00:00",
+     "date_only": false,
+     "summary": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
      "subtitle": "",
      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
      "source": "BleepingComputer",
@@ -556,9 +636,9 @@
      "also": []
     },
     {
-     "title": "Coinbase data breach exposes customer KYC verification information",
+     "title": "Coinbase discloses vendor data breach exposing KYC verification info",
      "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+     "link": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
      "source": "BleepingComputer",
      "published": "2026-12-21T15:26:55+00:00",
      "date_only": false,
@@ -691,332 +771,30 @@
       "AI"
      ],
      "also": []
-    },
-    {
-     "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-     "source": "The Hacker News",
-     "published": "2026-12-21T12:21:36+00:00",
-     "date_only": false,
-     "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
-     "subtitle": "",
-     "link": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
-     "source": "Dark Reading",
-     "published": "2026-12-21T11:30:35+00:00",
-     "date_only": false,
-     "summary": "Hollie Hennessy of Omdia explains why air gapping and legacy defenses no longer protect OT environments, and how AI, weak visibility and slow identity management adoption widen security gaps.",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-     "source": "The Hacker News",
-     "published": "2026-12-21T11:30:25+00:00",
-     "date_only": false,
-     "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Your Post-Quantum Migration Needs Five Deadlines",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
-     "source": "The Hacker News",
-     "published": "2026-12-21T11:30:00+00:00",
-     "date_only": false,
-     "summary": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical…",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
-     "source": "SecurityWeek",
-     "published": "2026-12-21T11:17:50+00:00",
-     "date_only": false,
-     "summary": "OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude. The post OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities appeared first on…",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
-     "subtitle": "",
-     "link": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
-     "source": "Dark Reading",
-     "published": "2026-12-21T11:14:11+00:00",
-     "date_only": false,
-     "summary": "Theresa Lanowitz of Omdia explains how AI accelerates vulnerability exploitation, why traditional pen testing falls short and how continuous, outcome-driven security builds true cyber resilience.",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
     }
    ]
   },
   {
    "name": "APAC Watch",
-   "stories": [
-    {
-     "title": "Australia’s home affairs unit hacked in non-stop wave of attacks",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVGw1dE40V3VhbUU4N2kwUGNZVWdKdllrWEVxY2lVWFFnUmNVbTlFSkdZbWxKT2d6aDFCLXB5NTc3VV8zaWd4LVB4N2haNUdlQXY1dEM1QVVEcTVnMjAtTEJNSFg3eS01bGoyU0I2V0JIVm4tcmtQNjQ2ZU9WeUpmdmRMdzJ4cXpoLUFONXNpVUlUWHNoY1pGeXVKRWhnV084Xzl0aEhWc0VBcDYtYk9R?oc=5",
-     "source": "Moneyweb",
-     "published": "2026-12-21T19:08:12+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": [
-      "BBN Times"
-     ]
-    },
-    {
-     "title": "Australia's department for national security hit by cyber attack",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUW93eFJQMzdYZUVsYzE4aXJBeExMVE13cUd5T0tnQm5NSmxUQXJZMnpfM29pYS1WMklqR0lXN0RLQjd2b0pRTVhHNDlwZ2M5eDN5WjVteVBEclMycWJUOUQ4TkM3VXJUY1VSOVVqZ25QQVJPS1JORkRZaDVuamdLU3BwWHFYQm5fNHZEN2tDTU82bERQbXNPVTJBQllsdmNV?oc=5",
-     "source": "Sky News",
-     "published": "2026-12-21T18:30:14+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "MUFG Bank Issues Urgent Warning to iPhone Users in Japan: Malware Infection Possible Just by Viewing Ads",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uOExBc3l3X3RIbHp6YWJqVEx2QTNxbjJqb0UtbVoyLVJ2TlViTVd2S0JHaHM0VVZJa1F3N1IyTjZQdUFFSTVsRXBlUDFwdEJhVVhJaVRYMHlDaDlNeGNEX2NIMmVoQlZNLUlfdWp4bUFYTEQzN0E?oc=5",
-     "source": "BigGo Finance",
-     "published": "2026-12-21T18:15:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "India Inc's Cyber Scare: Ransomware Hits Shree Renuka Sugars; Welspun Flags Server Breach",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbHRQVFBYRUJhV1ZZS0V4MjNhU2l0b1RWcUhuZ2E1NklPNEUyQzktSi13NnRTUE9zclZTVzdxQTdYaHd2ei1MSFBweGFyaDROWVU1cnlZanRfdWFRWTRVdjQ2TWRKX3BHVHZPWWVnZ1U3MDJxRXRtaHUxR0FTdGstZVZBVVBFQTJ5QmlKcFg2U21hU2NvajJlb040aE14WVBva1lOS0FYOXNyT2ZzV3BYbnBzWGFjOGVGTGJWcEdUTVpCS0xqZURCZ1hua9IB0wFBVV95cUxNanZhc2ZIa0xBZjhWaVZna3lZX1owSWdpb0c0QkxvYnhrRTk3SWY4X1pGNFB1OE5tQlB1MVBSYS1iUTlxYWp1LVdLTE9JemdqNmlJY2tuMXZaZ2VCSDlCanBNX0R3TS1EX3hBbHFJSkdMODV1c21ac2pOdndwejA4bWlaUmpDZV80dk55NElzaWltNlBXWGNfaENKYVhjSTFWbUNBMUMxekhQZ2NlS1dSaC1fRHJGOFdEMXl6MU1JX1FZMXFKZmxpZlVYMV9SSTdCRVlV?oc=5",
-     "source": "NDTV Profit",
-     "published": "2026-12-21T17:31:43+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Ransomware",
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Australia Home Affairs Cyberattack Follows Wave of Major Breaches",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQY2tKY0lsZVNQWklyNTV1Unc4Y0FNeFdjY3JGU3ZqUmRLckJ3VjA0NEYxYUgwRjNqSWZ0Rm1Wd2s5eDdLVktxTHBGTGp4X1hBeUJnNjEzUUkycDh6aGF5Z2NoV0Q2S3JEMGIzRk0ycWxTbzVvXzl3ZVIzNnJiN0ZnVmZUWHdFZ05IZHlxdXVJMk16OGJVTWJFcm5oS3FjTVJ0YmUtZDQ1WUtmQS1zX0xHWkFBRk1kRTg?oc=5",
-     "source": "Security Today",
-     "published": "2026-12-21T16:52:09+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": [
-      "Sakshi Post"
-     ]
-    },
-    {
-     "title": "​Bank of India halts Uganda mobile banking DMZ operation after attempted cyberattack",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNGxtenowMUlvS0dRNEp6TEE5NWdzNVh2QTdXelJXbFk2dnBfZkVXNXdRbDZmVFUyc3BQUjE2U3RsWWw1eXdSNlNSUndtZ1lYbHBMY1R2ZU5ZNWxaTUluTkhNdjA0N2s3UUM3aHgzZjEySnhTMndnZ3JMdTl5NHJIcWZ6S1I0Y0FhdzRlRXFBdnRBQXl0a3RXMkRMNlhkNUp2eE95aQ?oc=5",
-     "source": "The 420.in",
-     "published": "2026-12-21T15:19:58+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "National Australia Bank stock: Second cyberattack disrupts online banking",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRVVXeUlPVEM5dzhQR2pGVi1JLVBucEtZQzVNZ2dRVVowMVA4cWxWak5jQVNnYjNNZWw0M0Q1Z3FqWF9ncEliMGFLejRpaWt3TWVMQlRLYTQzUWlOeGFxM1Q3dHAzcENCYUYyNl9OdGRLY1FHai1NR0JDLUhIdDQ5UU5OV1RTODR3N0YxRDFPTmpRMk9odUNwRlBldHJUOGZLVzZyWlJ0NUdQU1JOdHMtbUFvVjBNc3R0d3JHVEZHemc0Z2FvdExlWUc4NjdDNXJC?oc=5",
-     "source": "AD HOC NEWS",
-     "published": "2026-12-21T14:13:25+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Bank of Maharashtra Cyberattack: Should India Turn to Bitcoin?",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYXJKNmxlRzBjTEVLTEZDeEgwTkdxUDRmbm0yQmQ0NGtaMnFULUdkYnZMcDl2cGlXS2RjOS11WElLTXE1aDUtQVdrOXl5Q2xick9EMUxMZlRwN0Zpa1JHWWNveGloMmZWN2tDMTU1TmJ6NnBoQi1yOG40N1ZqTkpuR1JvMHEyUUdZcHY0?oc=5",
-     "source": "CoinGabbar",
-     "published": "2026-12-21T12:33:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Cash deliveries to grind to a halt across Australia amid cyberattacks",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN19pcmRfMjcxRkpQTjgxTmZMN1ZURHEzU1F5azRQalRlLTJCZ0daUnlPbHQxblZ4NDhVZVNlQ0g1eHdrbEo0dG92Tk50MER4a3pwc2pQV3owTVlhLWM5OUZLWkRmS3JoLTZrcmNrM2UybV9MczBaVTRvazJwbFVFdU1EV1RwR3ZfRVdORG9ua3FQNGRDSXQ3aGFKQ2lfQzRQRlN6TS1MMnA2c19FOGNqY1VrVGlfa3NxSFcwdGlzUFpEYndRcHJYWQ?oc=5",
-     "source": "Daily Mail",
-     "published": "2026-12-21T12:16:14+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Australia’s Growing Data Breach Risks Raise Questions About Personal Information Exposure",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORXNlYWgybXRCczU5Q3JSSHprM2k4WnA3cEJ3bUdCZk5sbk9UdkpZSmVGNTM4Z2xWVFNQdzhfc05wQTh3MUc4RF9DNzdZRWpiQkQ2S1FoZkFQZDBfZ29KLVdoVkk0dUdPdXNCbjdxTTRCN3h4ZUJsWExjd2ZIY1dPT3ByNnM2THNUZGN5Y1ZsUllQTkNZN0N2WVNhZjVKdEU3VkVrR3NpWjByU19VRjZHSjVWTXNFaXpGQzlKb2JaWkhCRHc?oc=5",
-     "source": "Tech Business News",
-     "published": "2026-12-21T10:55:29+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Cyberattack Targets Australia’s Home Affairs Department, US Senate Moves to Tighten Chip Export Controls",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaVpmUXdXMmhGZ2dzSWFZUEJlbEh1b3laZlFaTTU1clI3dUhGQnlnT3o4X0ZrWXFNNGxlLV83UmxFdkF3RTRFMWpOTjl6b3hicFBzUVpESHRueXczNEdoNmdJRXp0MEhLNkFULWFDNk5oWm9BazdoNXB2cG5fQTJQYzIyLXV6WkhTV0Nya0phSnE2VlV6dmtvTTlINXNzR2FKNTZhZVdvbzBpY2pu?oc=5",
-     "source": "jeevanutsahnews.in",
-     "published": "2026-12-21T10:36:15+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": [
-      "Cybernews",
-      "https://newsalert.com.pk/",
-      "Daily Observer",
-      "Tempo.co English",
-      "Dialogue Pakistan",
-      "DW.com",
-      "سانا",
-      "The Daily Star"
-     ]
-    },
-    {
-     "title": "South Korea's nuclear operator says hackers accessed data of 17,000 employees",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMlpqVE5zLVlJMkZHMkpGeWZjUzZzdkpHeWdwb09saTlycjROQ3FuZVJDMmJfU0xGc3Azd3BnZ2xOeHNkUmdPZzNwVUk1SUlmNTJZSElrMms2dGtjZlRWQUVOdUlJdDJTS2xPLXVWbFN5SThFUzI2TExhS2p4TVh2LVprTzkzdk1oOEZjckZkQnJidzRvbzRyNmJCYkJ5TGdINkhN?oc=5",
-     "source": "CEO Economy",
-     "published": "2026-12-21T09:23:18+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Ikea Singapore becomes third local retailer hit by Yotpo data breach",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMklsM2tfTktCSGJZQXk0bFd0dDJmR2h5Nm5MZHBCX2c1X2twd1M5aDl6WklrbGNXdVloOGZtemdRb0tjX3N1RDg5TTlEWExCOEgwZnVrX1lOVFk4ZmhHUkI2S2k5eDNxWWwwcEFKcXc4ZndjNzF1QTBheEE1cEdTSE1iRnQxTjk5bGhKM0Z2MjBTWkk4cXk3MzRldDEzU2lLS3RrZHc3OE5TVWhrM29QeGRRMA?oc=5",
-     "source": "The Online Citizen",
-     "published": "2026-12-21T09:21:35+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Rolex Australia Data Breach May Expose Names and Addresses",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83a2pmRzlwcjc1TDU0a2Vfd1dGTFNBRy1RV2Z5UEJIamtVUzh1dUhGZERPTjB5SFJCejQ5VWNySktLWE1HNmdhZk9Od0NVUkQxSngwa0p3YVplU2xRaU9wUkhPcw?oc=5",
-     "source": "SQ Magazine",
-     "published": "2026-12-21T09:20:34+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC",
-      "Phishing"
-     ],
-     "also": [
-      "CyberSecurityNews",
-      "GBHackers News",
-      "Cyber Press",
-      "DMARGE"
-     ]
-    },
-    {
-     "title": "How hackers drained the Bank of Maharashtra in India",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5xWmhNRUowQUVJdzl6UzIwdHpWaklqZ0lBVThwOG8zNEtmcW5PTDJjY0MwWFRIYzNPVlcyZTZ1REVZaE1SMUc3VUF3eWtqUXV2b1ZYZw?oc=5",
-     "source": "bdnews24.com",
-     "published": "2026-12-21T09:05:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    }
-   ]
+   "stories": []
   },
   {
    "name": "Threat Research",
    "stories": [
+    {
+     "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+     "subtitle": "",
+     "link": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
+     "source": "Unit 42",
+     "published": "2026-12-21T22:15:05+00:00",
+     "date_only": false,
+     "summary": "We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies. The post Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive…",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": []
+    },
     {
      "title": "21st December– Threat Intelligence Report",
      "subtitle": "",
@@ -1181,20 +959,6 @@
      "summary": "Our analysis of 16 malicious Open VSX Solidity extensions using Ethereum smart contracts for C2 and JPEG-embedded Trojans loaded directly into memory. The post Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2…",
      "extra": "",
      "tags": [],
-     "also": []
-    },
-    {
-     "title": "Booba Project: A New Extortion Group Targeting Healthcare",
-     "subtitle": "",
-     "link": "https://unit42.paloaltonetworks.com/booba-project-extortion/",
-     "source": "Unit 42",
-     "published": "2026-12-14T23:00:26+00:00",
-     "date_only": false,
-     "summary": "Unit 42 analyzes a rising extortion threat hitting medical groups. Discover why reactive recovery fails and how to protect patient data. The post Booba Project: A New Extortion Group Targeting Healthcare appeared first on Unit 42 .",
-     "extra": "",
-     "tags": [
-      "Ransomware"
-     ],
      "also": []
     }
    ]
