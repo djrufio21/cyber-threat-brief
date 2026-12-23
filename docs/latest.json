@@ -1,9 +1,77 @@
 {
- "generated": "2026-12-23T17:58:14+00:00",
+ "generated": "2026-12-23T23:15:17+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
    "stories": [
+    {
+     "title": "CVE-2026-156442: Quantum CatDV",
+     "subtitle": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+     "source": "CISA KEV",
+     "published": "2026-12-23T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+     "extra": "US federal patch deadline 26 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Quantum",
+     "product": "CatDV",
+     "cve": "CVE-2026-156442",
+     "also": []
+    },
+    {
+     "title": "CVE-2026-156441: Quantum CatDV",
+     "subtitle": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+     "source": "CISA KEV",
+     "published": "2026-12-23T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain…",
+     "extra": "US federal patch deadline 26 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Quantum",
+     "product": "CatDV",
+     "cve": "CVE-2026-156441",
+     "also": []
+    },
+    {
+     "title": "CVE-2026-125615: Six Apart Movable Type",
+     "subtitle": "Six Apart Movable Type OS Command Injection Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+     "source": "CISA KEV",
+     "published": "2026-12-23T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+     "extra": "US federal patch deadline 26 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Six Apart",
+     "product": "Movable Type",
+     "cve": "CVE-2026-125615",
+     "also": []
+    },
+    {
+     "title": "CVE-2026-144980: Six Apart Movable Type",
+     "subtitle": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+     "source": "CISA KEV",
+     "published": "2026-12-23T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+     "extra": "US federal patch deadline 26 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Six Apart",
+     "product": "Movable Type",
+     "cve": "CVE-2026-144980",
+     "also": []
+    },
     {
      "title": "CVE-2026-138442: ServiceNow ServiceNow AI Platform",
      "subtitle": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
@@ -360,74 +428,6 @@
      "product": "FileMaker Server",
      "cve": "CVE-2026-86934",
      "also": []
-    },
-    {
-     "title": "CVE-2026-58072: Veeam Service Provider Console",
-     "subtitle": "Veeam Service Provider Console Path Traversal Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
-     "source": "CISA KEV",
-     "published": "2026-12-16T00:00:00+00:00",
-     "date_only": true,
-     "summary": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
-     "extra": "US federal patch deadline 19 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "Veeam",
-     "product": "Service Provider Console",
-     "cve": "CVE-2026-58072",
-     "also": []
-    },
-    {
-     "title": "CVE-2026-58073: Veeam Service Provider Console",
-     "subtitle": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
-     "source": "CISA KEV",
-     "published": "2026-12-16T00:00:00+00:00",
-     "date_only": true,
-     "summary": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.",
-     "extra": "US federal patch deadline 19 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "Veeam",
-     "product": "Service Provider Console",
-     "cve": "CVE-2026-58073",
-     "also": []
-    },
-    {
-     "title": "CVE-2026-41225: F5 BIG-IP",
-     "subtitle": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
-     "source": "CISA KEV",
-     "published": "2026-12-16T00:00:00+00:00",
-     "date_only": true,
-     "summary": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
-     "extra": "US federal patch deadline 19 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "F5",
-     "product": "BIG-IP",
-     "cve": "CVE-2026-41225",
-     "also": []
-    },
-    {
-     "title": "CVE-2025-54249: Adobe Experience Manager",
-     "subtitle": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
-     "source": "CISA KEV",
-     "published": "2026-12-16T00:00:00+00:00",
-     "date_only": true,
-     "summary": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
-     "extra": "US federal patch deadline 30 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "Adobe",
-     "product": "Experience Manager",
-     "cve": "CVE-2025-54249",
-     "also": []
     }
    ]
   },
@@ -447,6 +447,103 @@
      "also": []
     },
     {
+     "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+     "subtitle": "",
+     "link": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+     "source": "The Record",
+     "published": "2026-12-23T21:25:00+00:00",
+     "date_only": false,
+     "summary": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+     "source": "BleepingComputer",
+     "published": "2026-12-23T20:56:29+00:00",
+     "date_only": false,
+     "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": [
+      "Intelligent CISO"
+     ]
+    },
+    {
+     "title": "Australian agencies pause online services over holidays to thwart hackers",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+     "source": "BleepingComputer",
+     "published": "2026-12-23T20:19:22+00:00",
+     "date_only": false,
+     "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+     "subtitle": "",
+     "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+     "source": "Dark Reading",
+     "published": "2026-12-23T20:00:16+00:00",
+     "date_only": false,
+     "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": []
+    },
+    {
+     "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+     "subtitle": "",
+     "link": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+     "source": "The Record",
+     "published": "2026-12-23T20:00:00+00:00",
+     "date_only": false,
+     "summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
+     "extra": "",
+     "tags": [
+      "Ransomware"
+     ],
+     "also": []
+    },
+    {
+     "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+     "source": "The Hacker News",
+     "published": "2026-12-23T19:36:16+00:00",
+     "date_only": false,
+     "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS…",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": []
+    },
+    {
+     "title": "W3C resets all account passwords after hackers breach its systems",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+     "source": "BleepingComputer",
+     "published": "2026-12-23T18:33:14+00:00",
+     "date_only": false,
+     "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
      "subtitle": "",
      "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
@@ -454,6 +551,18 @@
      "published": "2026-12-23T17:40:49+00:00",
      "date_only": false,
      "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+     "subtitle": "",
+     "link": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+     "source": "Dark Reading",
+     "published": "2026-12-23T17:05:31+00:00",
+     "date_only": false,
+     "summary": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.",
      "extra": "",
      "tags": [],
      "also": []
@@ -644,9 +753,7 @@
       "APAC"
      ],
      "also": [
-      "BleepingComputer",
-      "Beinsure",
-      "Intelligent CISO"
+      "Beinsure"
      ]
     },
     {
@@ -660,120 +767,111 @@
      "extra": "",
      "tags": [],
      "also": []
-    },
-    {
-     "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-     "source": "The Hacker News",
-     "published": "2026-12-23T11:41:17+00:00",
-     "date_only": false,
-     "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Financial services giant Voya discloses data breach affecting advisors",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-     "source": "BleepingComputer",
-     "published": "2026-12-23T10:40:05+00:00",
-     "date_only": false,
-     "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": [
-      "SecurityWeek"
-     ]
-    },
-    {
-     "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-     "source": "The Hacker News",
-     "published": "2026-12-23T10:00:46+00:00",
-     "date_only": false,
-     "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-     "source": "BleepingComputer",
-     "published": "2026-12-23T09:34:17+00:00",
-     "date_only": false,
-     "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
-     "extra": "",
-     "tags": [
-      "Exploited",
-      "Zero-day",
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
-     "source": "SecurityWeek",
-     "published": "2026-12-23T09:22:29+00:00",
-     "date_only": false,
-     "summary": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [
-      "Zero-day"
-     ],
-     "also": []
-    },
-    {
-     "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
-     "source": "BleepingComputer",
-     "published": "2026-12-23T08:30:49+00:00",
-     "date_only": false,
-     "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
-     "source": "The Hacker News",
-     "published": "2026-12-23T08:21:46+00:00",
-     "date_only": false,
-     "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-     "source": "The Hacker News",
-     "published": "2026-12-23T08:06:55+00:00",
-     "date_only": false,
-     "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing…",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": []
     }
    ]
   },
   {
    "name": "APAC Watch",
    "stories": [
+    {
+     "title": "Australia’s Praemium’s wealth management platform hit by cyberattack",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPN0FUTkVCcHNIOHEtdVB3MDFSaTBHUGJNWElJVVdqcFlEbEZQb2FocjR0QjU3TE1fWkxOUlRjYTdNYk5tR25IeWdaZ1AtQ25qTV9hbEtrWUdDMDdPbmJrSG1pVnY5MFRRTjQwVmY0Z21TSkJ3NEZyUDl2YzJPMHE3UzZXWnZRUUlOT1NtdDBsOUNyb3VDLS1LRGo3NA?oc=5",
+     "source": "WSAU",
+     "published": "2026-12-23T23:11:39+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": [
+      "www.marketscreener.com"
+     ]
+    },
+    {
+     "title": "CrowdStrike sees Japan as key market amid AI cyberattacks surge: CEO",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcU1jVlFiUU1sVDlDRm0zNnQ1TW1paDV1c3JkZXRYV2NfVXBySmlrVG1VdnZqTXBqVzNKRmV3Nmc4OVV5d0lXeGpTNjNJbFNRcVoxRlY4YUgyenRfU1JTT3BmbHNTZXN4NjN3N0VkQ2lTT1l0bkM1UEFibHBsaTZZb2RqWXlyYmR4Sm5OdnB6Znp5VElOU2RSVVVSdm1sV0ZqclJRV1Y0WUNBZk9pc2JZbjRudWZPZUk?oc=5",
+     "source": "Nikkei Asia",
+     "published": "2026-12-23T21:07:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "AI",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Golf Australia Confirms Data Breach Affecting 4405 Golfers",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLalhDWWQzSlBneG8tVFpNc3oyM04zT3I5UFQwTDBZaTl5bWJfWnEwWEhHSnQ0SkxKdVJocDR2RzJwRHdLWExRb3o1T2FzSTFYM0tmWnN6Qm5qb2ozaVRWcU9kQmJNOHREWEtn?oc=5",
+     "source": "www.suaralandak.co.id",
+     "published": "2026-12-23T21:03:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": [
+      "BeritaJejaring.co.id",
+      "Peradaban.id",
+      "bsinews.id"
+     ]
+    },
+    {
+     "title": "RBI wants India's banks to prepare for quantum hackers. Here's the challenge",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSFJLbUxiUktkWVVsNGwxSlQwMXlQNXllVEtKbWZHWkJ5R09INUJkMFpNZzZNTDZVMVlRdUpBcVM1OVNvdVZWVktkVllBXzhpQ080NzB6RG9SVjJHMFg0ZzctY3lXSUVKbjNsUGxjR3NUWHh1dFRPZFByQklhSXBTd0s4WUk0ckZpejhzQmxTSExnQ0lBdVVKeUtVMGJfN0hWeUdvc2lJSzczcHQ4TDJ1SHM1aHVfZHJLQzdyREdXUdIBxAFBVV95cUxQeXNQNkZhOW5rbW4xMy1Fd21RRjJFWkxIYjIzZlZCbGlKSHl5MEFzM1ZjbU5SVEVoMW9mbWpWUFhjeGpyeXdnZ1NOcmZCLXowRklLTG1oQks5UDVoUzlqNU9KRFZNbUxJQ20taWVueDJIc3dYX09DdlRESFZPQWNvVkN6cjlxZjhKbm9jOGNuVmZMVFQ1UzJ4czBYblJ2QjdyaW1FTEVJV1FiT1J6YmdRN3RBVTJGTjJaOU42M0VnbU1oVFNu?oc=5",
+     "source": "CNBC TV18",
+     "published": "2026-12-23T18:48:57+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Australia attributes cyberattacks to offshore criminal syndicates",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM2picnRBVHBvdFhvamZsdTJvdnBDd2pvUThNMnlsNTlmWm14UWozRC1KRTQ2NTBrQjdQN0EwV2dTMFZHZkNyME1tSzA0Ml9mR1V1THNWa1FKLXotc3pNekZBQ1IyRlhrUllWd1dmQ2RaamM2ZVlrSFpNUnkyV0g5VDVJTVgwZFRqU0Rtc05YX3lnR3pPWDlleDhkTVJXMmlHQzJhWjNrM3F4aWpseGhHVVdxcENyRnhs?oc=5",
+     "source": "FreshPlaza",
+     "published": "2026-12-23T17:07:52+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": [
+      "gadget.qoo10.co.id",
+      "cwibc.co.id",
+      "Limapagi",
+      "bsinews.id"
+     ]
+    },
+    {
+     "title": "Australia shuts down Government Websites amid fears of Cyberattacks",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWldJa19GYkhfRkRxMzJPNExNUVdwM2Vody1mZEcyd2lIeGM5b1Nma3drZmNmc05yRXhwSFNJTVkxUmdHcEYtRFpOOFVzZG85WlRHekVnNHhvVzZiMDF3TGJ1MkJFeUpKZ1R3LWg3WDlUMGRQT3d0RVFrYlRpUHlmbkhpcEMzNmxfUTdROUd0RWRhNUdsaWgtRml2elZSOEJuVEluY2JkSWI4ZTA?oc=5",
+     "source": "Cybersecurity Insiders",
+     "published": "2026-12-23T15:20:51+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": [
+      "Greek City Times"
+     ]
+    },
     {
      "title": "Australia blames 'criminal syndicates' as Fidelity confirms a breach",
      "subtitle": "",
@@ -788,8 +886,6 @@
       "APAC"
      ],
      "also": [
-      "cwibc.co.id",
-      "Limapagi",
       "Peradaban.id"
      ]
     },
@@ -805,7 +901,9 @@
      "tags": [
       "APAC"
      ],
-     "also": []
+     "also": [
+      "Insurance Journal"
+     ]
     },
     {
      "title": "Sompo Japan Insurance reports massive data breach involving third-party provider",
@@ -855,6 +953,37 @@
      "also": []
     },
     {
+     "title": "Singapore highly warns against cyber attack wave",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdWl3OUh4NXp0eGVicWU2SjZDckJWblBVOS01RnhCYnVCMGlKRkdKcXlVV0RxRmtJbkVXLWJsckM3TnlGTkRXS1N2dlJydkE3VlU4RXo2WEltbjZpR01CQjNPcHpQbU9EYS1NRE1PTG4wcDB2VGpWUklsaGtJN2lkT193TE10T2Vqc1BESTYxcTNmWnZxdTJLRWJXdmNGVlRvVUE?oc=5",
+     "source": "Laodong.vn",
+     "published": "2026-12-23T09:13:40+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Singapore places financial sector on heightened alert as cyberattacks rise",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUkNYX2dXaUpXakNJQU9SYjRWbXo2cnhtQmVHYUFNS3A1VE9FWHQyUm9ZclgyeEhWRkhPXzlLZ0JhZW5VdW9VMGpwOHdWVG51YkNjaTYtVldnVXBlNWNILWZQaTlqV1dTdm1PejJpT3VaT3llZXo0aW9WcTlDYzZUOUJuZFNPOXdjM2huZEQ3cFdQSy1pNmYxTDVPR3BOcU9SWElqNW5qUFR1TUszVmJIRTdGTEQxUThMSnlySW02a281SF9f?oc=5",
+     "source": "Reuters",
+     "published": "2026-12-23T08:38:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": [
+      "China Labour Bulletin",
+      "South China Morning Post"
+     ]
+    },
+    {
      "title": "Rakuten Securities faces damages suit in Japan over asset data breach",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQU9BMFptX1hqelUwaHVTTnlMUzhocU43dDltOGNjZ21XVW1sTHVnenFsNTgyWTN4ZFdPNUNjRGFkb0Mxc3dWVXR5SGRWbGRRcTI5S2FEdEZFWmlsbFFvaFljT1d2clFVSndZYlRpNkVFQ1hscXR1MFpaNmRvM3IwRW1fRmM3a005aFBjeHRMNkd3Z0xncHdWTjRZOGFSQTUwSDl5WHRzTHYyd3pvbjJ3aDl30gFaQVVfeXFMTVNIYXlXTlBVRXFQOVhhYlRTbjZjcXN2bk9hZVNidGtpNG5mQ3ZjcEEyeDZ4SFlWQWZaMXNvU0hubWNQb3BqNWFqY2RYaXJRVDBrTlQxallqNUJB?oc=5",
@@ -872,131 +1001,9 @@
     {
      "title": "Australia Blames Overseas Criminal Groups for Cyberattacks",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01b0FkS3JqOHctakpGRXY0Znh2enJrOUVSMmRWVWFNLU1VLVRFMDBrVnJZQVRuWFRReG1hWHFweWJ1Ql83amhWZEpzVzljMV9zMTlvb0VyQThnWXRXeGN0VzBaeEhBLXVnLWFVXzFtRWxpdXgtLXFBbA?oc=5",
-     "source": "Demokratis.co.id",
-     "published": "2026-12-23T08:15:46+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": [
-      "BeritaJejaring.co.id"
-     ]
-    },
-    {
-     "title": "Singapore's MAS puts financial sector on heightened alert amid global cyberattack rise",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONGNFaVg0cnBRWHdTZXBKSGpmWm1MNHlmdWhTME4tRkFQNFBwQ0h2QW4tRVVaeEZJckZqOE4yNDU0dXotX0ppN0U3dUIxQmZ3Q01mV0kyUlRWR25Wa1RCM2RLZDlrVG5WTVlBMl9wblFEQzlmQzFrMW5zaXFYdUFIT0l3QWZZMHhoOWhGajg4d21tR0hlMURMUm94S3FXVWM?oc=5",
-     "source": "China Labour Bulletin",
-     "published": "2026-12-23T08:05:18+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Australian Petbarn customers sent warning after data breach involving PayPal and IP addresses",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWl9RV01vcGwybzh3UHcwZkpDVmU2NjUwbVpVRFVidFg4UWJzXzhFOFVmVHNPMlhEOU9wVlhwVlk4YTZEQVZVeEhxTEd5a3Budkh6azlSSThHV2hfWFhhVDdGTnhTalB2dE1EWExHSmlCbmY3aG9CN3FGc2V2RUQxWG5WVnp1U1plTEg5Q3NUTUcxRXM0YUlHck5uVFpnaTFmaTltRWFpLVdidTZTWGlJTjI1bHBPVUVJYkhWN1V5YU5SU2s5ZktQRzdsc3FWdU8wczVzTTV5YTRUWGvSAeABQVVfeXFMTm45ajYxX3BGZkpJSXNhc0E1LUc0bmZXZmoyUjdlY1JIUnBvZzEtbkFUcTdTWlczLW5Sd0ttZ3BiaEtiaUtoTG1RLVNJVHlBV1FNMEd1ZUkxUndFSU9BVkU3aU1JODBDcWwwSnlzQXpBWENzT1d4OC1sUEVfblU4SXF1UjRkWVp6RDVWTVBNbXFTbmQxQkRlSmE1ckV6S2lnbDl3Zm5Oa1RpY2xEZ2l5bVZodmVad1hoRl9iR1JVTFg5Q2tEX2E4LVZyY2hqcGpJX2w5UWZ2Uzltajh5djhiT0Q?oc=5",
-     "source": "7NEWS",
-     "published": "2026-12-23T06:59:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": []
-    },
-    {
-     "title": "Cyberattack Fears Grip Australia, Multiple Online Portals Suspended",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObUdxMVh4UDFiVXpCYUZKWE84N0FRNENsMGNMelNkdGpJY3owUmtLc2xudFlnRU5vU21kempMd2xsQU52MmRCdkNqbkg4X3VHSXRoT2JwcW1ZM2t4Y1Etd0dERDRfMl9uUVlrTEloRUNfZXB2SDIwZ2RvUGMxaEJtMXZqZmxCeXRzVmEyeVVxY0pOMXhBaWp6UHhFa1hTS0ZfRi1udG00U1VXVlA1Z2ZB0gG3AUFVX3lxTE5zbFRGTktic2FqeGlFdm5pVlNWVERha2MxaVpaRV9rOVllbTI0YmlycjhaTVlIUUJWNHNXX0hpOV9nUC1fV1Z2Mzd5eE1MUnZaa3ZTb3l0STR1Q2RMQjFoUlNweHF0ZGdoSEtmOVprZUJYNzRHMjRZNDZDQW9QMi03emNyOVZYdTZMNmZmQjBHbFdfNko0Zl9LdmI4SUxfQVFmOE9tdXQ5Y3dsek5sdk15eC14YW15Zw?oc=5",
-     "source": "NDTV",
-     "published": "2026-12-23T06:57:45+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Australia Post Data Breach Exposes 5 Million Customers and 335,000 Staff",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdVpkdTktbkhoSkNVWVhZZmxkcllGdVU0RmVRdkxncDdyYXFPVmVCcUljTTl2OE5zWllMOEZzVXpHc1V4VThldlpDY2kyNVRFX093NmU4UnlFTHN3dnd4UDBYdTZnb2xDbUFJR0pyb2xmZTY2OWpiOGwtVVFyZzJEcEhtbUV6VnVMc2txV1NteURtZmdXZzNGT29ESm5VVmc?oc=5",
-     "source": "Arageek",
-     "published": "2026-12-23T06:50:01+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": [
-      "eSecurity Planet"
-     ]
-    },
-    {
-     "title": "Sompo Japan Breach Exposed Up to 11.62M Policyholder Records",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZmdSWS1SR2NRMnFOR0hncG9USVNGSTd0Ri01RVoxZzFBdlI4MnpOaHE2Q2tzaU9kSGJTTUVWdUFTVU1iY2lkTXN3Z3Z4NmdmOGk1MUNEX2xwcWJSaE9yNkVIckwxWER6aW9BRmJMUC1LMlpFaVdvVFd2amR0UUtXRHcxcnVndkQydmhuVGVIcXFONnVxa3NxYTBsdUg?oc=5",
-     "source": "ShiftDelete.Net",
-     "published": "2026-12-23T06:15:06+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Singapore’s Cyber Security Agency raises threat alert level, calls for reinforcing of cyberdefences",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOT2ZPa0lBczlhNF80b1VaX3J1bUVTMWpDdnhYUi1DNXlqc1Q2ZGc0dEpQdVJ2dW1ILVVRT1I1SDB4SEJ6S0hlRVh4SlNQMll2dGQ3T3Z0b01xeTBEWlFHT05HcHVPY25pRUt1T19md0V2b1l2Qnk4eDZYR3FQaE9aMVdoeXU4ZHRFb09LNzQ1bkI3NDh2UUhXQ1BhdTEyaUxvS3NMeXFmLVdMRzVibDZfR0VtYkFLNTVKQTNXSS1LRnRnV05Jek5J?oc=5",
-     "source": "The Straits Times",
-     "published": "2026-12-23T06:00:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Golf Australia Confirms Data Breach Affecting 4405 Golfers",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jMlVMOF9Zb0wybGhHVHN3X3RTUEFtcGc5SXczd04xbkFnTkpvYXFWcW1IS3JsaXRHLThib05KZVkyYlZyWXlKYUxVOVR6REhHbTk1czFlajBlb28xczdBRklYWklZWTdFc1E?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbXRoLVJLNFUyYUZJZ2lsZXhZUUZZLWo0YzZ5aXYxM3FVcnZWSzh3QVNFX3lOTGFVZkJjaWZlRVFZX2pNVDQzUURkN3dfVXlVTHJxZTNKbVE3SnZiWFdzMUtVUUVWRFRRbFA0SkN6TWJYS3oyaDgxVWEzaGk3TXJvUWhTb3MxUQ?oc=5",
      "source": "BeritaJejaring.co.id",
-     "published": "2026-12-23T05:33:45+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": [
-      "Peradaban.id",
-      "bsinews.id"
-     ]
-    },
-    {
-     "title": "Japan counts the cost of cyberattacks, $12 at a time",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVkhiYkNQVkxNTmJGZTdQbWFMOVFHZVEycVp4TjVrRFQ4Rmc2QVdSNWFCSXdoZGw0czhlcUVYZjU1a3pWdFFEYlVpb0V6Vm85bWhnaEtsUVFXZHJ0OG9kUFdvekMycW1yOHR1WVRYbTJqWklWZENfdFdOa2huSm5uLUNn?oc=5",
-     "source": "PRESS Insider",
-     "published": "2026-12-23T04:45:00+00:00",
+     "published": "2026-12-23T08:12:41+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -1010,6 +1017,32 @@
   {
    "name": "Threat Research",
    "stories": [
+    {
+     "title": "2026 Wrapped: Unit 42 Insights Edition",
+     "subtitle": "",
+     "link": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
+     "source": "Unit 42",
+     "published": "2026-12-23T23:00:36+00:00",
+     "date_only": false,
+     "summary": "Unit 42 recaps its five most popular Insights blogs and offers strategies for security teams planning for 2027. The post 2026 Wrapped: Unit 42 Insights Edition appeared first on Unit 42 .",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+     "subtitle": "",
+     "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+     "source": "Microsoft Threat Intelligence",
+     "published": "2026-12-23T22:22:29+00:00",
+     "date_only": false,
+     "summary": "AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes. The post Behind the prompts: What agentic…",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": []
+    },
     {
      "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
      "subtitle": "",
@@ -1179,36 +1212,27 @@
      "extra": "",
      "tags": [],
      "also": []
-    },
-    {
-     "title": "Trading in trouble: GhostBroker roots Android devices while DarkSwordBroker targets iOS",
-     "subtitle": "",
-     "link": "https://www.eset.com/blog/en/research/trading-trouble-ghostbroker-roots-android-devices-darkswordbroker-targets-ios/",
-     "source": "ESET Research",
-     "published": "2026-12-17T09:45:00+00:00",
-     "date_only": false,
-     "summary": "ESET researchers have discovered Android malware that bundles 133 exploit profiles to root devices, live-stream victim’s screens, and enable remote control, alongside iOS malware that targets keychain and cryptocurrency wallet data.",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "What to do if your email is hacked",
-     "subtitle": "",
-     "link": "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/what-to-do-email-hacked/",
-     "source": "ESET Research",
-     "published": "2026-12-17T08:00:00+00:00",
-     "date_only": false,
-     "summary": "Your email account holds the keys to your digital life. But what happens when those keys fall into the wrong hands?",
-     "extra": "",
-     "tags": [],
-     "also": []
     }
    ]
   },
   {
    "name": "Government Advisories",
    "stories": [
+    {
+     "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+     "subtitle": "",
+     "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+     "source": "CISA",
+     "published": "2026-12-23T12:00:00+00:00",
+     "date_only": false,
+     "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-144980 Six Apart…",
+     "extra": "",
+     "tags": [
+      "Exploited",
+      "AI"
+     ],
+     "also": []
+    },
     {
      "title": "Scammers impersonating the ASD's ACSC",
      "subtitle": "",
@@ -1245,21 +1269,6 @@
      "summary": "",
      "extra": "",
      "tags": [],
-     "also": []
-    },
-    {
-     "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-     "subtitle": "",
-     "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-     "source": "CISA",
-     "published": "2026-12-22T12:00:00+00:00",
-     "date_only": false,
-     "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and…",
-     "extra": "",
-     "tags": [
-      "Exploited",
-      "AI"
-     ],
      "also": []
     },
     {
