@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T22:11:50+00:00",
+ "generated": "2026-12-23T02:36:32+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -435,6 +435,37 @@
    "name": "Breaking Threats",
    "stories": [
     {
+     "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+     "source": "BleepingComputer",
+     "published": "2026-12-22T22:32:06+00:00",
+     "date_only": false,
+     "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": [
+      "Hacked.com"
+     ]
+    },
+    {
+     "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+     "subtitle": "",
+     "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+     "source": "Dark Reading",
+     "published": "2026-12-22T22:27:55+00:00",
+     "date_only": false,
+     "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
+     "extra": "",
+     "tags": [
+      "Ransomware"
+     ],
+     "also": []
+    },
+    {
      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
      "subtitle": "",
      "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
@@ -553,9 +584,7 @@
      "tags": [
       "Breach"
      ],
-     "also": [
-      "BleepingComputer"
-     ]
+     "also": []
     },
     {
      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
@@ -745,36 +774,6 @@
      "extra": "",
      "tags": [],
      "also": []
-    },
-    {
-     "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-     "source": "BleepingComputer",
-     "published": "2026-12-22T11:11:31+00:00",
-     "date_only": false,
-     "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": [
-      "SecurityWeek"
-     ]
-    },
-    {
-     "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
-     "source": "SecurityWeek",
-     "published": "2026-12-22T10:50:26+00:00",
-     "date_only": false,
-     "summary": "Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense appeared first on…",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
     }
    ]
   },
@@ -782,11 +781,56 @@
    "name": "APAC Watch",
    "stories": [
     {
+     "title": "Australia cyberattack brings a $234 million boon for Woolworths supermarket rival Coles",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNOWxwZk1Sc2trN3Y5RHB5RzBnTU9iNnptYkExcm5SSGlEeE1fYzh2bndMZUZ2cUx4clhac3pHT2pzRWFWRkgyN0llVk1haWZjZmVfZnlKUnNDdUU4clUtd0xPbmo5WURpOWRKQldrVEhDMkN6bHgyek1xSnVSY0wtQXcxUG8xNjVCeG1feUZaX2VueDhzb19GZ3NydzN6djg1LWZYbndrejFxSmJscjRRdFpneGFLN1hMNzViS1BZOHR3MzhlbEEtc3BqTi1heWFSa1VYU1A2cHFFa2xJWEZsd3hBWUJNY28zN0lqelljMVVveV9aaFp6STMwSFo?oc=5",
+     "source": "The Economic Times",
+     "published": "2026-12-23T02:23:50+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": [
+      "The Straits Times"
+     ]
+    },
+    {
+     "title": "Australia unprepared for major cyberattack warns Pezzullo",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRHk0NVNuMUtCWmEtZnJzM1VhVm0tV2d1MWgwbjBLeVQtcVVscWc3WFRpUENZSHFHZ3NhWGZJNE10a29WT1BPTGpETXlLeUtQeWZPMWtyZU1YYWtmekJIb0RBa3IzdVBpLXlERUNlanZJbUlwdVJlaWl6YU5BSE5BS3hENWpzX0FLUE4zYmIzN1VOSFZKUmhkSlQyWUcwM3hia3dsTW9xaHZLUQ?oc=5",
+     "source": "7NEWS",
+     "published": "2026-12-23T01:32:44+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Japan: Sompo Japan Insurance reports major data breach",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZm9OMzc0YXNINEdnYUV4MUVPbDU5NDliVDZLdV9sRDJRbUVFbU9EWkkxSXQ4aDFJdUZKcEIyalYzWmdJQjJyNHhPM19MMnZweFhsQzJvX3B5QklxU0xGTWhpOHVJYVpuWTVITnFvUnNhblo3NGdTbGY4U19KN3ZRX1Mta0ZERXZ2dC0yZ053eFh0Y3pNeUxoOENDaWJDVGVBemRnSUlGRUgtWk05Z25IRUExN0d0NExsVGp2RG13VC1KdlpZV3VORlp0cERrQktaQ0Zn?oc=5",
+     "source": "Asia Insurance Review",
+     "published": "2026-12-23T00:01:24+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
      "title": "Rolex Australia Warns Customers After Data Breach Exposes Personal Information",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSGowSWpuN2hPdUZ2TDM5ek5BTUxPcFRRQVlYcmtpaHhldUp5SlJBS3hFZi02LVhCeVFMTUoxY3FmTkVpVUZSU3oxNmhxYWh6Sm1fVE11YldQQW1aa1U3VFRwLUdZSWwyUWM4Z1NsYWxtLWlOR05HbjR5WkdYaHpQLU9TYU9Cem1vVTFGVl9sM0g?oc=5",
      "source": "eSecurity Planet",
-     "published": "2026-12-22T18:54:35+00:00",
+     "published": "2026-12-22T23:03:45+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -856,6 +900,20 @@
      "also": []
     },
     {
+     "title": "Australia warns second wave of cyberattacks could be coming",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLXh4a2ZwZmFvSlVyNTFKNlpvSE1qT2wxSFMyYld1Y21fYzhpSjVlZDdVVkxIYldmSUYxLS1kSmFLc0ZRc2tDYjNzSWRWYnVyNlA5cnZacnhRUUx2YnVsQlZPVGRsVWt5VzJMVXFxTE52N3o5WFJSdnN3TGVva29lM3ZmT2Nlb0Fwai1LeXZBVl9pXzUwZUdYNTlrTnVhMWFrNVd3bGxza1JpNTRaSVFYSFFCcjY4MktGRkRTQXV6RlZMTjF6dm1PaG5ScDNPd9IB0wFBVV95cUxOTFhoYnVpc2tWN0hBcGpaYUFDQ1ZMOUdQV2xVNlFPOFZzQTVXNGRncFNQMGdzM2h2SkYtMXBDMzRxczNFNnJXS2p0LXo4Ynd6eVNsdGRPQXFiTjh2QXM5ZzdZUVhRa3dWRTJKcVBHWjY5VUQyM0c0enJiZ01zam5TemEzQ3g1WjVOcTMxU1pycG1MZG83cDBsWHp0d0xsWjZHcm1ZQmRlUnhUWV90XzBHNlFQQXNjZkNwYkFGUGVjUkRRa1MtdjNmN2ZLSVpNMHdaUG9N?oc=5",
+     "source": "ET Enterprise AI",
+     "published": "2026-12-22T10:09:47+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
      "title": "India Tops Asia in Ransomware Victims! Cases Jump From 67 to 245 in a Year",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNMjNyVVBPcWpBWTUtUWZZeU5OMEE2dzRtR3MzSm1tUjV4VkktSFBDcm1ndkcxTFBLN1RyZThXeXRlSXBMQ0ZyT2VuaE1PeGpseEhKUjBKVGdIVWpicHpfQTdLcXBwVWpJdV9fenQ5X2dYdHVfdzh3VWlZczJrQkd6TFBJbkxza3FyeWFBSTJydy1KYlAtMWFKM0dqMkI3d2VZeERyTmhBNWhKT1liOVNkM252RXRVOS1uZ3Z2MkpWOXhXV3NQempNd0dRcGhaZFFoTEp4SEptUXZ6cWhnT09ocTFPVjdIc0c5VEdIMVVsNjBWR3pTN1pwR2tvYw?oc=5",
@@ -872,23 +930,6 @@
       "National Herald",
       "Gulf News",
       "Free Press Journal"
-     ]
-    },
-    {
-     "title": "Sompo Japan Insurance says breach puts 11.6 million records at risk",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CVG5QTHhsYXRzTWRMRm5qLTRYZUFBUzY1NXRVOHZlZm9zb0Rha0pFSjJJalo3amxJOTBBeFBJTU5QeTRsVlJEdEc4MnRGaDFKd081MkQzeGhLaDRZbkNB?oc=5",
-     "source": "Hacked.com",
-     "published": "2026-12-22T09:36:07+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": [
-      "Gridinsoft"
      ]
     },
     {
@@ -965,55 +1006,24 @@
       "APAC"
      ],
      "also": []
-    },
-    {
-     "title": "India cricket board says funds recovered after bank cyberattack",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQXFHc3RSZXQ4RVAxWDlHYTI2YmU0NVh6THk5MU1sYnY1LV9XZ0JCcUtHbE82cmRCZGI5MGJoWExqem5YT19ZSVcwUjlOSGR1UVRXR3FZcTdnbVpDNTJXX0NUN3RfUnZaQk1zUVFGTVNlSUZrM3g2Z2VlcE5HYUJWWmRUZXczZHIxYVE?oc=5",
-     "source": "Island.lk",
-     "published": "2026-12-22T06:05:35+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Australia Says 'Offshore' Cybercriminals Are Behind Series of Hacks",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaVFiejRoN0FsdlNWTlRCMXlYTzhyVEFEbEo4dy1rZEdvWDJsbWdEVU1lcjhRZWZFMF8xZjN1N3F2QVR0SEQ5dUxVa2RUOE5MOEZjaEcwaFFOTUJzSUFSYThTWS11NkFraW45OUtXMElkaUsxT3lHeWgzRmJobHBrc2FEU1BqME9fNm85dUcyMFVoR19JYjZtQ1h2N2MxTHM?oc=5",
-     "source": "Tempo.co English",
-     "published": "2026-12-22T05:56:47+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Australia's Albanese vows to protect supply chains amid wave of cyberattack",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5faFBQVnhSUjB6eTZHR1ZVVHcwdUNzZV9kUG9yRXNUbHdDb1YzUGkxM3NXTnREYWhjUzlGNWx5c3VaWnlpaVhpN0UyeEhiTk1nVTNBV0Z4X0h1VWFZQk5WdkF0eE81TW5SaXfSAXdBVV95cUxNY2ZoN3ZNdDdmTnUyT28tOEliNjJZZUdiNGpsRUsxaTJtX3NFbDZZU2NuY2UxSjBwVnRfeGlrN0R1MmdENDBJdDh2OWctNVl3NmFLQlNzZHhSSGczd0U1RFZycW1aZUVMbnVDVUptTWJJZlNkOUVfOA?oc=5",
-     "source": "Prothom Alo English",
-     "published": "2026-12-22T04:51:30+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Supply chain",
-      "APAC"
-     ],
-     "also": []
     }
    ]
   },
   {
    "name": "Threat Research",
    "stories": [
+    {
+     "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
+     "subtitle": "",
+     "link": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
+     "source": "Unit 42",
+     "published": "2026-12-22T23:00:48+00:00",
+     "date_only": false,
+     "summary": "Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers. The post A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
     {
      "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
      "subtitle": "",
@@ -1197,24 +1207,36 @@
      "extra": "",
      "tags": [],
      "also": []
-    },
-    {
-     "title": "RandReaper: UEFI wiper targets an Israeli company",
-     "subtitle": "",
-     "link": "https://www.eset.com/blog/en/research/randreaper-uefi-wiper-targets-israeli-company/",
-     "source": "ESET Research",
-     "published": "2026-12-16T06:55:00+00:00",
-     "date_only": false,
-     "summary": "ESET Research discovers RandReaper, a Rust-based UEFI wiper deployed in a destructive attack against an Israeli company",
-     "extra": "",
-     "tags": [],
-     "also": []
     }
    ]
   },
   {
    "name": "Government Advisories",
    "stories": [
+    {
+     "title": "Microsoft Edge Multiple Vulnerabilities",
+     "subtitle": "",
+     "link": "https://www.hkcert.org/security-bulletin/microsoft-edge-multiple-vulnerabilities_20261223",
+     "source": "HKCERT",
+     "published": "2026-12-23T02:00:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "IBM WebSphere Products Multiple Vulnerabilities",
+     "subtitle": "",
+     "link": "https://www.hkcert.org/security-bulletin/ibm-websphere-products-multiple-vulnerabilities_20261223",
+     "source": "HKCERT",
+     "published": "2026-12-23T01:00:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
     {
      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
      "subtitle": "",
@@ -1228,30 +1250,6 @@
       "Exploited",
       "AI"
      ],
-     "also": []
-    },
-    {
-     "title": "Apple Products Multiple Vulnerabilities",
-     "subtitle": "",
-     "link": "https://www.hkcert.org/security-bulletin/apple-products-multiple-vulnerabilities_20261222",
-     "source": "HKCERT",
-     "published": "2026-12-22T03:00:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "ChromeOS Multiple Vulnerabilities",
-     "subtitle": "",
-     "link": "https://www.hkcert.org/security-bulletin/chromeos-multiple-vulnerabilities_20261221",
-     "source": "HKCERT",
-     "published": "2026-12-21T03:00:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
      "also": []
     },
     {
