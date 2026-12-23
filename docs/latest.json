@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T10:28:00+00:00",
+ "generated": "2026-12-23T17:58:14+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -435,6 +435,289 @@
    "name": "Breaking Threats",
    "stories": [
     {
+     "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+     "subtitle": "",
+     "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
+     "source": "Dark Reading",
+     "published": "2027-02-09T16:00:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+     "source": "BleepingComputer",
+     "published": "2026-12-23T17:40:49+00:00",
+     "date_only": false,
+     "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+     "source": "The Hacker News",
+     "published": "2026-12-23T16:50:51+00:00",
+     "date_only": false,
+     "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small…",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Fidelity becomes latest UK investment platform to report data breach",
+     "subtitle": "",
+     "link": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+     "source": "The Record",
+     "published": "2026-12-23T16:30:00+00:00",
+     "date_only": false,
+     "summary": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
+     "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+     "source": "The Hacker News",
+     "published": "2026-12-23T16:09:00+00:00",
+     "date_only": false,
+     "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+     "source": "The Hacker News",
+     "published": "2026-12-23T15:43:25+00:00",
+     "date_only": false,
+     "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+     "source": "The Hacker News",
+     "published": "2026-12-23T15:29:06+00:00",
+     "date_only": false,
+     "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace…",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": []
+    },
+    {
+     "title": "Suspected scam compound boss extradited to US from Japan",
+     "subtitle": "",
+     "link": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
+     "source": "The Record",
+     "published": "2026-12-23T15:20:00+00:00",
+     "date_only": false,
+     "summary": "Chinese national Su Yuanmiao appeared in a U.S. federal court on Tuesday — the first time a suspected leader of the scamming industry in Southeast Asia has been brought to the U.S. to face charges.",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+     "source": "BleepingComputer",
+     "published": "2026-12-23T15:00:10+00:00",
+     "date_only": false,
+     "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": []
+    },
+    {
+     "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
+     "subtitle": "",
+     "link": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
+     "source": "The Record",
+     "published": "2026-12-23T14:33:00+00:00",
+     "date_only": false,
+     "summary": "Cegid, a Lyon-based maker of accounting and payroll software that says it has 750,000 customers in 130 countries, said it was “investigating a security problem\" affecting two of its services.",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Game marketplace itch.io discloses data breach affecting early users",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+     "source": "BleepingComputer",
+     "published": "2026-12-23T13:54:39+00:00",
+     "date_only": false,
+     "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
+     "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+     "subtitle": "",
+     "link": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+     "source": "SecurityWeek",
+     "published": "2026-12-23T13:49:52+00:00",
+     "date_only": false,
+     "summary": "The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared first on…",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": []
+    },
+    {
+     "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+     "source": "The Hacker News",
+     "published": "2026-12-23T12:56:04+00:00",
+     "date_only": false,
+     "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+     "source": "The Hacker News",
+     "published": "2026-12-23T12:16:48+00:00",
+     "date_only": false,
+     "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+     "source": "The Hacker News",
+     "published": "2026-12-23T12:09:21+00:00",
+     "date_only": false,
+     "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed…",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
+     "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+     "subtitle": "",
+     "link": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+     "source": "SecurityWeek",
+     "published": "2026-12-23T11:49:58+00:00",
+     "date_only": false,
+     "summary": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek .",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": [
+      "BleepingComputer",
+      "Beinsure",
+      "Intelligent CISO"
+     ]
+    },
+    {
+     "title": "Why Helpdesk Verification Has to Work Both Ways",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+     "source": "The Hacker News",
+     "published": "2026-12-23T11:43:04+00:00",
+     "date_only": false,
+     "summary": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+     "source": "The Hacker News",
+     "published": "2026-12-23T11:41:17+00:00",
+     "date_only": false,
+     "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Financial services giant Voya discloses data breach affecting advisors",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+     "source": "BleepingComputer",
+     "published": "2026-12-23T10:40:05+00:00",
+     "date_only": false,
+     "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": [
+      "SecurityWeek"
+     ]
+    },
+    {
+     "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+     "source": "The Hacker News",
+     "published": "2026-12-23T10:00:46+00:00",
+     "date_only": false,
+     "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+     "source": "BleepingComputer",
+     "published": "2026-12-23T09:34:17+00:00",
+     "date_only": false,
+     "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+     "extra": "",
+     "tags": [
+      "Exploited",
+      "Zero-day",
+      "AI"
+     ],
+     "also": []
+    },
+    {
      "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
      "subtitle": "",
      "link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
@@ -445,20 +728,6 @@
      "extra": "",
      "tags": [
       "Zero-day"
-     ],
-     "also": []
-    },
-    {
-     "title": "Voya Financial Discloses Data Breach Impacting Thousands",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
-     "source": "SecurityWeek",
-     "published": "2026-12-23T09:15:10+00:00",
-     "date_only": false,
-     "summary": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data Breach Impacting Thousands appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [
-      "Breach"
      ],
      "also": []
     },
@@ -499,288 +768,92 @@
       "Breach"
      ],
      "also": []
-    },
-    {
-     "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
-     "source": "SecurityWeek",
-     "published": "2026-12-23T06:47:22+00:00",
-     "date_only": false,
-     "summary": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [
-      "Zero-day"
-     ],
-     "also": []
-    },
-    {
-     "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-     "source": "BleepingComputer",
-     "published": "2026-12-22T22:32:06+00:00",
-     "date_only": false,
-     "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
-     "subtitle": "",
-     "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
-     "source": "Dark Reading",
-     "published": "2026-12-22T22:27:55+00:00",
-     "date_only": false,
-     "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
-     "extra": "",
-     "tags": [
-      "Ransomware"
-     ],
-     "also": []
-    },
-    {
-     "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-     "source": "BleepingComputer",
-     "published": "2026-12-22T21:25:12+00:00",
-     "date_only": false,
-     "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
-     "subtitle": "",
-     "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
-     "source": "Dark Reading",
-     "published": "2026-12-22T19:22:06+00:00",
-     "date_only": false,
-     "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
-     "subtitle": "",
-     "link": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
-     "source": "The Record",
-     "published": "2026-12-22T18:51:00+00:00",
-     "date_only": false,
-     "summary": "The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, according to…",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": []
-    },
-    {
-     "title": "German police investigate teen behind AI-built Prime Market drug platform",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-     "source": "BleepingComputer",
-     "published": "2026-12-22T18:50:58+00:00",
-     "date_only": false,
-     "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "FTC sues Roblox, alleging it failed to protect children from predators",
-     "subtitle": "",
-     "link": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
-     "source": "The Record",
-     "published": "2026-12-22T18:14:00+00:00",
-     "date_only": false,
-     "summary": "At the heart of the complaint are the chat features central to Roblox’s gameplay, which allow users to interact with other players.",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-     "source": "The Hacker News",
-     "published": "2026-12-22T17:42:41+00:00",
-     "date_only": false,
-     "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the…",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": []
-    },
-    {
-     "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
-     "subtitle": "",
-     "link": "https://therecord.media/uk-labor-party-data-breach",
-     "source": "The Record",
-     "published": "2026-12-22T17:39:00+00:00",
-     "date_only": false,
-     "summary": "In an email to members seen by Recorded Future News, the party said some personal data belonging to Labour Party members and to supporters was compromised.",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-     "source": "The Hacker News",
-     "published": "2026-12-22T17:31:20+00:00",
-     "date_only": false,
-     "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA)…",
-     "extra": "",
-     "tags": [
-      "Phishing"
-     ],
-     "also": []
-    },
-    {
-     "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
-     "source": "SecurityWeek",
-     "published": "2026-12-22T16:33:51+00:00",
-     "date_only": false,
-     "summary": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": []
-    },
-    {
-     "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-     "source": "BleepingComputer",
-     "published": "2026-12-22T16:32:08+00:00",
-     "date_only": false,
-     "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
-     "subtitle": "",
-     "link": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
-     "source": "The Record",
-     "published": "2026-12-22T16:20:00+00:00",
-     "date_only": false,
-     "summary": "Prime Minister Andy Burnham told the new Cabinet Committee on Artificial Intelligence that the government must work faster to respond to developments in cyberthreats from AI.",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-     "source": "BleepingComputer",
-     "published": "2026-12-22T15:36:47+00:00",
-     "date_only": false,
-     "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
-     "extra": "",
-     "tags": [
-      "Ransomware"
-     ],
-     "also": []
-    },
-    {
-     "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
-     "subtitle": "",
-     "link": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
-     "source": "The Record",
-     "published": "2026-12-22T15:30:00+00:00",
-     "date_only": false,
-     "summary": "After discovering the hackers in USPS systems, they “took appropriate steps to investigate, contain, and remediate the activity.”",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-     "source": "The Hacker News",
-     "published": "2026-12-22T14:53:38+00:00",
-     "date_only": false,
-     "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep…",
-     "extra": "",
-     "tags": [
-      "Supply chain",
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "Game Over: Continue?",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/game-over-continue/",
-     "source": "SecurityWeek",
-     "published": "2026-12-22T14:30:00+00:00",
-     "date_only": false,
-     "summary": "Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
-     "source": "SecurityWeek",
-     "published": "2026-12-22T13:47:29+00:00",
-     "date_only": false,
-     "summary": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
-     "source": "SecurityWeek",
-     "published": "2026-12-22T13:33:46+00:00",
-     "date_only": false,
-     "summary": "The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries. The post Australia Says Criminal Groups, Not State Actors, Are Behind a Wave…",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": [
-      "cwibc.co.id",
-      "Limapagi",
-      "Demokratis.co.id",
-      "BeritaJejaring.co.id"
-     ]
     }
    ]
   },
   {
    "name": "APAC Watch",
    "stories": [
+    {
+     "title": "Australia blames 'criminal syndicates' as Fidelity confirms a breach",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRzFBalpKZkotSXVEbF9YWjk1T2VPUEhtVmU3VjJUY3huczVFS1hRSGtKQ3F0LVFMRGJVcS1Va3RYaVBHSDFGZkNXclpyR1A3UmFwYU90dEhJelRiQjlGNnJibm5IQkc0SzZMNklSVERadmZtMFpZWTM3dlk4ZjcyMmwwY1pva18zRlQ4TFd3?oc=5",
+     "source": "The Next Web",
+     "published": "2026-12-23T13:44:27+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": [
+      "cwibc.co.id",
+      "Limapagi",
+      "Peradaban.id"
+     ]
+    },
+    {
+     "title": "Australia blames offshore criminals, not state actors, for cyberattack wave",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Cck91OWZlVDNZdjZ3RnhibHNQWEg1UFVEbDRCRWxtQ0RITU80UE0waDVXUmYyUnlmalNEX2NUUzlqTDVlT1pOdjFPQnRZekowVWc?oc=5",
+     "source": "Digg",
+     "published": "2026-12-23T13:44:25+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Sompo Japan Insurance reports massive data breach involving third-party provider",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRnZiWTR5a0pGV0ZmS09OU05hSENGSlRXR1Y1TUloWmJuZkhtQ1VpdlNhTVJPSHlndzZ6N2sxUXpQZGVjaTZrNGhhUHR2b09qQXhIcHBOM1BXMUxTM3lvMG43Yi11QWtBVjJkTGhQSVgxRE9uTG9FOW9kRHhPMEZSTklBQURSZGNra3pFbloyNU1XQTNUdTVyS3lJTG0xTm9SY2U4TVhvcXUwSDI2eHlr?oc=5",
+     "source": "SC Media",
+     "published": "2026-12-23T13:40:41+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": [
+      "The Star",
+      "Asia Insurance Review"
+     ]
+    },
+    {
+     "title": "Japan's Impress Says Potential Member Data Breach Expands to Four Services, Including Watch+ and Impress ID",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjaTRtT1VDaC1fa2xvdU9Ed3JXakVtaFZMeHA0Q1JJMEJUc19Qcm9qMU1HMEVITGN6c2NLb0ctQkRHTXYxbWsyc2pJaFg2YTNSa1daaTM4aG4yRXNNNDZLd1k1TVNXR1lmSjdlVWNFXzFyMzlScGc?oc=5",
+     "source": "BigGo Finance",
+     "published": "2026-12-23T13:05:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Australia unplugs as hackers circle",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83MDV3WmFPZnNpVVNsYldZQl92T0YyQnNSSEI5MHEtZjBNOEJfNG5nYmxDX0FqalZROUpzR0tWRnItMFRuVXAzU3VsOUFGeWJZNEw4U3Q0TC01Z0VReFJlWFVoTUgyMTZxbjRrU1pZV19Ia2hUeTl0Y3dFMTl0NVE?oc=5",
+     "source": "Al-Bawaba",
+     "published": "2026-12-23T11:28:34+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
     {
      "title": "Rakuten Securities faces damages suit in Japan over asset data breach",
      "subtitle": "",
@@ -797,30 +870,31 @@
      "also": []
     },
     {
-     "title": "Australia Blames Criminal Syndicates for Cyberattack Wave",
+     "title": "Australia Blames Overseas Criminal Groups for Cyberattacks",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYdkZBbExOYmhzN04ybzh6QnpaMVRoRXBPQWdfbHVwVnVuMVJtSWZ0dS1ya0hTd0Z2emdsY2t3REJMTXBuaU0xLUdfVUpVNXJ5NzhucHh0UUdZT0JFd3RqdTE0a3ZhX3NJN1pOaXhDVWdmcjg?oc=5",
-     "source": "Peradaban.id",
-     "published": "2026-12-23T08:12:32+00:00",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01b0FkS3JqOHctakpGRXY0Znh2enJrOUVSMmRWVWFNLU1VLVRFMDBrVnJZQVRuWFRReG1hWHFweWJ1Ql83amhWZEpzVzljMV9zMTlvb0VyQThnWXRXeGN0VzBaeEhBLXVnLWFVXzFtRWxpdXgtLXFBbA?oc=5",
+     "source": "Demokratis.co.id",
+     "published": "2026-12-23T08:15:46+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
      "tags": [
       "APAC"
      ],
-     "also": []
+     "also": [
+      "BeritaJejaring.co.id"
+     ]
     },
     {
-     "title": "IKEA Malaysia alerts customers to data breach involving third-party provider",
+     "title": "Singapore's MAS puts financial sector on heightened alert amid global cyberattack rise",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMk1nOGtWc0k0QTMweXZHSWNnQlk3RFE2bHJVa3pPOTdDcm5TWDdYNmotbXJ3TGtTX19EMnc0VmpxeDVOLWFSS0lKOGhkdU40UHRIQTdPb2hOUms4ZEtJYTB6NUNoU1QzU0dLSUpsNV9KWXduS19iQ1c1WE5QOEdzVjV4MlBVcm5ZU0djZEpfSktGQ2FTcFV0ejRfWThxTWRCMURWZEtKUXdnd1FJMVJ3WWtuYnNpOE15bXdYNkpWT25pM2pp?oc=5",
-     "source": "The Star",
-     "published": "2026-12-23T07:16:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONGNFaVg0cnBRWHdTZXBKSGpmWm1MNHlmdWhTME4tRkFQNFBwQ0h2QW4tRVVaeEZJckZqOE4yNDU0dXotX0ppN0U3dUIxQmZ3Q01mV0kyUlRWR25Wa1RCM2RLZDlrVG5WTVlBMl9wblFEQzlmQzFrMW5zaXFYdUFIT0l3QWZZMHhoOWhGajg4d21tR0hlMURMUm94S3FXVWM?oc=5",
+     "source": "China Labour Bulletin",
+     "published": "2026-12-23T08:05:18+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
      "tags": [
-      "Breach",
       "APAC"
      ],
      "also": []
@@ -886,7 +960,7 @@
      "also": []
     },
     {
-     "title": "Singapore’s Cyber Security Agency raises threat alert level; calls for reinforcing of cyberdefences",
+     "title": "Singapore’s Cyber Security Agency raises threat alert level, calls for reinforcing of cyberdefences",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOT2ZPa0lBczlhNF80b1VaX3J1bUVTMWpDdnhYUi1DNXlqc1Q2ZGc0dEpQdVJ2dW1ILVVRT1I1SDB4SEJ6S0hlRVh4SlNQMll2dGQ3T3Z0b01xeTBEWlFHT05HcHVPY25pRUt1T19md0V2b1l2Qnk4eDZYR3FQaE9aMVdoeXU4ZHRFb09LNzQ1bkI3NDh2UUhXQ1BhdTEyaUxvS3NMeXFmLVdMRzVibDZfR0VtYkFLNTVKQTNXSS1LRnRnV05Jek5J?oc=5",
      "source": "The Straits Times",
@@ -923,76 +997,6 @@
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVkhiYkNQVkxNTmJGZTdQbWFMOVFHZVEycVp4TjVrRFQ4Rmc2QVdSNWFCSXdoZGw0czhlcUVYZjU1a3pWdFFEYlVpb0V6Vm85bWhnaEtsUVFXZHJ0OG9kUFdvekMycW1yOHR1WVRYbTJqWklWZENfdFdOa2huSm5uLUNn?oc=5",
      "source": "PRESS Insider",
      "published": "2026-12-23T04:45:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Japan eyes wider cyber monitoring amid attacks using home internet devices",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVUzJYUFBPamp0X2NhanU1SkpsbjNlSldkM2RIZ3BDMUpHaXdPbFppQ3N6Nk5ROGNKWkd1MVhSTEUzaWJ4eTVzeUs3a0NEWWdTeHREcWE5Y2o5dEhud2p1VlhnS3hIOWhY?oc=5",
-     "source": "毎日新聞",
-     "published": "2026-12-23T04:31:13+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Australia Warns of Cyberattack Surge as Apple Fixes iPhone Flaws",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5UR3plcEl2SXJZYnNhMWh5UkhQSXpreW10NXJOMWxZSWVZSVBBTDlOZ2xheDNvZnRxQXp0Tmp5LUp6NVFxMF9GYm13Zlliay1tUzVwcVRqS1lONFdQRGdEcGxXT1Ryb0N3Sm15dkxwMnV1TnBnQ0hRVXd3?oc=5",
-     "source": "www.suaralandak.co.id",
-     "published": "2026-12-23T03:03:21+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Australian Government Shuts Its Websites Over Cyberattack Fears",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTVZZZDRTNlBLZVpab3RIV1F4LWxiQzBWdVQyMWZMWFA3UWFjMjQ0d29fYXgwdnBUOFFMa0dOOTkwUVUxbndYODZjMXliTlhJT1NPUFVuR0JsSVlva2JUdHU1eHRlandleml3SVhtUUpPQ243UFhsREFtRUpnSURCMzdIWENnZlNjakpPb050b0FQSW9aaHZabDA5SW1wSUttYnlGLQ?oc=5",
-     "source": "Greek City Times",
-     "published": "2026-12-23T02:46:39+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Australia cyberattack brings a $234 million boon for Woolworths supermarket rival Coles",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNOWxwZk1Sc2trN3Y5RHB5RzBnTU9iNnptYkExcm5SSGlEeE1fYzh2bndMZUZ2cUx4clhac3pHT2pzRWFWRkgyN0llVk1haWZjZmVfZnlKUnNDdUU4clUtd0xPbmo5WURpOWRKQldrVEhDMkN6bHgyek1xSnVSY0wtQXcxUG8xNjVCeG1feUZaX2VueDhzb19GZ3NydzN6djg1LWZYbndrejFxSmJscjRRdFpneGFLN1hMNzViS1BZOHR3MzhlbEEtc3BqTi1heWFSa1VYU1A2cHFFa2xJWEZsd3hBWUJNY28zN0lqelljMVVveV9aaFp6STMwSFrSAYICQVVfeXFMTld0TC1VTVM0Y183dHNQeXoweXA1VGNOdUN1VWFGWFhnRlVRZE5SZ1F4VGczZVppb2w5Y0tzNGQydUREVFdQRW8xQmEzcDVYT21IZE93UWJLYzlqb0E2eE9Md0dpTUl4MmUwYmo0Qi1BTzNqM0ZTQ2N2ckNEVVRwQU1pVVV1a05lT0ktNy1jR2VTdnptZHB0RDUtbVVFOE5CQnduVFprRFFHenp3d2liZFNWV0dHU0IxbzdfMHgtNWNmUWNpY1FPd0pUSkZGNnREeWtKZ1RTampSZUtvUnhmb09pOVE0MFRKOHBWZHZlcVJpaE02M2hEenBTQ1p5WExHai13?oc=5",
-     "source": "The Economic Times",
-     "published": "2026-12-23T02:23:50+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": [
-      "The Straits Times"
-     ]
-    },
-    {
-     "title": "Australia unprepared for major cyberattack warns Pezzullo",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRHk0NVNuMUtCWmEtZnJzM1VhVm0tV2d1MWgwbjBLeVQtcVVscWc3WFRpUENZSHFHZ3NhWGZJNE10a29WT1BPTGpETXlLeUtQeWZPMWtyZU1YYWtmekJIb0RBa3IzdVBpLXlERUNlanZJbUlwdVJlaWl6YU5BSE5BS3hENWpzX0FLUE4zYmIzN1VOSFZKUmhkSlQyWUcwM3hia3dsTW9xaHZLUQ?oc=5",
-     "source": "7NEWS",
-     "published": "2026-12-23T01:32:44+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
