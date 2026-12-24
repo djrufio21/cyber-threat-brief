@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T18:57:28+00:00",
+ "generated": "2026-12-24T23:36:49+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -345,15 +345,39 @@
      "also": []
     },
     {
-     "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+     "title": "Singapore healthcare data breach impacts 1.1 million people",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+     "source": "BleepingComputer",
+     "published": "2026-12-24T20:35:45+00:00",
+     "date_only": false,
+     "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "AI",
+      "APAC"
+     ],
+     "also": [
+      "SC Media",
+      "The Standard (HK)",
+      "Reuters",
+      "The Independent",
+      "Plataforma Media"
+     ]
+    },
+    {
+     "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
      "subtitle": "",
      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
      "source": "The Hacker News",
      "published": "2026-12-24T16:02:30+00:00",
      "date_only": false,
-     "summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of…",
+     "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated…",
      "extra": "",
      "tags": [
+      "Exploited",
+      "Zero-day",
       "AI"
      ],
      "also": []
@@ -427,6 +451,7 @@
      "also": [
       "Security Affairs",
       "ShiftDelete.Net",
+      "Arageek",
       "2-Spyware",
       "KarloBag.eu",
       "CyberInsider",
@@ -600,92 +625,45 @@
       "AI"
      ],
      "also": []
-    },
-    {
-     "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
-     "subtitle": "",
-     "link": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
-     "source": "Dark Reading",
-     "published": "2026-12-23T22:51:14+00:00",
-     "date_only": false,
-     "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
-     "subtitle": "",
-     "link": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
-     "source": "The Record",
-     "published": "2026-12-23T21:25:00+00:00",
-     "date_only": false,
-     "summary": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-     "source": "BleepingComputer",
-     "published": "2026-12-23T20:56:29+00:00",
-     "date_only": false,
-     "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": []
-    },
-    {
-     "title": "Australian agencies pause online services over holidays to thwart hackers",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-     "source": "BleepingComputer",
-     "published": "2026-12-23T20:19:22+00:00",
-     "date_only": false,
-     "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
-     "subtitle": "",
-     "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
-     "source": "Dark Reading",
-     "published": "2026-12-23T20:00:16+00:00",
-     "date_only": false,
-     "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
-     "subtitle": "",
-     "link": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
-     "source": "The Record",
-     "published": "2026-12-23T20:00:00+00:00",
-     "date_only": false,
-     "summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
-     "extra": "",
-     "tags": [
-      "Ransomware"
-     ],
-     "also": []
     }
    ]
   },
   {
    "name": "APAC Watch",
    "stories": [
+    {
+     "title": "Australian job services provider MatchWorks confirms client data breach",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uV3dPd3NFZjBXajhYR1VydGlnR0JWaHVXc1BMcHgtU2tlUzd0YjlnUWxhbTJqUlY1bEhaY2VZVkpja2FqRHE1aWxkN2h5cGY4X2ZmMng1d09ua0tnUkZ1Rno1RHJqa2ZCdW9TZGpKOFFoUmVMV3EzbHQzWQ?oc=5",
+     "source": "Antigua News",
+     "published": "2026-12-24T20:12:24+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": [
+      "The Guardian"
+     ]
+    },
+    {
+     "title": "Data of 1.1M people compromised in Singapore health group cyberattack",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdDZsQ3JVamRiek1ORHhEWTFsZVdQQlNjRzJ4dVI2UVVsczlnV0JEN2tzNVZrQk9VVHZtLVJYQ25XRlZYeVdGS2RZaTZmUURJUjMxOG9PWm5qRmt6WExDS2VwTDhxNXkyRU1CU2hoM0RCNkVKWjZ2aEtQRVpnM1p1TUp0dmE2bEtZdy1JSENqMmJ2UDUwNV95MGk0cGRwT0I2MmRfck9IdV9relpBQ0J5eUxaTWtDY1cxRXJETQ?oc=5",
+     "source": "Anadolu Ajansı",
+     "published": "2026-12-24T20:04:07+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": [
+      "Firstpost",
+      "TOKENPOST"
+     ]
+    },
     {
      "title": "Suspected AI cyberattack may have exposed data of 1.1 million Singapore residents",
      "subtitle": "",
@@ -701,9 +679,7 @@
       "APAC"
      ],
      "also": [
-      "Reuters",
       "Hindustan Times",
-      "The Independent",
       "NewsBytes"
      ]
     },
@@ -722,11 +698,11 @@
      "also": []
     },
     {
-     "title": "Bank of India Halts Online Fund Transfers Following Suspected Cyberattack",
+     "title": "Bank of India temporarily suspends digital banking services amid cyberattack threats",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWUZKQURKQl9SZWxpWnVuSTRmTzZ0dWlrMndUTmFrRGVUQzdFTG9NWlJQN1BNRHR4UUd5Z1JvMGMyLWFtSGNDRmVIRFJQYU1hdWUtVUFjTFhKWFRTaXM4RXV6MS1IbVdKdHBUdFUxM1ZBUU8wNFk0RHJSeGdkVTdUN3N2eEFfcE9OcEFWUDR4dXRSUThaTzFZSURzSDJmaTN2NGQ0aDlQZmZWY3o4OGRtSQ?oc=5",
-     "source": "The Live Nagpur",
-     "published": "2026-12-24T17:43:01+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQRGQ3YllrRTBRaW1uUHFFSHZuMzY0YUVpT0t0YWtubzNHUjl3ZVZ3UU5GNHMwa2d3cjVDMm16RDhKeDBVOVdKNkJpTk5VYVpwMmtHUjIyQjFldjNUclRnRWU2M3ZLQ2VrSy01anhHaFdwZERqbFJfcktDU1RfUDd4ZWRCMzhYYVJOUnhobzhrcTN5dGtnWGxOdElyWm5vbkZlNHNzNXZYQWU4MHZMWEZxSm96Qk83MFA5dHd3WVNtMUVxbkhJejZoUE82VGNCLWV5bmpvQzBNeW95eW9BOTlGU1NLYnU4T0VnUXJ1eGdYV21ZU0R0aWhXLThiUklNVFFfS1NQLWxQdTFHQ0pyRTdjMExmakRXX2lnWllxSmdqeVc2VWltNlBWanVJRHNSTGVpX2RWY2c4UGYyakdGZTlkNVo2VTA5MXluMGZiUURJY1NraDZQdVBJZ2hGd0RQaGgwZlowZVExTQ?oc=5",
+     "source": "Dailyhunt",
+     "published": "2026-12-24T17:40:05+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -735,8 +711,30 @@
      ],
      "also": [
       "Crypto Briefing",
-      "MLQ.ai",
+      "The Week",
+      "The 420.in",
+      "Firstpost",
+      "The Indian Express",
+      "The Siasat Daily",
+      "PSU Watch",
+      "Rediff Money",
       "Rediff.com"
+     ]
+    },
+    {
+     "title": "Bank of India halts transfers and QR payments after suspected cyberattack",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdm1Cd2pVQkFqdjltYXpHTWNjMDVoMG9nenJ0cnFiblVvSktFemxyTE1EU3BsM1BGVnJveEFGWWJ6UDBwcXBkVEhiSlgzck1aVHdybGN5Rms4TWVlakpQMkVkUmx3ZU1ZbGRaQjY0RU14ZVpaV0V6VXlXQmRfekQ5YWtHZldjQW1sTlAxZDhzd2tvVFRpM3VOdFN1Z2h1NG5xWmVaQWR5NFI?oc=5",
+     "source": "MLQ.ai",
+     "published": "2026-12-24T17:24:22+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": [
+      "Livemint"
      ]
     },
     {
@@ -756,40 +754,20 @@
      ]
     },
     {
-     "title": "Bank of India temporarily suspends digital banking services amid cyberattack threats",
+     "title": "Singapore’s NHG Health suffers suspected AI cyberattack affecting 1.1 million people",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNY2Y1UWpLdkpkVElULUpjMExjVlEzWUJ3TzlZRTQxQ1VCMzBoalFobUVDV19TRXRVQ3dTM3VJazhCWC1yNmFLT2FiRGRqUVlHUmRiU3hKY3BsMUdLOU9FTlJCenE4bjZTVFF0dmh5SlJ2YWRkUzNDYW1zV2hjMW9mTjczRFctTlNjUzloTlhXQlgyZUhkN01yWFI2NnVYZVB3Ymx4cVVyNkhEanNuQnFNRmZTRjJaSS1MU2dYM2hrTlRzYkZSVHpzYjR3?oc=5",
-     "source": "The Hans India",
-     "published": "2026-12-24T16:28:04+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUGF2dVM2OEhxa1QzV3gycV85eXFMTnJFSkdSTWlGd3l0MzlfV1R6MkVVYXlxSWRRTUFDRlZWMXRGV3BLUERnb1RtLWhDejBJaTVzSFpMblo2VXY1VEM2WDBXQzFYcVlIcS1od0pzb2ZPUnJFRy1ZLTFzR18tUGRwTzYyUGZjaWUzSTRqUWZEcVhUZkRUZUl4bUlNR1k5clBPbEdCNmhBSENzdzU1WXY0R3ZvTGhvcTUxeGpUSzZCZnlnNmQtM09INUM4OGozeGZwZXVySGttZE9KamdZZFM1cDh3cU1Ldw?oc=5",
+     "source": "ET CIO SEA",
+     "published": "2026-12-24T16:39:01+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
      "tags": [
+      "AI",
       "APAC"
      ],
      "also": [
-      "Firstpost",
-      "The Indian Express",
-      "PSU Watch",
-      "Rediff MoneyWiz"
-     ]
-    },
-    {
-     "title": "Singapore's NHG Health hit by cyberattack, personal data of 1.1 million people exposed",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcjAwLVppczNPN2t0ak54R2JKVUVqSXhJeDBuTHlqdGlicl9GZnhsVW02WENtTTR2bDR3Rkc4elZKdFRZQUJvY0VzMWVmd2d0ZFhDSnpDMTZxZy1LMXlXNmJoZzZsLWhvNzA3SFZ3M3UybjNEaWhfdWxLT19sLUVWZU1mWkZPVmdkWjZTb0lxcXNiOGtBZHpSRnRVa3RnY3J1UEN0SEY4VlZfZ0Q3SHpUb1BBWDE5SWlTUnBYVGlENGExOGVFaWN2R9IBzgFBVV95cUxOalRheDk1WkdxSm5pUDR1cWxKOTI4QTEtYUFRT3hKekZTbE14MTNXbFJneU5iT2JWWXdMU0ZDMk1MVlZNczRYdXYxU1FDZl83REptV3o3c3JpOWFSby1vN0w0aXFlSWozcHQzR3ZYNzUyRW8zZFNhcS1lal95azdPNzltbzlYa0FNTFluWGc3THp4RnBDRl9wbzRGZjNiUTRxM01CR1g4S3I5TEw0dTZYXzh5NWpxNzhmdDhrSTYyeVB3WXExMXpQeWgxc3Utdw?oc=5",
-     "source": "Firstpost",
-     "published": "2026-12-24T15:00:28+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC",
-      "Breach"
-     ],
-     "also": [
-      "TNGlobal",
-      "Plataforma Media"
+      "NewsBytes"
      ]
     },
     {
@@ -814,7 +792,7 @@
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNaDlYcnBfNzI4QThNcVlIWnN1VHRmR1RpVVFyOFhEUTUxWTdyOEZndmI0bXBvVG9HbmprWnhWYk94OHpZS1RVck9aNjVBRWhIcV80UWpPQnktZVVTZlFhZXRvYlg4RG9uMTZnX2pNVGxGUVFiYXctTGgzUkxmbEdELTNLZWo0LWpWYUlaanpIaHA0aEJTOFZ3VDkzT3MyVU44RUU4WEtmMFNUZU5JVTZlMENlUzNvczcyOW1qNEtFTkhfNXlLNWFWWmdqaUlLbmhqYjBmaGp0VmNZaUUzZHdIZEREYl96ajJHRkFMSnh4WU5ENWFKWjg1dmlFaDBzODd2Q2liMWl6WDZYY1Rh?oc=5",
      "source": "The Economic Times",
-     "published": "2026-12-24T12:45:00+00:00",
+     "published": "2026-12-24T12:47:42+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -825,6 +803,21 @@
      "also": [
       "NewsBytes"
      ]
+    },
+    {
+     "title": "Singapore's NHG Health CRM data breach exposes personal information of 1.1 million individuals",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUVlWazEtdW9tLU96MDctWHI2TVNHdWZZSnVqck1HSEd5MUZaclNjNmVaVGdJRXNTMnBuNE9qUXQyOXZhTDUxNFBWOHFXc0ZOT2pCbkg4cWtZUHN0RmVMQ2tiX3c1OExic2VWTDhBNUhiZzJPRVNyOHhULTRqOHFZbUNJWk5xTXBFSElGM0RjaUlWcXMwRDdLRVo1bjg4VG9VQTBCVTN3SWJsOV9WOHFmWEkzOW0tRHVzeE5yWnBFdXhtNVdnX3MwSw?oc=5",
+     "source": "TNGlobal",
+     "published": "2026-12-24T11:38:50+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": []
     },
     {
      "title": "Outage or Cyberattack? DJI Osmo Pocket 4P first look & tech-packed JSW Combat | Tech Today - India Today",
@@ -843,9 +836,9 @@
     {
      "title": "Cyberattack halts keirin bicycle races in Japan",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZElkclhUc1g5Y3hNNjA0a0V3a19rbEZzakd3WmxxTkF4TlJoRGM5YmsteF9jTW05UkRMZkpCTS1hTk4tVHpkak01bm9VUmtZSVBMSlNVbHp3UldEUlplS05fOTlIWENBSllxemlnZ1JUWlktcVoxRjdyOUs3RVJGY2ZSZTdKSXBFdjJfSlc5LWwxT1cxa2c?oc=5",
-     "source": "アラブニュース",
-     "published": "2026-12-24T11:20:19+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1sS0Jkc1R5djVxMXZrd0FpNlJsQXc3THRNS0hHS2VYa3k1cWJRY3d6b2RFNThtcWJLOGZV?oc=5",
+     "source": "Howl.link",
+     "published": "2026-12-24T11:07:13+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -853,6 +846,7 @@
       "APAC"
      ],
      "also": [
+      "毎日新聞",
       "Japan Wire by Kyodo News"
      ]
     },
@@ -872,56 +866,15 @@
      "also": []
     },
     {
-     "title": "Cyber attacks keep banks in Asia on alert during holidays",
+     "title": "MUFG Bank Issues Urgent Warning to iPhone Users in Japan: Malware Infection Possible Just by Viewing Ads",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBaSHdQMTlQNXF3bDlWazNfb0ZKQ0k1RVE0Z0g0WTY4N0ptbS0xb3NIakJESklFZFdJaDZ3MlZwTWt0TlJ4aFJ6MktyUXdvUkQx?oc=5",
-     "source": "The Edge Malaysia",
-     "published": "2026-12-24T10:05:24+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Singapore Health Group Investigates Cyberattack",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PMjFpcWs5X19CRFZIYWhhM0ZoQy1iRjYwRzF5OHZTZEEtSDgxcGUxSUVZb0JJN25QSjNPLXctb1VodDk5dUpOMEpiXzRlejhqOFltcUFLU0NQS1k?oc=5",
-     "source": "TOKENPOST",
-     "published": "2026-12-24T09:56:11+00:00",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uOExBc3l3X3RIbHp6YWJqVEx2QTNxbjJqb0UtbVoyLVJ2TlViTVd2S0JHaHM0VVZJa1F3N1IyTjZQdUFFSTVsRXBlUDFwdEJhVVhJaVRYMHlDaDlNeGNEX2NIMmVoQlZNLUlfdWp4bUFYTEQzN0E?oc=5",
+     "source": "BigGo Finance",
+     "published": "2026-12-24T10:35:02+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
      "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Woolworths Offers 5x Everyday Rewards Points After Cyberattack Disrupts Christmas Shopping in Australia",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMjdwaURCazZCTWtiU2syOWJ3Qi1GUmo0UzZwUXRzS2M1bUFkUEtOQ2V1WUZibFZxa0Vwc3JIUDEtemplUzl6TWNFME9qT1ZuTDdvZzZadUlXcnl0a1hWaFRwSjBRTDV2VUxIbDFoMjdBRWxUWjhSTTI3aWxKYlpnb1hDeVNpNHRIa21FTUZfbk9SRmM2QXl1cXo2LWpJaGRQdTM4RXFQSG1ncWFOMnhvazFBV0VLa0ZsWlUw?oc=5",
-     "source": "International Business Times, Singapore Edition",
-     "published": "2026-12-24T09:52:58+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Suspected AI cyberattack puts Singapore NHG health records at risk",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd0NwNzlWaFBDaU9PVmZpd3MzU1hLa3hnNGNadlNDaXpWcGF6aks1djlkRTZZLU5Uc01LU1paTVFYcHBWbXlmRUx4TXBuMUxtaGVMTVlmSVkyWUpXVWZuMWI2dlhQYm5ZNHBsZmpHcF9BVjMybVBpbjdnNkNKcG1PSjFPSUtYVi1rMXJ2dVR2UldvejJ4VXg0c3prS1VYblhaTzNkR295YlZBaGlyMFFRQWhIdw?oc=5",
-     "source": "NewsBytes",
-     "published": "2026-12-24T09:36:09+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "AI",
       "APAC"
      ],
      "also": []
@@ -1113,18 +1066,6 @@
      "tags": [
       "AI"
      ],
-     "also": []
-    },
-    {
-     "title": "Pour one out for our incident response friends",
-     "subtitle": "",
-     "link": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
-     "source": "Cisco Talos",
-     "published": "2026-12-17T19:00:00+00:00",
-     "date_only": false,
-     "summary": "In this newsletter, Joe talks about our new reality of AOF-based attacks, what can we do for our responders, and how to stay sane.",
-     "extra": "",
-     "tags": [],
      "also": []
     }
    ]
