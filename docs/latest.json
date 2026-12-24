@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T23:15:17+00:00",
+ "generated": "2026-12-24T03:28:51+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -325,108 +325,6 @@
      "vendor": "Ping Identity",
      "product": "PingAM",
      "cve": "CVE-2026-133146",
-     "also": []
-    },
-    {
-     "title": "CVE-2022-32793: Apple Multiple Products",
-     "subtitle": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
-     "source": "CISA KEV",
-     "published": "2026-12-16T00:00:00+00:00",
-     "date_only": true,
-     "summary": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
-     "extra": "US federal patch deadline 19 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "Apple",
-     "product": "Multiple Products",
-     "cve": "CVE-2022-32793",
-     "also": []
-    },
-    {
-     "title": "CVE-2022-26771: Apple Multiple Products",
-     "subtitle": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
-     "source": "CISA KEV",
-     "published": "2026-12-16T00:00:00+00:00",
-     "date_only": true,
-     "summary": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
-     "extra": "US federal patch deadline 19 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "Apple",
-     "product": "Multiple Products",
-     "cve": "CVE-2022-26771",
-     "also": []
-    },
-    {
-     "title": "CVE-2024-3157: Google Chromium",
-     "subtitle": "Google Chromium Out-of-Bounds Write Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
-     "source": "CISA KEV",
-     "published": "2026-12-16T00:00:00+00:00",
-     "date_only": true,
-     "summary": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This…",
-     "extra": "US federal patch deadline 30 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "Google",
-     "product": "Chromium",
-     "cve": "CVE-2024-3157",
-     "also": []
-    },
-    {
-     "title": "CVE-2026-120017: SAP NetWeaver AS ABAP and ABAP Platform",
-     "subtitle": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
-     "source": "CISA KEV",
-     "published": "2026-12-16T00:00:00+00:00",
-     "date_only": true,
-     "summary": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users…",
-     "extra": "US federal patch deadline 19 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "SAP",
-     "product": "NetWeaver AS ABAP and ABAP Platform",
-     "cve": "CVE-2026-120017",
-     "also": []
-    },
-    {
-     "title": "CVE-2025-29927: Vercel Next.js",
-     "subtitle": "Vercel Next.js Improper Authorization Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
-     "source": "CISA KEV",
-     "published": "2026-12-16T00:00:00+00:00",
-     "date_only": true,
-     "summary": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to…",
-     "extra": "US federal patch deadline 19 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "Vercel",
-     "product": "Next.js",
-     "cve": "CVE-2025-29927",
-     "also": []
-    },
-    {
-     "title": "CVE-2026-86934: Claris FileMaker Server",
-     "subtitle": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
-     "source": "CISA KEV",
-     "published": "2026-12-16T00:00:00+00:00",
-     "date_only": true,
-     "summary": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing…",
-     "extra": "US federal patch deadline 19 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "Claris",
-     "product": "FileMaker Server",
-     "cve": "CVE-2026-86934",
      "also": []
     }
    ]
@@ -774,11 +672,52 @@
    "name": "APAC Watch",
    "stories": [
     {
+     "title": "South Korean Electric Company Data Breach Leaks Classified Military Documents",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOM1NxS2NvMTBtYlpCNWlUMG5hMTVDOFNnemo2OUZ4bkZkM056czNJTENnMHprNUktcFNFd0REUmMzZVV2NFFqeV9iRHN5dFlfY3o0Y1Z1alVyZlIyeUh1eGduWGlpUGpfcnZjVjc2WjF5QkU1OFpDak15NlNGRnREd09BN3lCODZQYVBXS0Y0cE9VaDk0ZG5JdEN0TFZydHJxSGZnLXNkc1ktVDUxOFpEZDVhZk56V2hBQzYw?oc=5",
+     "source": "Ratopati",
+     "published": "2026-12-24T03:08:25+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
+     "title": "Australian government services go dark on holiday cyberattack fears",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWHA3QTRHemxwbTBaUkpGaE9NTlBwWUZneFRHRnJiWmZTdE10M0ZyUDAwRExCX2VfM3AycFdIdVRtT01ybzFPaW5venNrOEdTMHpRZkVWVU5kM0h5U191RmhXY1M2MjdPbmFtOHlmWElDdWdTTUtQNUs0djZoYWxfZ2dxLXpxeXIyZXdpeTYxUHZYSVNiRFNKdTF3YUFqemlsTVN4cHVfeHNIUQ?oc=5",
+     "source": "CNA",
+     "published": "2026-12-24T02:24:25+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Mumbai: IKEA India warns customers against suspicious emails after data breach",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORHZweTVnRWxtNUlCWDExcFJfVThFUDZ6aUw4bEFpMlAtQk04NF93OGZBUTJSQWpiRFNENU1oU254SlpHZEZHb2Y0eDBudS1fc1NkMUREdTloZXBzUWlyS2pUTldvcllpMFlFaWI1VnByeVFWRmpKZ0tFSFRqMVhKUGhJXzk3cW5lZnliSEpuVVREYm52YjZmTTRiOTloZDVJX3hDQWdiNHQzYnNoSDdrcVVvRFctS25PdDZ6OFhfTGxIcjVqdmR2YzM3NWtwaklFZ0hjdGJHajI?oc=5",
+     "source": "Mid-Day",
+     "published": "2026-12-24T02:18:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
      "title": "Australia’s Praemium’s wealth management platform hit by cyberattack",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPN0FUTkVCcHNIOHEtdVB3MDFSaTBHUGJNWElJVVdqcFlEbEZQb2FocjR0QjU3TE1fWkxOUlRjYTdNYk5tR25IeWdaZ1AtQ25qTV9hbEtrWUdDMDdPbmJrSG1pVnY5MFRRTjQwVmY0Z21TSkJ3NEZyUDl2YzJPMHE3UzZXWnZRUUlOT1NtdDBsOUNyb3VDLS1LRGo3NA?oc=5",
-     "source": "WSAU",
-     "published": "2026-12-23T23:11:39+00:00",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObDQtaWxCQl9UZHVCUnZ0TWFPVHA4QVlfNFFMTzNSaUFqaW1FSC1UeC01cnBpWkRWUlRGeXNha19LbWdnazNzZVRxaHdVUjNDMnhYR0JseWl0UndMUW1jR3RQUjk4R2xWX0tYakRBXzhHbVd0UDkxOTZpdkJjeUhYc1F5dWF5WF9YanV3UzFoY18?oc=5",
+     "source": "SRN News",
+     "published": "2026-12-23T23:28:21+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -786,23 +725,8 @@
       "APAC"
      ],
      "also": [
-      "www.marketscreener.com"
+      "CNA"
      ]
-    },
-    {
-     "title": "CrowdStrike sees Japan as key market amid AI cyberattacks surge: CEO",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcU1jVlFiUU1sVDlDRm0zNnQ1TW1paDV1c3JkZXRYV2NfVXBySmlrVG1VdnZqTXBqVzNKRmV3Nmc4OVV5d0lXeGpTNjNJbFNRcVoxRlY4YUgyenRfU1JTT3BmbHNTZXN4NjN3N0VkQ2lTT1l0bkM1UEFibHBsaTZZb2RqWXlyYmR4Sm5OdnB6Znp5VElOU2RSVVVSdm1sV0ZqclJRV1Y0WUNBZk9pc2JZbjRudWZPZUk?oc=5",
-     "source": "Nikkei Asia",
-     "published": "2026-12-23T21:07:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "AI",
-      "APAC"
-     ],
-     "also": []
     },
     {
      "title": "Golf Australia Confirms Data Breach Affecting 4405 Golfers",
@@ -838,41 +762,6 @@
      "also": []
     },
     {
-     "title": "Australia attributes cyberattacks to offshore criminal syndicates",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM2picnRBVHBvdFhvamZsdTJvdnBDd2pvUThNMnlsNTlmWm14UWozRC1KRTQ2NTBrQjdQN0EwV2dTMFZHZkNyME1tSzA0Ml9mR1V1THNWa1FKLXotc3pNekZBQ1IyRlhrUllWd1dmQ2RaamM2ZVlrSFpNUnkyV0g5VDVJTVgwZFRqU0Rtc05YX3lnR3pPWDlleDhkTVJXMmlHQzJhWjNrM3F4aWpseGhHVVdxcENyRnhs?oc=5",
-     "source": "FreshPlaza",
-     "published": "2026-12-23T17:07:52+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": [
-      "gadget.qoo10.co.id",
-      "cwibc.co.id",
-      "Limapagi",
-      "bsinews.id"
-     ]
-    },
-    {
-     "title": "Australia shuts down Government Websites amid fears of Cyberattacks",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWldJa19GYkhfRkRxMzJPNExNUVdwM2Vody1mZEcyd2lIeGM5b1Nma3drZmNmc05yRXhwSFNJTVkxUmdHcEYtRFpOOFVzZG85WlRHekVnNHhvVzZiMDF3TGJ1MkJFeUpKZ1R3LWg3WDlUMGRQT3d0RVFrYlRpUHlmbkhpcEMzNmxfUTdROUd0RWRhNUdsaWgtRml2elZSOEJuVEluY2JkSWI4ZTA?oc=5",
-     "source": "Cybersecurity Insiders",
-     "published": "2026-12-23T15:20:51+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": [
-      "Greek City Times"
-     ]
-    },
-    {
      "title": "Australia blames 'criminal syndicates' as Fidelity confirms a breach",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRzFBalpKZkotSXVEbF9YWjk1T2VPUEhtVmU3VjJUY3huczVFS1hRSGtKQ3F0LVFMRGJVcS1Va3RYaVBHSDFGZkNXclpyR1A3UmFwYU90dEhJelRiQjlGNnJibm5IQkc0SzZMNklSVERadmZtMFpZWTM3dlk4ZjcyMmwwY1pva18zRlQ4TFd3?oc=5",
@@ -886,6 +775,8 @@
       "APAC"
      ],
      "also": [
+      "cwibc.co.id",
+      "Limapagi",
       "Peradaban.id"
      ]
     },
@@ -901,9 +792,7 @@
      "tags": [
       "APAC"
      ],
-     "also": [
-      "Insurance Journal"
-     ]
+     "also": []
     },
     {
      "title": "Sompo Japan Insurance reports massive data breach involving third-party provider",
@@ -919,8 +808,7 @@
       "APAC"
      ],
      "also": [
-      "The Star",
-      "Asia Insurance Review"
+      "The Star"
      ]
     },
     {
@@ -953,37 +841,6 @@
      "also": []
     },
     {
-     "title": "Singapore highly warns against cyber attack wave",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdWl3OUh4NXp0eGVicWU2SjZDckJWblBVOS01RnhCYnVCMGlKRkdKcXlVV0RxRmtJbkVXLWJsckM3TnlGTkRXS1N2dlJydkE3VlU4RXo2WEltbjZpR01CQjNPcHpQbU9EYS1NRE1PTG4wcDB2VGpWUklsaGtJN2lkT193TE10T2Vqc1BESTYxcTNmWnZxdTJLRWJXdmNGVlRvVUE?oc=5",
-     "source": "Laodong.vn",
-     "published": "2026-12-23T09:13:40+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Singapore places financial sector on heightened alert as cyberattacks rise",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUkNYX2dXaUpXakNJQU9SYjRWbXo2cnhtQmVHYUFNS3A1VE9FWHQyUm9ZclgyeEhWRkhPXzlLZ0JhZW5VdW9VMGpwOHdWVG51YkNjaTYtVldnVXBlNWNILWZQaTlqV1dTdm1PejJpT3VaT3llZXo0aW9WcTlDYzZUOUJuZFNPOXdjM2huZEQ3cFdQSy1pNmYxTDVPR3BOcU9SWElqNW5qUFR1TUszVmJIRTdGTEQxUThMSnlySW02a281SF9f?oc=5",
-     "source": "Reuters",
-     "published": "2026-12-23T08:38:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": [
-      "China Labour Bulletin",
-      "South China Morning Post"
-     ]
-    },
-    {
      "title": "Rakuten Securities faces damages suit in Japan over asset data breach",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQU9BMFptX1hqelUwaHVTTnlMUzhocU43dDltOGNjZ21XVW1sTHVnenFsNTgyWTN4ZFdPNUNjRGFkb0Mxc3dWVXR5SGRWbGRRcTI5S2FEdEZFWmlsbFFvaFljT1d2clFVSndZYlRpNkVFQ1hscXR1MFpaNmRvM3IwRW1fRmM3a005aFBjeHRMNkd3Z0xncHdWTjRZOGFSQTUwSDl5WHRzTHYyd3pvbjJ3aDl30gFaQVVfeXFMTVNIYXlXTlBVRXFQOVhhYlRTbjZjcXN2bk9hZVNidGtpNG5mQ3ZjcEEyeDZ4SFlWQWZaMXNvU0hubWNQb3BqNWFqY2RYaXJRVDBrTlQxallqNUJB?oc=5",
@@ -1001,9 +858,39 @@
     {
      "title": "Australia Blames Overseas Criminal Groups for Cyberattacks",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbXRoLVJLNFUyYUZJZ2lsZXhZUUZZLWo0YzZ5aXYxM3FVcnZWSzh3QVNFX3lOTGFVZkJjaWZlRVFZX2pNVDQzUURkN3dfVXlVTHJxZTNKbVE3SnZiWFdzMUtVUUVWRFRRbFA0SkN6TWJYS3oyaDgxVWEzaGk3TXJvUWhTb3MxUQ?oc=5",
-     "source": "BeritaJejaring.co.id",
-     "published": "2026-12-23T08:12:41+00:00",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01b0FkS3JqOHctakpGRXY0Znh2enJrOUVSMmRWVWFNLU1VLVRFMDBrVnJZQVRuWFRReG1hWHFweWJ1Ql83amhWZEpzVzljMV9zMTlvb0VyQThnWXRXeGN0VzBaeEhBLXVnLWFVXzFtRWxpdXgtLXFBbA?oc=5",
+     "source": "Demokratis.co.id",
+     "published": "2026-12-23T08:15:46+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": [
+      "BeritaJejaring.co.id"
+     ]
+    },
+    {
+     "title": "Singapore's MAS puts financial sector on heightened alert amid global cyberattack rise",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONGNFaVg0cnBRWHdTZXBKSGpmWm1MNHlmdWhTME4tRkFQNFBwQ0h2QW4tRVVaeEZJckZqOE4yNDU0dXotX0ppN0U3dUIxQmZ3Q01mV0kyUlRWR25Wa1RCM2RLZDlrVG5WTVlBMl9wblFEQzlmQzFrMW5zaXFYdUFIT0l3QWZZMHhoOWhGajg4d21tR0hlMURMUm94S3FXVWM?oc=5",
+     "source": "China Labour Bulletin",
+     "published": "2026-12-23T08:05:18+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Australia cyberattack a boon for Woolworths supermarket rival Coles",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdHdTTFl6MzZQZzIxRE1taXBSYkwtZjdiUXktUnR0VGYxSWQ2Rnc4NC1GcWp5bTdUM1BTdmNnRGJZdkRaSUZkLWpZWE9hc2pRcWZ5ZG9LX1diTzJpVkZabUtYcVlWcE5DWkp4bTFhZHFUdUVmaEhJY01hWldJLUM5SWJpZnRpdlFDX20yZ3h4dnVMV0lVZUE?oc=5",
+     "source": "eNCA",
+     "published": "2026-12-23T07:17:26+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -1265,18 +1152,6 @@
      "link": "https://www.hkcert.org/security-bulletin/ibm-websphere-products-multiple-vulnerabilities_20261223",
      "source": "HKCERT",
      "published": "2026-12-23T01:00:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "SonicWall SMA1000 Series Products Security Restriction Bypass Vulnerability",
-     "subtitle": "",
-     "link": "https://www.hkcert.org/security-bulletin/sonicwall-sma1000-series-products-security-restriction-bypass-vulnerability_20261221",
-     "source": "HKCERT",
-     "published": "2026-12-21T03:00:00+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
