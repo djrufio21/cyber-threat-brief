@@ -1,9 +1,112 @@
 {
- "generated": "2026-12-26T01:22:12+00:00",
+ "generated": "2026-12-26T07:28:39+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
-   "stories": []
+   "stories": [
+    {
+     "title": "CVE-2026-156442: Quantum CatDV",
+     "subtitle": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+     "source": "CISA KEV",
+     "published": "2026-12-23T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+     "extra": "US federal patch deadline 26 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Quantum",
+     "product": "CatDV",
+     "cve": "CVE-2026-156442",
+     "also": []
+    },
+    {
+     "title": "CVE-2026-156441: Quantum CatDV",
+     "subtitle": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+     "source": "CISA KEV",
+     "published": "2026-12-23T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain…",
+     "extra": "US federal patch deadline 26 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Quantum",
+     "product": "CatDV",
+     "cve": "CVE-2026-156441",
+     "also": []
+    },
+    {
+     "title": "CVE-2026-125615: Six Apart Movable Type",
+     "subtitle": "Six Apart Movable Type OS Command Injection Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+     "source": "CISA KEV",
+     "published": "2026-12-23T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+     "extra": "US federal patch deadline 26 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Six Apart",
+     "product": "Movable Type",
+     "cve": "CVE-2026-125615",
+     "also": []
+    },
+    {
+     "title": "CVE-2026-144980: Six Apart Movable Type",
+     "subtitle": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+     "source": "CISA KEV",
+     "published": "2026-12-23T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+     "extra": "US federal patch deadline 26 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Six Apart",
+     "product": "Movable Type",
+     "cve": "CVE-2026-144980",
+     "also": []
+    },
+    {
+     "title": "CVE-2026-138442: ServiceNow ServiceNow AI Platform",
+     "subtitle": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+     "source": "CISA KEV",
+     "published": "2026-12-22T00:00:00+00:00",
+     "date_only": true,
+     "summary": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary…",
+     "extra": "US federal patch deadline 25 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "ServiceNow",
+     "product": "ServiceNow AI Platform",
+     "cve": "CVE-2026-138442",
+     "also": []
+    },
+    {
+     "title": "CVE-2026-145459: Apple iOS and iPadOS",
+     "subtitle": "Apple iOS and iPadOS SQL Injection Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+     "source": "CISA KEV",
+     "published": "2026-12-22T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+     "extra": "US federal patch deadline 25 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Apple",
+     "product": "iOS and iPadOS",
+     "cve": "CVE-2026-145459",
+     "also": []
+    }
+   ]
   },
   {
    "name": "Breaking Threats",
@@ -16,6 +119,18 @@
      "published": "2027-02-09T16:00:00+00:00",
      "date_only": false,
      "summary": "",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+     "source": "The Hacker News",
+     "published": "2026-12-26T06:46:11+00:00",
+     "date_only": false,
+     "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer…",
      "extra": "",
      "tags": [],
      "also": []
@@ -78,9 +193,7 @@
      "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
      "extra": "",
      "tags": [],
-     "also": [
-      "The Hacker News"
-     ]
+     "also": []
     },
     {
      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
@@ -122,32 +235,6 @@
      "extra": "",
      "tags": [],
      "also": []
-    },
-    {
-     "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-     "source": "The Hacker News",
-     "published": "2026-12-25T06:53:34+00:00",
-     "date_only": false,
-     "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-     "source": "The Hacker News",
-     "published": "2026-12-25T06:09:38+00:00",
-     "date_only": false,
-     "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The…",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": []
     }
    ]
   },
@@ -155,15 +242,140 @@
    "name": "APAC Watch",
    "stories": [
     {
+     "title": "South Korea says suspected AI hack may have exposed 860,000 travellers' details",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1KSHF0Q1lLUnhWam1kLVNJSXh2ZXVaM0pXY2xJemtkQnlZVEw4T2o2S0pRN2NYcHhrUmlZOUt0NEYwRmM4bUQ5bi1VQzVmN1dsd2w0Y2o4Xzh0WF80S3d1MGNyNGM5ZkxSbzV0eVpCOURLWjFrbjdv?oc=5",
+     "source": "3News",
+     "published": "2026-12-26T06:14:34+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "AI",
+      "APAC",
+      "Breach"
+     ],
+     "also": [
+      "ClashReport",
+      "Howl.link",
+      "ET Enterprise AI",
+      "Al Jazeera",
+      "Tekedia",
+      "سانا",
+      "WION",
+      "Latest news from Azerbaijan",
+      "The Independent",
+      "Free Press Kashmir",
+      "UA.NEWS",
+      "Anadolu Ajansı",
+      "CEO Economy",
+      "Newswav"
+     ]
+    },
+    {
+     "title": "Zurich Life Japan Data Breach: 1.5M Records at Risk",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTFJBcUptYmRhbzdvbjFGYnE2bG9mTlBkQ3BlRzFTdWw1b1lTZGJ1MWpsMGJ5MW5PdEZia0JuWU1UMW9CeUlsd2tQbnQybzJpdy16OXlRR19GeENmdkV0U25FVDJJam1fMjZFRDF6WjlZRGQ3QU9aVV91VHotTEVCV2hUOGo?oc=5",
+     "source": "shattered.io",
+     "published": "2026-12-26T04:03:45+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": [
+      "Startup Fortune"
+     ]
+    },
+    {
      "title": "Indian banks face December cyberattacks and outages with digital services suspended",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOLVg3S0h4Uy1aemJvQXNiZnp5MXprMC1ieV84OTFUUnZlcTJYa3h5djhVQUU3azU5cWs4eWZUV3NXM2ZCSW9RbXowZFlWRDBqbDlLUmFwam5lVmxJZmFWT1hwYXY4RDkzb1FqVm1GNlg0RFNWS1ozb29xaV9GZDMwT3c5SGU0NjJIMldVSHdaVjdfWGUyYkRneUFoZEJsMmh1dEpwM1lQZTNobmctYU1VcDlSc1FMXzhURWpyVHJFX0tqUjJnbU9jSU9pQzBGTk1sd19VRWFLV1dkV0YtenhqMVFPc3p0a0ZUejRmVUszNzZhLXEzd2pVX09FeWJxZ0RXSUHSAdIBQVVfeXFMT2NuM3gzdTMxT0pTb1R6ZmwzWWFMQkVkeWhLTExxbk9uLURvYUpyUGZIT2lzX0FET2JOZkFYR2VTUm5qZ1BCZzRaYmtiSlk4YjVJSW9iNzQ4U09iRk45ak43ekRFa0VzaThsbDNoRDE4Z2FnbV9ZZXZ4WG5lM0N0YXVycUZjM2JJNDlnNDNoOHFta1BFMGJDNTEzSmxvd0QxUDlMVHU3alozVkV2dF9jVUg2SFlFRjRWRXE3ODNudWxFTnV3VWxGaWtoSmhtQk9ZOFd3?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ2hzU0MyWjVCMGdIM1FuNUd1dEVmTklHY0pOZ0lMendyYWY4T01SRGluYmRzaEE2TC01Mm5IN3BsRGprSnVPOTNUSXlJbE1Pa3FpVXl5YUtvQ0VORm50VjVjQUpmLWU5a3hkQWVhTmhRNWVxOFhkVGstY0JMaW9ueDhodXdmNjd6WGdDRVBySUg4Yzd4NDcxV081TktwNFJkM1JkZE1MN3BuSThMUkFkdXF1SEdTZTFPZE1WWFZaaER3czhHb0dlZkJDS1rSAdIBQVVfeXFMT2NuM3gzdTMxT0pTb1R6ZmwzWWFMQkVkeWhLTExxbk9uLURvYUpyUGZIT2lzX0FET2JOZkFYR2VTUm5qZ1BCZzRaYmtiSlk4YjVJSW9iNzQ4U09iRk45ak43ekRFa0VzaThsbDNoRDE4Z2FnbV9ZZXZ4WG5lM0N0YXVycUZjM2JJNDlnNDNoOHFta1BFMGJDNTEzSmxvd0QxUDlMVHU3alozVkV2dF9jVUg2SFlFRjRWRXE3ODNudWxFTnV3VWxGaWtoSmhtQk9ZOFd3?oc=5",
      "source": "TechGig",
-     "published": "2026-12-26T00:23:03+00:00",
+     "published": "2026-12-26T03:03:53+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
      "tags": [],
+     "also": []
+    },
+    {
+     "title": "South Korea Probes Cyberattacks on Customs and Yonsei",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ad25LdmgzMWxrWnNld1N2QlJIbnRLeVMyQ1p4X0FRa0tGTHplV2Rta0J4SnlDMHBGMXduc1duZ0VtS3JTbnJzNkIwdzl4QWo1X0stU21ITjdhMDRERW1IRWhTdTNDaDdMUG5WNHJUOA?oc=5",
+     "source": "cwibc.co.id",
+     "published": "2026-12-26T02:11:44+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "KFC Japan app breach exposed stored money information",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdTEyTUJTVXJnRDVaSU9Hamd4UFMtcUtpWjluRlczXzlMQ01tT1ZldGVTdHpNS2dQdEtiN3V0Ums3d25OX0ZiUDl3Y3YwSGhteWk0clJzUktQWnUzcUM3UVAydk9xXzVXNGhnN01ZZm9QT3lsckN6Q0JPQTg3dkVJY0VZY1lNSzBVNkNxdV9B?oc=5",
+     "source": "Startup Fortune",
+     "published": "2026-12-26T01:47:38+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": [
+      "GBHackers News",
+      "news.lavx.hu",
+      "Pasquale Pillitteri"
+     ]
+    },
+    {
+     "title": "Data of about 300k people exposed in cyberattack: Japan",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONVM5YUZDSEF3cnJjbnRXa0ttWEV4cUZYMy1qQ25yaUFjRGR2aTBGY3ZIOUNMQk9xVnUzNEVwU0x3d2VNNWZmMnJGbXU2N1BSS242cmt6ZUtQT1NLSHFTa0JYTmluNnd6RWotaGhFY3ctTWJrQzdBTER6aHpQaUg2U2kteFhUMjlJbFhlTjQ3ZWdIMjc2cmFOQms5X210Vm9oMm1iMmRmeDl6cWZwb3VleFNzLXp3UExhcG1qUjdhZEs0dW9EMUIzd1l6SS1aeFhwT1HSAdcBQVVfeXFMTnhaSk9yMEFfTVl6MXRhLW5LaFI5cHk0U1UtTVdPdmdUS3pRcW5takNkbjlXS0plSWw5RG4wSDNVUXp6eExuM3hvNlZDSHJ1Tk1kb0VIWnd2bElaRThWMmY5M2ZXNkgwZm5KbXJ3U3JxTmxlM2kzdHJUNThuSzFrVHFCRG53aGpVakdEVi1UNFZDdUdLekdHRnE3bDAzODRiN0d5TXdmS1hiTEhyNlFhb3JnSWNHbjgzalRLSnFGdGpPTXFwc2dyaDhOVzY2LUNpZ2R5SFp6dWc?oc=5",
+     "source": "The Times of India",
+     "published": "2026-12-26T01:34:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC",
+      "Breach",
+      "AI"
+     ],
+     "also": [
+      "The New Nation",
+      "Sharjah24",
+      "New Age BD",
+      "The Peninsula Qatar",
+      "صوت الإمارات",
+      "CNA",
+      "Howl.link",
+      "News of Bahrain",
+      "Informat.ro",
+      "Inquirer.net",
+      "WION",
+      "RTE.ie",
+      "Malay Mail"
+     ]
+    },
+    {
+     "title": "Hackers breach Japanese government portal, potentially exposing personal data of 300,000 people",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOb3dMa3Q0bW5NdnVKSXUyWnJndFVEUW9mNUhmVktyUEhtOGdScmpwazJfZGlrYXBCME05N3FHNTEzaDVXSTdEQVE2bXhLS0RVSjhEbjdmREx1WTM5a1ZnUVZZaENCbEtKSG1ka1d4NkdUdlNCUFNLaHIweXhzdG5MOEhxMjhwZzJYU21HVzNraUVhYkVYQWh4cThYWWtzQ2hXN09KWkI3enE2UmcyYUp4RTh1U3NvRU1LUWFyWWFON1ExQTZySlBmcU53?oc=5",
+     "source": "联合早报",
+     "published": "2026-12-26T01:05:30+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
      "also": []
     },
     {
@@ -195,33 +407,14 @@
       "Breach"
      ],
      "also": [
-      "ClashReport",
       "FRCN HQ",
-      "Howl.link",
       "صحيفة مال",
+      "KarloBag.eu",
       "BigGo Finance",
-      "Informat.ro",
       "NewsBytes",
       "Firstpost",
-      "صوت الإمارات",
-      "Newswav",
-      "Deccan Herald"
+      "صوت الإمارات"
      ]
-    },
-    {
-     "title": "Zurich Life Japan says a hack leaked up to 1.5 million pieces of data",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV2JlX1lsR3VoNmJlcHRNSEhXZmlSZTA5RkU5UXpPTTc4LTNEbWVlRVd3UU5kYVoycTJCZmhRejdocUFuM296MXFDRE0zQXBjMmxnM25VOG5OeGlRZ1hSUWxjblFrMEg2X20wVnZKVVVMZmtsYmQ0RzFVRG5zSWxxU085eHJjeEt6R0pkeTFFQ3I0Zm9PVWctQ1pxUmE?oc=5",
-     "source": "Startup Fortune",
-     "published": "2026-12-25T23:27:21+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
     },
     {
      "title": "KFC Japan discloses data breach potentially affecting 17.45 mn users",
@@ -237,38 +430,8 @@
       "APAC"
      ],
      "also": [
-      "GBHackers News",
-      "news.lavx.hu",
       "CyberSecurityNews",
-      "Cyber Press",
-      "Pasquale Pillitteri"
-     ]
-    },
-    {
-     "title": "Japan says data of 300,000 people exposed after cyberattack",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJSVc2Skw3MjBteEc5N2JFVmJqY3d2Y2ZuSmFMaVJONERDcDZHdUJENlM3OWtDLS0yeFY5YTNpcGxXdzNtTFRaRTJzU2NnU2s?oc=5",
-     "source": "The New Nation",
-     "published": "2026-12-25T22:12:06+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC",
-      "Breach"
-     ],
-     "also": [
-      "Sharjah24",
-      "The Peninsula Qatar",
-      "صوت الإمارات",
-      "CNA",
-      "Howl.link",
-      "News of Bahrain",
-      "The Sun Nigeria",
-      "Inquirer.net",
-      "WION",
-      "RTE.ie",
-      "Malay Mail"
+      "Cyber Press"
      ]
     },
     {
@@ -297,17 +460,9 @@
      "extra": "",
      "tags": [
       "AI",
-      "APAC",
-      "Breach"
+      "APAC"
      ],
-     "also": [
-      "Pakistan Matters",
-      "Tekedia",
-      "Anadolu Ajansı",
-      "US Muslims",
-      "CEO Economy",
-      "The Economic Times"
-     ]
+     "also": []
     },
     {
      "title": "Singapore health data breach hits 1.1 million people through an online survey app",
@@ -325,8 +480,7 @@
      "also": [
       "Tech Times",
       "Crisis Monitor",
-      "Yeni Safak English",
-      "Security Affairs"
+      "Yeni Safak English"
      ]
     },
     {
@@ -342,36 +496,7 @@
       "Breach",
       "APAC"
      ],
-     "also": [
-      "NewsBytes"
-     ]
-    },
-    {
-     "title": "South Korea says suspected AI hack exposes data of 860,000 travellers",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOd2pZSFg1WmJNOFlFakxraS1GRGZHUEh3bG5FRGlpcEYyVC1jZkUzX3V5LWtfR0Q3cVBxX1l5ckQ0eHFBRktTV0c2SWUzejNXTG8yOEs5M1VFMVB5VjFLTmZXVjZ6cGJ4X2JMc052RS1vSmhKMi1mNTVCd1dQNHVsXzlSc0IyNHEwYVl5R1lvVHVPQ3dOSHVWNU1WU0hiMUxLQ1BDbzFlQ09XSTY1TTRYRlJGZDBiWFRVQnB3ZkFDLWZJajg3cmF1aWZvU2pUMldNSWZ4V1FJYndLZ9IB3wFBVV95cUxPa1J1di1XWEhad3FDejN3V1BPc0dtdTVwNmlYNmZZcS1JWVE4WFdXN1RBRUVXUXU1dENSV1pUT2tUTzZJdWJISlRaeXppeVFNSDk0bEtWRzZGcmc2UXNSaEVhT25qRXdiWG9qWDBZWEtpRFBfdkNzU1FIOXhNZTBvaGxMWFN0ZjlwbEx1Wmc2YlAxbzhBTlRtTjV2T1Z5SGxTa0piVDdCMGF4Qk5teHk5MGhjNzJ1Rno5N2RkWjlhOU9RVk01TzBQWFdwNVVTbkl2bVhnX2JrYXNLcENPWmtN?oc=5",
-     "source": "ET Enterprise AI",
-     "published": "2026-12-25T17:37:02+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "AI",
-      "APAC",
-      "Breach"
-     ],
-     "also": [
-      "Al Jazeera",
-      "ForkLog",
-      "سانا",
-      "WION",
-      "Latest news from Azerbaijan",
-      "The Independent",
-      "Free Press Kashmir",
-      "UA.NEWS",
-      "Nation Thailand",
-      "Livemint"
-     ]
+     "also": []
     },
     {
      "title": "KFC cyberattack: data of 17.45 million Japanese customers at risk",
@@ -384,64 +509,6 @@
      "extra": "",
      "tags": [],
      "also": []
-    },
-    {
-     "title": "Lazarus Group Deploys Rewritten BLINDINGCAN Backdoor in Japan, Replacing Core Malware Code - Hokanews",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1KU2xhdXNCcjRHUGlKLVAxREdVU1VBNm1LSlh4TWRnekdwcWRKdkZCWG1pbHB3empCZW1r?oc=5",
-     "source": "Howl.link",
-     "published": "2026-12-25T16:30:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Nation-state",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Steamhouse India Identifies And Deals With Attempted Data Breach",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdEk2dzMyWndjSERSV09OVEJJaTdfcnhjc3ZoTjhSZUVVYWpZS2NCSUVDblJGcWdiOS1JdjhuSEotRHlxU1JaNmRCLUZsVnRfZjBzN0xaOFFhOWxkY2VmV1EzdXBTdDhUbDhZcUxaUDVhcTdwamhqUWw1S0pOTTRRdFVuVzNxUnMxTXNZY3lhUGZhczM2NXl0ZkV6ekd5U3h3UVJiajdFeDV6SFJNQVhEdFVfbWhMQllvbDdoQXlOQmlwaFZXNHo1RjQ5RkduSEU?oc=5",
-     "source": "TradingView",
-     "published": "2026-12-25T15:23:03+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Bank of India Suspends Online Banking and Fund Transfers After Suspected Cyberattack",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE55dFBpaHVkZ2NhZ0czd3ZwbDlTUUExTHRXYVZDcEduejBYUFl1N1ZpMWNLMmpTYXdHX2NFdWNJSldtUEtaY3ViT3NxLW1ITTdOZ0pVT2JHLVdwN1ll0gFiQVVfeXFMTTloUC01b01DMEd0Z3FDWUdwU2NLamVGM080akVWUHprS2h3OU5kaDdIakNEY0hCRjQ5TWFvMkFKdW1xci10MXRVdVNneFEzN194SkVhUjV6aXNIZWh1UDZUU3c?oc=5",
-     "source": "GBHackers News",
-     "published": "2026-12-25T13:24:01+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC",
-      "Breach"
-     ],
-     "also": [
-      "TechGig",
-      "India Today",
-      "Yeni Safak English",
-      "Latest news from Azerbaijan",
-      "Anadolu Ajansı",
-      "Howl.link",
-      "The Times of India",
-      "Bloomberg.com",
-      "TradingView",
-      "People Matters - HR News",
-      "WION",
-      "BusinessLine"
-     ]
     }
    ]
   },
@@ -609,32 +676,6 @@
      "tags": [
       "Exploited"
      ],
-     "also": []
-    },
-    {
-     "title": "Scammers impersonating the ASD's ACSC",
-     "subtitle": "",
-     "link": "https://www.cyber.gov.au/alert/email-scammers-impersonating-asds-acsc",
-     "source": "ACSC Australia",
-     "published": "2026-12-23T04:33:25+00:00",
-     "date_only": false,
-     "summary": "Alert on phishing emails and calls impersonating ASD’s ACSC. Stay vigilant and do not open suspicious links or attachments, or give away personal information.",
-     "extra": "",
-     "tags": [
-      "Phishing"
-     ],
-     "also": []
-    },
-    {
-     "title": "Microsoft Edge Multiple Vulnerabilities",
-     "subtitle": "",
-     "link": "https://www.hkcert.org/security-bulletin/microsoft-edge-multiple-vulnerabilities_20261223",
-     "source": "HKCERT",
-     "published": "2026-12-23T02:00:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
      "also": []
     }
    ]
