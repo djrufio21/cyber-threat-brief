@@ -1,282 +1,9 @@
 {
- "generated": "2026-12-25T20:39:52+00:00",
+ "generated": "2026-12-26T01:22:12+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
-   "stories": [
-    {
-     "title": "CVE-2026-156442: Quantum CatDV",
-     "subtitle": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
-     "source": "CISA KEV",
-     "published": "2026-12-23T00:00:00+00:00",
-     "date_only": true,
-     "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
-     "extra": "US federal patch deadline 26 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "Quantum",
-     "product": "CatDV",
-     "cve": "CVE-2026-156442",
-     "also": []
-    },
-    {
-     "title": "CVE-2026-156441: Quantum CatDV",
-     "subtitle": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
-     "source": "CISA KEV",
-     "published": "2026-12-23T00:00:00+00:00",
-     "date_only": true,
-     "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain…",
-     "extra": "US federal patch deadline 26 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "Quantum",
-     "product": "CatDV",
-     "cve": "CVE-2026-156441",
-     "also": []
-    },
-    {
-     "title": "CVE-2026-125615: Six Apart Movable Type",
-     "subtitle": "Six Apart Movable Type OS Command Injection Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
-     "source": "CISA KEV",
-     "published": "2026-12-23T00:00:00+00:00",
-     "date_only": true,
-     "summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
-     "extra": "US federal patch deadline 26 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "Six Apart",
-     "product": "Movable Type",
-     "cve": "CVE-2026-125615",
-     "also": []
-    },
-    {
-     "title": "CVE-2026-144980: Six Apart Movable Type",
-     "subtitle": "Six Apart Movable Type Observable Discrepancy Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
-     "source": "CISA KEV",
-     "published": "2026-12-23T00:00:00+00:00",
-     "date_only": true,
-     "summary": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
-     "extra": "US federal patch deadline 26 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "Six Apart",
-     "product": "Movable Type",
-     "cve": "CVE-2026-144980",
-     "also": []
-    },
-    {
-     "title": "CVE-2026-138442: ServiceNow ServiceNow AI Platform",
-     "subtitle": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
-     "source": "CISA KEV",
-     "published": "2026-12-22T00:00:00+00:00",
-     "date_only": true,
-     "summary": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary…",
-     "extra": "US federal patch deadline 25 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "ServiceNow",
-     "product": "ServiceNow AI Platform",
-     "cve": "CVE-2026-138442",
-     "also": []
-    },
-    {
-     "title": "CVE-2026-145459: Apple iOS and iPadOS",
-     "subtitle": "Apple iOS and iPadOS SQL Injection Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
-     "source": "CISA KEV",
-     "published": "2026-12-22T00:00:00+00:00",
-     "date_only": true,
-     "summary": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
-     "extra": "US federal patch deadline 25 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "Apple",
-     "product": "iOS and iPadOS",
-     "cve": "CVE-2026-145459",
-     "also": []
-    },
-    {
-     "title": "CVE-2026-152070: Acronis Acronis Backup",
-     "subtitle": "Acronis Backup Improper Authorization Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
-     "source": "CISA KEV",
-     "published": "2026-12-18T00:00:00+00:00",
-     "date_only": true,
-     "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
-     "extra": "US federal patch deadline 1 Jan",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "Acronis",
-     "product": "Acronis Backup",
-     "cve": "CVE-2026-152070",
-     "also": []
-    },
-    {
-     "title": "CVE-2026-152079: Acronis Acronis Backup",
-     "subtitle": "Acronis Backup OS Command Injection Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
-     "source": "CISA KEV",
-     "published": "2026-12-18T00:00:00+00:00",
-     "date_only": true,
-     "summary": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
-     "extra": "US federal patch deadline 1 Jan",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "Acronis",
-     "product": "Acronis Backup",
-     "cve": "CVE-2026-152079",
-     "also": []
-    },
-    {
-     "title": "CVE-2026-146888: Mitel MiCollab",
-     "subtitle": "Mitel MiCollab OS Command Injection Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
-     "source": "CISA KEV",
-     "published": "2026-12-18T00:00:00+00:00",
-     "date_only": true,
-     "summary": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
-     "extra": "US federal patch deadline 21 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "Mitel",
-     "product": "MiCollab",
-     "cve": "CVE-2026-146888",
-     "also": []
-    },
-    {
-     "title": "CVE-2026-146879: Mitel MiCollab",
-     "subtitle": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
-     "source": "CISA KEV",
-     "published": "2026-12-18T00:00:00+00:00",
-     "date_only": true,
-     "summary": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality…",
-     "extra": "US federal patch deadline 21 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "Mitel",
-     "product": "MiCollab",
-     "cve": "CVE-2026-146879",
-     "also": []
-    },
-    {
-     "title": "CVE-2026-146868: Mitel MiCollab and MiVoice",
-     "subtitle": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
-     "source": "CISA KEV",
-     "published": "2026-12-18T00:00:00+00:00",
-     "date_only": true,
-     "summary": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to…",
-     "extra": "US federal patch deadline 21 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "Mitel",
-     "product": "MiCollab and MiVoice",
-     "cve": "CVE-2026-146868",
-     "also": []
-    },
-    {
-     "title": "CVE-2026-146859: Mitel MiCollab",
-     "subtitle": "Mitel MiCollab OS Command Injection Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
-     "source": "CISA KEV",
-     "published": "2026-12-18T00:00:00+00:00",
-     "date_only": true,
-     "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within…",
-     "extra": "US federal patch deadline 21 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "Mitel",
-     "product": "MiCollab",
-     "cve": "CVE-2026-146859",
-     "also": []
-    },
-    {
-     "title": "CVE-2026-146857: Mitel MiCollab",
-     "subtitle": "Mitel MiCollab SQL Injection Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
-     "source": "CISA KEV",
-     "published": "2026-12-18T00:00:00+00:00",
-     "date_only": true,
-     "summary": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to…",
-     "extra": "US federal patch deadline 21 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "Mitel",
-     "product": "MiCollab",
-     "cve": "CVE-2026-146857",
-     "also": []
-    },
-    {
-     "title": "CVE-2026-155117: Mitel MiCollab",
-     "subtitle": "Mitel MiCollab Untrusted Search Path Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
-     "source": "CISA KEV",
-     "published": "2026-12-18T00:00:00+00:00",
-     "date_only": true,
-     "summary": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper…",
-     "extra": "US federal patch deadline 21 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "Mitel",
-     "product": "MiCollab",
-     "cve": "CVE-2026-155117",
-     "also": []
-    },
-    {
-     "title": "CVE-2026-155111: Mitel MiCollab",
-     "subtitle": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
-     "source": "CISA KEV",
-     "published": "2026-12-18T00:00:00+00:00",
-     "date_only": true,
-     "summary": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content…",
-     "extra": "US federal patch deadline 21 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "Mitel",
-     "product": "MiCollab",
-     "cve": "CVE-2026-155111",
-     "also": []
-    },
-    {
-     "title": "CVE-2026-155112: Mitel MiCollab",
-     "subtitle": "Mitel MiCollab OS Command Injection Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
-     "source": "CISA KEV",
-     "published": "2026-12-18T00:00:00+00:00",
-     "date_only": true,
-     "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to…",
-     "extra": "US federal patch deadline 21 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "Mitel",
-     "product": "MiCollab",
-     "cve": "CVE-2026-155112",
-     "also": []
-    }
-   ]
+   "stories": []
   },
   {
    "name": "Breaking Threats",
@@ -289,6 +16,18 @@
      "published": "2027-02-09T16:00:00+00:00",
      "date_only": false,
      "summary": "",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+     "source": "The Hacker News",
+     "published": "2026-12-25T22:10:54+00:00",
+     "date_only": false,
+     "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed…",
      "extra": "",
      "tags": [],
      "also": []
@@ -416,6 +155,138 @@
    "name": "APAC Watch",
    "stories": [
     {
+     "title": "Indian banks face December cyberattacks and outages with digital services suspended",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOLVg3S0h4Uy1aemJvQXNiZnp5MXprMC1ieV84OTFUUnZlcTJYa3h5djhVQUU3azU5cWs4eWZUV3NXM2ZCSW9RbXowZFlWRDBqbDlLUmFwam5lVmxJZmFWT1hwYXY4RDkzb1FqVm1GNlg0RFNWS1ozb29xaV9GZDMwT3c5SGU0NjJIMldVSHdaVjdfWGUyYkRneUFoZEJsMmh1dEpwM1lQZTNobmctYU1VcDlSc1FMXzhURWpyVHJFX0tqUjJnbU9jSU9pQzBGTk1sd19VRWFLV1dkV0YtenhqMVFPc3p0a0ZUejRmVUszNzZhLXEzd2pVX09FeWJxZ0RXSUHSAdIBQVVfeXFMT2NuM3gzdTMxT0pTb1R6ZmwzWWFMQkVkeWhLTExxbk9uLURvYUpyUGZIT2lzX0FET2JOZkFYR2VTUm5qZ1BCZzRaYmtiSlk4YjVJSW9iNzQ4U09iRk45ak43ekRFa0VzaThsbDNoRDE4Z2FnbV9ZZXZ4WG5lM0N0YXVycUZjM2JJNDlnNDNoOHFta1BFMGJDNTEzSmxvd0QxUDlMVHU3alozVkV2dF9jVUg2SFlFRjRWRXE3ODNudWxFTnV3VWxGaWtoSmhtQk9ZOFd3?oc=5",
+     "source": "TechGig",
+     "published": "2026-12-26T00:23:03+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Bhaskar Smart Brief: Cong releases Punjab poll list; Bank of India hit by cyberattack & Hasina eyes 28 Dec ...",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTUtUQTR6M25jMFBjSDkxSGRiMG9yWS1BRmRDa01ScXpNckZwYTl3R0xKd01jT1dWVTJpMTVERjVvODdoMHU0ZWxRcjBCM3poZ1lfRFU1c1I2T0xMay1LeE5lRmtYTmlFM1lDYU9jSWFadTRXNlcwbmRqN1F5ekVrbWc1eFE2c2pqSGVXUkI3Q2tMUENBb2EzNU1neXBVWjRTWHZfUjZVeThoUTBNanEtcnF4b0tmV053aDBBRGNqY3VkNEhZM1HSAcsBQVVfeXFMT1BkNFRwYk0yLTgzVTg2MzlBeXBsWTIyN1VxdDZoUGFrVTQ1ck1CSjZxQ1U3YTd0U2pXdVdOM3U4NjlJTExKNF9sTVFXb3FZb3JZdklzdEJJcFc5d0ZCZGw4T1J4N3lCeFJhZld6VzIyMTN0V1ltZjVQWFVqTTJBRk5DRkEzT0E1YnVBRGEyV0szT3JwbzJveF91Vk9NSXpCVTY2SXJiYlF4OEtvLVlycnB2YVRWRlBzMWh0SklsMG1xeEhCaGVVajhPWXc?oc=5",
+     "source": "Bhaskar English",
+     "published": "2026-12-26T00:15:04+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "South Korea investigates an AI cyberattack on its customs portal that affects 860,000 people",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMGh0alZhTnF6Z3MtdXBveTItQ0M5ZUtrdVFCSkhwR1h5TDdfdHU2eV9TR3VHdGgtaWo1MWNsT18xeDZjZWQzbHRURkFWVklhdnZBSUJlZGxad3lBanNDMW1ZZnVpM3A3UktXeDFnY3NPdkhjMmIyRHFfLUJXRmJWMjBSR2NHbUpZTGM1TnhnQzRWdTQwMWNmRW9OeGw0bGlTV2NoV1ZzRkZReGkzSkhLMVdFaHVLOW5MMEFjNkZGcjNPbVJYY0d1M3NQbWFVZGdl0gHWAUFVX3lxTE1ORC1EREc1Nk9fQnpqQ1BuYjkyck1YR1dWa3ZNSk5mUUFrQ2pRR0hWVFR0Y25vWjh3ZEU3b3UxVFpVVlV3Q21qRVNTNktRbUtLcWVLc25GMHh5ZWFQWmxyd3E1bVZ5Z2I2SzVnQkNOamRUSHVqX2pNRG5iWDdkNC1sRG5DUGFLMm9xSDE0TF9hQlpYQzBUVUxsVjdoTnJWQXNSNzNpOGcwMkNsWEg1aGZvR19RaG1ncFcwNjNLN1l0T19SdXNwajJQbVBYM3ZGNlRPMkUxV3c?oc=5",
+     "source": "Demócrata",
+     "published": "2026-12-26T00:06:27+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "AI",
+      "APAC",
+      "Breach"
+     ],
+     "also": [
+      "ClashReport",
+      "FRCN HQ",
+      "Howl.link",
+      "صحيفة مال",
+      "BigGo Finance",
+      "Informat.ro",
+      "NewsBytes",
+      "Firstpost",
+      "صوت الإمارات",
+      "Newswav",
+      "Deccan Herald"
+     ]
+    },
+    {
+     "title": "Zurich Life Japan says a hack leaked up to 1.5 million pieces of data",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV2JlX1lsR3VoNmJlcHRNSEhXZmlSZTA5RkU5UXpPTTc4LTNEbWVlRVd3UU5kYVoycTJCZmhRejdocUFuM296MXFDRE0zQXBjMmxnM25VOG5OeGlRZ1hSUWxjblFrMEg2X20wVnZKVVVMZmtsYmQ0RzFVRG5zSWxxU085eHJjeEt6R0pkeTFFQ3I0Zm9PVWctQ1pxUmE?oc=5",
+     "source": "Startup Fortune",
+     "published": "2026-12-25T23:27:21+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "KFC Japan discloses data breach potentially affecting 17.45 mn users",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMTJkck5TRnZGdmZQdUh3Qy0zWlFTMU5pYXJLSE5JdmJZbWE5R04zU0VuUGtMZ2dVaXRjUGF4UWJ5ZnhCZF9Kd0t6b1EtRDhyNmJZVnpOWTk4VUZvNXFBY190SFVxT1pRN2hkMFdJUHQ2TVFCZ3VSLTN6Y043N25qVXZra2VsTkFvVlZjTk9WMnFDblA5bkFqaG1oWQ?oc=5",
+     "source": "Beinsure",
+     "published": "2026-12-25T22:38:16+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": [
+      "GBHackers News",
+      "news.lavx.hu",
+      "CyberSecurityNews",
+      "Cyber Press",
+      "Pasquale Pillitteri"
+     ]
+    },
+    {
+     "title": "Japan says data of 300,000 people exposed after cyberattack",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJSVc2Skw3MjBteEc5N2JFVmJqY3d2Y2ZuSmFMaVJONERDcDZHdUJENlM3OWtDLS0yeFY5YTNpcGxXdzNtTFRaRTJzU2NnU2s?oc=5",
+     "source": "The New Nation",
+     "published": "2026-12-25T22:12:06+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC",
+      "Breach"
+     ],
+     "also": [
+      "Sharjah24",
+      "The Peninsula Qatar",
+      "صوت الإمارات",
+      "CNA",
+      "Howl.link",
+      "News of Bahrain",
+      "The Sun Nigeria",
+      "Inquirer.net",
+      "WION",
+      "RTE.ie",
+      "Malay Mail"
+     ]
+    },
+    {
+     "title": "Electrolux Australia Hit By Cyberattack, Five Appliance Websites Compromised As Earlier Ransomware Claims Emerge",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQmNRcFFRSHY2eFBTaDg2NEVvLUw2TDVBT01oc04yUU1FeWV5TVV5Rkhua09vY0FxMnV6cUJfZHRaMWtKckRGbDkwamJrVXVrTWM5TEwyNHhkMWEzNHNjQTAzbHJpcXhfc0dMZ2RxTGZjb2M1bjRfWkVhTWd4cWxDUG9wamVnaGN0SXdYUmZBaEQyY0VyVVVFejJjWWNBbDNFZFJkTkxMRW9HaVJZNWVuNFVzdmwtZ0t4X2RGV1ZQbk1WOE1waURFU3Z4eUN3QlNIcmZFckdEdnZ5OGs?oc=5",
+     "source": "channelnews.com.au",
+     "published": "2026-12-25T21:59:18+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Ransomware",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
      "title": "South Korea Probes Suspected AI-Powered Cyberattack On Traveller System",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSG9GWGRyNFM0ZHdCaE15YlBzQmwzSDRKbTY1RTFEdU9rU2xUTE43cVFZT0FnWHl1TFBHMVNiTUdsUHVkMFlFZ2w2WkFCVzhyRDEzLUtfQ2hhVVlsb1ZhT2NLWEZQMElHclJfOE55NjRhVmk3ZnZMYk5OQlo0YnZ4aUFvR0ZKYzF4aVBONGk4cWw0WmtzVS1iY2NRNV9PYjcwRU1DYVlxWEpxNjdvdTB2enVEbGV5UQ?oc=5",
@@ -430,16 +301,12 @@
       "Breach"
      ],
      "also": [
-      "FRCN HQ",
-      "Howl.link",
-      "صحيفة مال",
       "Pakistan Matters",
+      "Tekedia",
       "Anadolu Ajansı",
-      "The Economic Times",
       "US Muslims",
       "CEO Economy",
-      "NewsBytes",
-      "Firstpost"
+      "The Economic Times"
      ]
     },
     {
@@ -459,9 +326,7 @@
       "Tech Times",
       "Crisis Monitor",
       "Yeni Safak English",
-      "Security Affairs",
-      "SC Media",
-      "Anadolu Ajansı"
+      "Security Affairs"
      ]
     },
     {
@@ -478,9 +343,6 @@
       "APAC"
      ],
      "also": [
-      "GBHackers News",
-      "news.lavx.hu",
-      "Cyber Press",
       "NewsBytes"
      ]
     },
@@ -504,12 +366,11 @@
       "سانا",
       "WION",
       "Latest news from Azerbaijan",
+      "The Independent",
       "Free Press Kashmir",
       "UA.NEWS",
       "Nation Thailand",
-      "Livemint",
-      "Newswav",
-      "Deccan Herald"
+      "Livemint"
      ]
     },
     {
@@ -521,13 +382,8 @@
      "date_only": false,
      "summary": "",
      "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": [
-      "Startup Fortune"
-     ]
+     "tags": [],
+     "also": []
     },
     {
      "title": "Lazarus Group Deploys Rewritten BLINDINGCAN Backdoor in Japan, Replacing Core Malware Code - Hokanews",
@@ -545,58 +401,26 @@
      "also": []
     },
     {
-     "title": "Japan cyberattack exposes data of 300,000 people",
+     "title": "Steamhouse India Identifies And Deals With Attempted Data Breach",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BSUhkSUZ5elI3M1JFVS1EeGpINTJPbGRHeGR4SHZLRWZxV05xMlVqb0hpUzRQTFFobEY1UktxRzU2eWtKb0l5NDhFYl9jOENncnhnZi1oSGJxQQ?oc=5",
-     "source": "Sharjah24",
-     "published": "2026-12-25T15:01:44+00:00",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdEk2dzMyWndjSERSV09OVEJJaTdfcnhjc3ZoTjhSZUVVYWpZS2NCSUVDblJGcWdiOS1JdjhuSEotRHlxU1JaNmRCLUZsVnRfZjBzN0xaOFFhOWxkY2VmV1EzdXBTdDhUbDhZcUxaUDVhcTdwamhqUWw1S0pOTTRRdFVuVzNxUnMxTXNZY3lhUGZhczM2NXl0ZkV6ekd5U3h3UVJiajdFeDV6SFJNQVhEdFVfbWhMQllvbDdoQXlOQmlwaFZXNHo1RjQ5RkduSEU?oc=5",
+     "source": "TradingView",
+     "published": "2026-12-25T15:23:03+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
      "tags": [
-      "APAC",
-      "Breach"
-     ],
-     "also": [
-      "The Peninsula Qatar",
-      "صوت الإمارات",
-      "CNA",
-      "Howl.link",
-      "News of Bahrain",
-      "The Sun Nigeria",
-      "Inquirer.net",
-      "WION",
-      "RTE.ie",
-      "Malay Mail",
-      "UA.NEWS"
-     ]
-    },
-    {
-     "title": "South Korea customs cyberattack puts traveler data at risk",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZnh1NGt5NTU3Z19UUTU3S21xZkZNVVhqdjJ5RF9FOHh5eFMtMlBCNl9OMHNZZ1EtZDNXendPdTY5RkNpUGtBd1F6cHBNellucWlhTHJ2TWdQQ3BTWGFSOF9VbUFBUmllTVF3MDI2cHRKa2kzSm1VQVNXVHV6VGNPelJuMUpabDBIU3NwdDhPdFNyYXFlVDAwdlZURmNFSHRfZm5XLUV6aUY2RFBYWkNEX2xDb2l5aXFJYUU5Y3lR?oc=5",
-     "source": "KarloBag.eu",
-     "published": "2026-12-25T13:22:24+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC",
       "Breach",
-      "AI"
+      "APAC"
      ],
-     "also": [
-      "BigGo Finance",
-      "Informat.ro",
-      "صوت الإمارات"
-     ]
+     "also": []
     },
     {
      "title": "Bank of India Suspends Online Banking and Fund Transfers After Suspected Cyberattack",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE55dFBpaHVkZ2NhZ0czd3ZwbDlTUUExTHRXYVZDcEduejBYUFl1N1ZpMWNLMmpTYXdHX2NFdWNJSldtUEtaY3ViT3NxLW1ITTdOZ0pVT2JHLVdwN1ll0gFiQVVfeXFMTTloUC01b01DMEd0Z3FDWUdwU2NLamVGM080akVWUHprS2h3OU5kaDdIakNEY0hCRjQ5TWFvMkFKdW1xci10MXRVdVNneFEzN194SkVhUjV6aXNIZWh1UDZUU3c?oc=5",
      "source": "GBHackers News",
-     "published": "2026-12-25T13:13:26+00:00",
+     "published": "2026-12-25T13:24:01+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -614,98 +438,10 @@
       "The Times of India",
       "Bloomberg.com",
       "TradingView",
+      "People Matters - HR News",
       "WION",
       "BusinessLine"
      ]
-    },
-    {
-     "title": "Bank of India Suspends Digital Banking Services Following Cybersecurity Incident",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16WndSZXJhZ2VKS1hVbVJUMGxLSVJnNF9RSHdMS2V1cy11dEpIMldVLXNMQVFFVWFsWFVEN1dDc1VvMXQxYURpV3BjMGhnY21RQnJpUDJTQ0pZRUdkOVJLVkZIN09rcmVjSmFEUzZRbVJWWFFXSk1rb3RHSdIBe0FVX3lxTE16WndSZXJhZ2VKS1hVbVJUMGxLSVJnNF9RSHdMS2V1cy11dEpIMldVLXNMQVFFVWFsWFVEN1dDc1VvMXQxYURpV3BjMGhnY21RQnJpUDJTQ0pZRUdkOVJLVkZIN09rcmVjSmFEUzZRbVJWWFFXSk1rb3RHSQ?oc=5",
-     "source": "Cyber Press",
-     "published": "2026-12-25T13:00:05+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": [
-      "Hindustan Times"
-     ]
-    },
-    {
-     "title": "KFC Japan Data Breach Exposes Potentially Stolen Customer Details and Prepaid Card PINs",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tQ3R3Nmh1UmxUdzM0ajdJQ3VlNGM1YVIyYVlsajk2LWlFcEdzQWl1SFRsbkQxbUIzaEJucXJNUU9sQXRNdUV1Z0F4WGluY2pacF82b250SnlidkJQWl9iOXRB0gFnQVVfeXFMT1luMXlOcDJOeldBRTJZSGQ2a1lzekM0RUZ6aDhTNWpaVW1WSDhVcmx2U21tT09rZUdvVXp6a0ZOa1RJd2pVQVFicHlhNXY1SWt2SWs3UmtCM2ljUHAtU0hRMTRJejVoOA?oc=5",
-     "source": "CyberSecurityNews",
-     "published": "2026-12-25T12:48:54+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "India's Banks Under Cyberattack: How Hackers Are Targeting Your Money",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRl9KbktZZlcxeEVLSTZSRkxPOHpzcEYxTURMc08wS0xZTWlpcG5QUHg0NnprQUxWYlpHeHdiOUtzVWtCdXRIQmRobzZzalJQa3hxNkZ6UzhHM3V0SF9mMTRZZzlpVjRfS2lkYWRmTERkbHpSQXZtanA1MUQ2VDY0MnlvRVNkdFp1NE5FcHJTcDZMNExFM1JNVkZTLWZERzNRUFFXWHpNeGF0Ry1jX2lZMdIBuAFBVV95cUxONUhRWUYweXFTaG9vbGVyOWJLWGNGVVZXS1lLRGpVWXlJWlpqaEkyLXZ3N3RBVWZQSFl2a0JwQXllWFpRWUliRU15bjVFVEdSUTJOQmwtUE5XeFRwMnZOWDVKU2hrS3Y4UFFpeXFSTTNJelFOS2ZWVWdIQzZDWXQ2cFhEc2c3dFlEakIxdUtxTmVpUUR3VWJnMWw3d1MzMW1KUWVVUHRFaEJ4ZGFHZ3FIaVY0TzMtX04x?oc=5",
-     "source": "NDTV",
-     "published": "2026-12-25T10:28:51+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "CSB Bank Cyberattack Exposes Growing Vulnerabilities in India’s Banking Sector",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRzJOc1ZSSnM5aDV0amlBT0dFZjFPakdoVVBVOVc2eFAteHlmU1RGMkdFTjdyendKWXowdzNmdFFDZkRQSHV4SVRkUFBHYjhFNEZoUURhQXg4RGwxc09EWXVDNEh0djJGRDlySkJsdWJ3UWxhNWlwVTQ5NE5rZ0dQTlNGQ3dXWTVuaEdWYW8xNGtSTEZrcTJOWXJFdVAyLVRxbWMzYnVJYWlrR0hYSk41LTlnNEdfU2s?oc=5",
-     "source": "varindia",
-     "published": "2026-12-25T10:20:16+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Impact, customers and services affected: What we know about Bank of India cyberattack so far",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQc3hGYlVYclo0bDhnUi0wUUhlNmhxZGJOWUV6anJYdDZMQVVPNUw0Wll5VFdySWlQLWN4bi0tdjNTeURqaFk5bGtjSE1kUTQzZWFJSjRmaW9raFRWQzhpNC0wZUYxdWlqM294LWo2VmFSZW1ZMjg4dUZHYlVrenkyOExEbmRmbWVzTmZiQTF4V08wV1lfUGVWVmxYcFFGMVU4UGw0ZHpQYTVZMGVTZWg5WVoxRUQtYlV3VVgwaXFFMWpFQ294ZEVmNFc4N0pEQTd5X3BuMnY4X3NPYWVV0gHiAUFVX3lxTE9sWUJ6aVhBWE1vcjhuUkg1WnFyS2d4d1JPOHVJS3hoYjVBT2ZSWXA1aGYwTHlNb2dnNmxIUDRLUlRiWGdZUEdWR3FBcGxOaXp6dERiSldoN0hKUE1KSGtaMHE3dlljWFZVRFhpN3Z2amx2MWMtazNYbFpaS1BMQTN3b2FKaXRuN1VydG1LcmlMdnk3VUFCQUVXMm1KcUhXbGtXdTZXa2V0MGprRzdtYjJydE1oRDR5U0x2ZThEQmFsMFZxSGl3RnJGazlfNGQ1Y09IYkJGNHdvU1ZTeU90Tk80Qnc?oc=5",
-     "source": "Moneycontrol.com",
-     "published": "2026-12-25T09:47:55+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": [
-      "Hindustan Times"
-     ]
-    },
-    {
-     "title": "South Korea’s Cyber Defenses Exposed, Making It Easy Prey for Hackers",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vbVRIb2g3bHc4cnhkX19lZXhyYWJxaXZteDdtNW8tSzQyNHBfY1BTbUY4MThsVGh3bk5MN0dVY3RqaUNGWEJJNEJDZ2xpVzRUdDdoag?oc=5",
-     "source": "bloomingbit",
-     "published": "2026-12-25T09:26:51+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
     }
    ]
   },
@@ -895,18 +631,6 @@
      "link": "https://www.hkcert.org/security-bulletin/microsoft-edge-multiple-vulnerabilities_20261223",
      "source": "HKCERT",
      "published": "2026-12-23T02:00:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "IBM WebSphere Products Multiple Vulnerabilities",
-     "subtitle": "",
-     "link": "https://www.hkcert.org/security-bulletin/ibm-websphere-products-multiple-vulnerabilities_20261223",
-     "source": "HKCERT",
-     "published": "2026-12-23T01:00:00+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
