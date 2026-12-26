@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T19:29:16+00:00",
+ "generated": "2026-12-26T23:46:40+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -186,24 +186,71 @@
      "extra": "",
      "tags": [],
      "also": []
-    },
-    {
-     "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-     "source": "The Hacker News",
-     "published": "2026-12-25T22:10:54+00:00",
-     "date_only": false,
-     "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed…",
-     "extra": "",
-     "tags": [],
-     "also": []
     }
    ]
   },
   {
    "name": "APAC Watch",
    "stories": [
+    {
+     "title": "Cyberattack in South Korea: data of 860,000 travelers potentially stolen",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSUFJWUpvdEJoQXZNNWgzdzdJN0xYSmtPOGcxZndvWUlDXy11U1hVVFZhc1I2Yjl6cHZBck5SRlNqSEkzdjdvYmxlcDUxX3RQdTB5dDNPWGhYSEpscC1QSkwtLWw1N3dtUm84cFY1blVKY1RzZWVoOVRfSEFadDIxMVFYdjFsSmp2Mk8ySUtmTF9zUGY1T1hWTg?oc=5",
+     "source": "French Breaches",
+     "published": "2026-12-26T23:35:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC",
+      "Breach",
+      "AI"
+     ],
+     "also": [
+      "UkrMedia News",
+      "www.techtimes.co.uk",
+      "Uzalendo News",
+      "The Hans India",
+      "The Diplomatic Insight",
+      "Times Now",
+      "UrduPoint",
+      "Bold News",
+      "Reuters",
+      "The 420.in",
+      "Demócrata"
+     ]
+    },
+    {
+     "title": "Japan My Number Data Breach Affects 300,000",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSnAyR2Q5OVloTDlrcXdVcFJjTDYzdEZ2eEZ5NjZQdzZCVkgtaHNYc2dlcGdMYkoyM1JtcV85eGVST0J4aWxJT0xHZTJtOG9TcTAzbHBJMGtYTW8wWEMyS2lKUkFEVUU1N0RiaTl2S2R1QWJTNW10TThQZENNYWNyc0R2M3JuSHUzM2FnUzhmazBBZw?oc=5",
+     "source": "Briefs Finance",
+     "published": "2026-12-26T23:08:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": [
+      "اسلام تايمز"
+     ]
+    },
+    {
+     "title": "Indian banks hit by fresh cyberattacks; here's how to protect your accounts",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdDNlMnliMHZ0NWtvTnpGczEtcTd3dU1EMVd2NFc3dU9VMUhjSmdoZmZDRjVLbTBLSmxsellNT2FJQm9RNWcyZnZXSXJqM09Qa2lIdlltSk1EMC1NcHZLamo0WU1FQzZuUThLR1UtX3QzYUlYUGVMa0RRb254aFlXZkRWTWRxeEV3c1NGLUQ3V1J1ZG1zQi1IQXpjMTNkZDBTSFF4akU4WmsweHBnZF9QN0xZZkN0MnlmVnBmcjVURmV5dUE5bmk1WEplTTdBS0HSAdQBQVVfeXFMT19XM1pvanI2eFBjaGZFbWhGd3Z1a2E1VzRyNlFKZ2U1cktzR0FfVWlMS2d4SVJHYXZGRzZ0MHZhRHd3SklsTHQzLVBsakJLN2xUNXdubGNOb1IzelozNDRXUlJRNWV5WUpqcWhvUmdEZDNOUGNKX2RhVDdBNkViWmRKOENCd1NRNjJuYWxfUXpoRWk1anNIX1RpNGd1ZnlPYV9SNk1qZXdLbmxSOF9yOEZ4Z0htMkFjeXVNSlRWOEprSG5Na3QtN3BKLVhsajRHWk5xNVc?oc=5",
+     "source": "bfsi.economictimes.indiatimes.com",
+     "published": "2026-12-26T22:04:22+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [],
+     "also": [
+      "Livemint"
+     ]
+    },
     {
      "title": "What is behind the cybersecurity incident disrupting government websites in India?",
      "subtitle": "",
@@ -231,46 +278,9 @@
       "Breach",
       "APAC"
      ],
-     "also": []
-    },
-    {
-     "title": "Cyberattack in South Korea may have exposed data of 860,000 travelers",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeEtPS3FEVUp3NEZteXAySTNFTHUyVHRWaUl1QXpLbmlWSWNuVUs4a0tZWHNkZ0MwbWlNVnlVMHVBWXlWeHpteENaRUtMT3dmVFpuVG5HcmVHRmZHbUw3UXB2dVZ0UU5zM3A5Q1lJUHBHbnppd3huQlJBMlJrMkZ6eGJfMHlueWc?oc=5",
-     "source": "UkrMedia News",
-     "published": "2026-12-26T17:38:38+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC",
-      "AI"
-     ],
      "also": [
-      "www.techtimes.co.uk",
-      "Uzalendo News",
-      "The Hans India",
-      "The Diplomatic Insight",
-      "UrduPoint",
-      "3News",
-      "Bold News",
-      "The 420.in",
-      "ClashReport"
-     ]
-    },
-    {
-     "title": "Indian banks hit by fresh cyberattacks; here's how to protect your accounts",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdDNlMnliMHZ0NWtvTnpGczEtcTd3dU1EMVd2NFc3dU9VMUhjSmdoZmZDRjVLbTBLSmxsellNT2FJQm9RNWcyZnZXSXJqM09Qa2lIdlltSk1EMC1NcHZLamo0WU1FQzZuUThLR1UtX3QzYUlYUGVMa0RRb254aFlXZkRWTWRxeEV3c1NGLUQ3V1J1ZG1zQi1IQXpjMTNkZDBTSFF4akU4WmsweHBnZF9QN0xZZkN0MnlmVnBmcjVURmV5dUE5bmk1WEplTTdBS0HSAdQBQVVfeXFMT19XM1pvanI2eFBjaGZFbWhGd3Z1a2E1VzRyNlFKZ2U1cktzR0FfVWlMS2d4SVJHYXZGRzZ0MHZhRHd3SklsTHQzLVBsakJLN2xUNXdubGNOb1IzelozNDRXUlJRNWV5WUpqcWhvUmdEZDNOUGNKX2RhVDdBNkViWmRKOENCd1NRNjJuYWxfUXpoRWk1anNIX1RpNGd1ZnlPYV9SNk1qZXdLbmxSOF9yOEZ4Z0htMkFjeXVNSlRWOEprSG5Na3QtN3BKLVhsajRHWk5xNVc?oc=5",
-     "source": "bfsi.economictimes.indiatimes.com",
-     "published": "2026-12-26T16:03:23+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
-     "also": [
-      "Livemint"
+      "TechnoSports Media Group",
+      "shattered.io"
      ]
     },
     {
@@ -287,7 +297,24 @@
       "APAC"
      ],
      "also": [
+      "bloomingbit",
       "Inquirer.net"
+     ]
+    },
+    {
+     "title": "Japan cyberattack puts 300,000 records at risk",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT1hHdlFDdFc0N3FxcVVyRGR6dzJpTlV6VkpyR1lXTk83MUE5QVYyNGNIcGFkWkxvSXpGVzNVQWtPX3pmdURUZzlzWk5jNTlRMW5rd3MzeEhHVG9Xd3ozdUhydUFhTFNMVEVucnNERENzYnRWVzlRZFcwSTR5dlNJVktXZ1UtWEh5dW1rZVBR?oc=5",
+     "source": "Crisis Monitor",
+     "published": "2026-12-26T13:19:56+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": [
+      "ET CISO"
      ]
     },
     {
@@ -321,22 +348,6 @@
      "also": []
     },
     {
-     "title": "Japan's digital push faces scrutiny after cyberattack puts 300,000 users' data at risk",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbF93VlB1eWh2RHNmZDhGRmpucXVlU3R2LWpOZV9sUGlrblpfUlVKOWMybEltbWFXRnFUdnZKSTR2eEFNUGJ5azcxS2ROd3doQkNjaG91R01LS2wxMm5mYm9INDNMdWNyZFpVY3E1ZmdVX0VnbTJJd1BLY3BzUFdiTmlzNlFlUDFyY2ROOXk5VnlFUjUtd0JkRUUwdWRPdll6UVk1UjJSVnR0Z0wyUFBmSkNiLUl4R1JwZ1pEcElXYzNKVHFkenVuWko1TWFQQ0ZlWkNoTGVsNG9SQmNLUGlYWVZ1dWFFNC1CV0HSAe8BQVVfeXFMT1lteU91alpsUExVcTU3TTlCZTFnVWhKc2ZuVS1kZUZzeXV6WkNLU1VYN3ZnOXhpbm9qWGxkVkczMHRkc3BoU2F5OGRVWnUtcFhQb2ppVkZteGNHa3VWekM5T19pSF9xcU5GdUJ0UEtGdmQyU3VpX3VyODBmbEZOZ21oUjc4UDE2a0p0dWNSY0QtZGJWMzJpekVudEpCbzk1Q29QblozcHRnclVhbmpSc0dsaGVCMDhsdXVueDNIOVJHd1o3bWRfWGNVYkdHU0pjd2ZNbnVJMU16ZDBWbHNUMzlINm1XeXpaZ0JhdmZiM1U?oc=5",
-     "source": "ET CISO",
-     "published": "2026-12-26T09:33:45+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": [
-      "TronWeekly"
-     ]
-    },
-    {
      "title": "Data of 860,000 people likely exposed in AI-assisted hack of S. Korea customs site",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObElIU0ZSRGRJV3RmUlJlblZkR21aMFBvOHlaSGQ4c1QwbzR5QXJlSXQxUm9HandzdzlTNW1VM3k3dllaNjZpeFRORnc4d2I3cm4yRXhSUW1mYm9fWGUtTlZOS3BWbEcyMk1NQ3Rnck1ndXZsRHRySjBVZHE2eEpPcnVtNHZZcTQxZHBRUmlJckc1a1RadmZRQW5qV2xYd2EyVUYyZ3JrV3FrbHVRTlpGd1MxN1BfaWdlcGxocDlBbTJ6SDRTZV9pTFk1dkw1MzNZVnk4ZGRLVVlSSTE5U2E0XzU3aUFEZ9IB6wFBVV95cUxQQWtTN0k3TXYtMER0Zzh5NS1RUjJBbVZ6dGZKUENwRzZMMTFLeWd3M1ZmM2tIN0JtVEVDTUhVaFQtTXZQOWJQMXpnVmIxQVgycUxQa0I3WjhhX3pEVVV1cVJHTGFCN1pXWHJoS1poZ2ZUOGpEbkRVYU1sdTZmLWNDZ3V6MDZUbGtGRThVT25MdDFlajl4LUluYmJKcTBnODZaXzlhZGZkY3BBbDc1V1FjWnF0bUp5eGIxcW5UWm9EbVlKaHk1bGV6TFozY3JydDlrYjV4alpRcUV1UlVRLURadUlQa09pRTc5eVA4?oc=5",
@@ -347,9 +358,13 @@
      "extra": "",
      "tags": [
       "AI",
-      "APAC"
+      "APAC",
+      "Breach"
      ],
-     "also": []
+     "also": [
+      "International Business Times, Singapore Edition",
+      "Daily Voice Of Asia"
+     ]
     },
     {
      "title": "Zurich Life Japan reports up to 1.5 million records leaked",
@@ -366,7 +381,7 @@
      ],
      "also": [
       "shattered.io",
-      "Startup Fortune"
+      "CEO Economy"
      ]
     },
     {
@@ -415,36 +430,19 @@
      "also": []
     },
     {
-     "title": "Bank of India cyberattack scare: BOI warns of possible customer credential exposure, suspends digital transactions",
+     "title": "South Korea says suspected AI hack may have exposed 860,000 travellers' details",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaHFhMk94R1ZVcjhQYjY3RkVka25rdFE2SXIzczhSbFhnOHFpbzJHR0sxeldyNElFSnN6NVhsUkFreG5MYjVIVE5PZlRaeWRkcEpBTDNKc3ZYRFdTcEFVTHJlVFFWa0RieDlOSnZ1eTJYcjdtdi1CdXk1NHQ0UlFMTW1XSHpOZ0xIYTBPWXlHclRUVDJveUZUamV3Z0JRSENPN1ZpdVM0M01pamtqVTFyb3hxUzRVYUs0NFEzWF9DWlVMQQ?oc=5",
-     "source": "Industry Odisha",
-     "published": "2026-12-26T06:07:13+00:00",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1KSHF0Q1lLUnhWam1kLVNJSXh2ZXVaM0pXY2xJemtkQnlZVEw4T2o2S0pRN2NYcHhrUmlZOUt0NEYwRmM4bUQ5bi1VQzVmN1dsd2w0Y2o4Xzh0WF80S3d1MGNyNGM5ZkxSbzV0eVpCOURLWjFrbjdv?oc=5",
+     "source": "3News",
+     "published": "2026-12-26T06:14:34+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
      "tags": [
+      "AI",
       "APAC"
      ],
      "also": []
-    },
-    {
-     "title": "Japan Investigates Data Breach Affecting 300,000 Mynaportal Users",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEppUEV6cXg0UTlFUVVtQVlOTjh1MzdMX1dKa1FUYUVDdkVlQUZJMGQxdEdWVjZ1LXByOTJRUmVqdW1lYjMtcXU4d1UwN0oyYXNkMzM1ZFZ1YVZNR3BtRWlVUVNvdEhRdWw4dDdEdG44VG1CVnAxclE3WWF5VjZ4UU1NSHBnUGNzaldMcnZFd2pPMFRhbXhDOEJaWGNWcFVmWGRzc1otQkM1M0RP?oc=5",
-     "source": "اسلام تايمز",
-     "published": "2026-12-26T06:00:23+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": [
-      "Erithazhal News",
-      "Beinsure"
-     ]
     }
    ]
   },
