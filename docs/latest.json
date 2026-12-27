@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T13:39:14+00:00",
+ "generated": "2026-12-27T18:57:28+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -124,41 +124,31 @@
      "also": []
     },
     {
-     "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+     "title": "Vodafone data breach exposes banking details of some UK customers",
      "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+     "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
      "source": "BleepingComputer",
-     "published": "2026-12-26T16:49:38+00:00",
+     "published": "2026-12-27T16:40:59+00:00",
      "date_only": false,
-     "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+     "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
      "extra": "",
      "tags": [
-      "AI"
+      "Breach"
      ],
      "also": []
     },
     {
-     "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+     "title": "Rogers warns of data breach impacting internet and TV customers",
      "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+     "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
      "source": "BleepingComputer",
-     "published": "2026-12-26T15:32:34+00:00",
+     "published": "2026-12-27T15:37:46+00:00",
      "date_only": false,
-     "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+     "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
      "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-     "source": "BleepingComputer",
-     "published": "2026-12-26T14:31:40+00:00",
-     "date_only": false,
-     "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
-     "extra": "",
-     "tags": [],
+     "tags": [
+      "Breach"
+     ],
      "also": []
     }
    ]
@@ -166,6 +156,84 @@
   {
    "name": "APAC Watch",
    "stories": [
+    {
+     "title": "Cybercrime cases double in India; AI attacks, deepfakes and ransomware pose fresh challenges in 2027",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZ3QxZWFEZTViMldOWE8tLTM0ZVlNYXRTZ0pVazBaVEhBT1BXeXN0YTZMUi16OVphdDNzY0VEWldFTXhnbU9YYmJNQXUyS01DYlloX0hhQ2ZDU21fckxMTm5aU0NxZl9QTktnaEJBZzNMenJJTU1LcVY5WDZLNjZWMk9iRzVvekJpY1pWWWhobDV6WmtlRWtBQThpcVdEVDBxYmpXSTdKemZuSjZjMzFQcnl6dFJzUUZUQ0MtYU9VYzVfbUJVdnV0d05QbV9WZTVGU0JpTE5yMXV3aXJLLVhBRmtJd0J2a21ERnJIZXpoZ0hteE9RX1HSAfsBQVVfeXFMUE9iak00c0ZBRHo2NGIzNmIyU3VqVzhycnE5OGFyQzhGYWF6SGhJbU9xdHl4T3AtTG9xbkVEQk02LXBWamgwSTlJRHAxWE5rZUptMjBKd0U3QmxYZ2R0d3ZJY1AzTExmWGpaRi1HODFNeDhpVDE4bXJINVFKRnd3Yy0yYmRaY0lRR21PYi1sVjhhWE9XeDFwZ2NIeEg1YjExOXpsdGhheXIxNzhWblBhdHFTR3ByckVkSmMyZFpkNkpySVI4ZklXd0tQSHBNa3lQdkRVaGtpNUU3UEZLZUZCUjU4OE9pNlMzNFhNMnlqbWlPV24yOEoxY0J2R2s?oc=5",
+     "source": "The Economic Times",
+     "published": "2026-12-27T18:22:14+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Ransomware",
+      "AI",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "What the Electrolux Cyberattack Means for Shoppers in Australia",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMWRiUUNzODVMdjNFQ014ZWdzR0VJSGE0dG8yN1B1cmZDcF83aV93dVJ2Y1I4N1RyS1otRVNhWHJqQWlUSjRvSzNKdjJINVZQUnA4UW5ueGNCTElxSHA0VkFFVWpKbENjczJTd1RJYlZGVGxEcDBGNVBrN1BsX2Q3anBFejJvb09JV2pQbFVVSUFKZURaY28tT3FCZHRYTWZzSW9qeFVSWlIxZw?oc=5",
+     "source": "Around Prague",
+     "published": "2026-12-27T18:08:29+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Bunnings widens data breach warning to online shoppers in Australia and New Zealand",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS18yTTY2aDhEV2pOc0d0MmY0WjA0cHdsQUo0MVk5enBGRU5maVprdDNHWFBOT3BlZk9zX1NrdjdJNkNvNko5MjBWbXZDZlpQMXZwdGQtQkxrRXZ3MEZldzlEeVg5ejU5eUY1QnJ5clZ0YS1wM2RWVDk1Yy1HR1U1TVdBNDd0V0dPY1dKX19JSDllbV9iWkdvcGs5Zw?oc=5",
+     "source": "Gizmo Times",
+     "published": "2026-12-27T17:23:46+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Maybank Singapore hit by cyberattack; unauthorised fund transfers total $227,000",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWk5jT1ZvNVB0RURNQjJaX2sxUFJsS0VaZ0Y4eGJRaXNLRW1xcHcxb1ByNHV0TC1ZWjhrRHRiclFFM3RvM3YtdVRLVF9GbXowQVBOaktibkxNdDFrLVk3dUw3M3lmdEgzdTJiUGRPS1J6c0FtLV9BVzVvS3Q5YlVybkVjcmozN2lGcFp4SUVXTW5za19aaXlWREJDQVgzdW1ROWtUc0s0MGxCQUF0QS1IM0c0T2VobFU?oc=5",
+     "source": "The Straits Times",
+     "published": "2026-12-27T15:13:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": [
+      "The Business Times"
+     ]
+    },
+    {
+     "title": "Electrolux Australia Online Stores Hit by Hackers, Credit Card Data of About 18,000 Customers Potentially Leaked",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12elp5QzAwSUthclBDSFYzRGM1aHVfQkNJZ2xCbmc5MFI4U0pGNVRtV0Z0U2F6c3hZTFphRWc0NWJhbVA2aVgwSFhNSFdXTzVRaWdLNk5hSmFWcXBJNjdZeXB4ZnZqMWRpQWpTTmp1eEpZLU93R1E?oc=5",
+     "source": "BigGo Finance",
+     "published": "2026-12-27T15:05:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": [
+      "The Straits Times"
+     ]
+    },
     {
      "title": "Christmas Cyberattacks Hit China, South Korea and New Zealand, Millions in Funds and Sensitive Data at Risk",
      "subtitle": "",
@@ -181,20 +249,6 @@
      "also": [
       "The Daily Jagran"
      ]
-    },
-    {
-     "title": "Some 18K customers impacted in Electrolux cyberattack in Australia | Daily Sabah",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOODRQY2k3TUlnZjQ1OVB3cGc0LVRzYUFodWVtVDBoTUpFVFlpV1gxUzdLTE1qLS12ZnpLMjB2MkE2LUM2eVc2aG43YVdJS1MzekduVFpmYVpyU2hLaDJzQW03akc5RnprSl9fbDlOUXhaMV9SZDhfMHp4SXpReEVSNFpMaUYtU3drc3UxdFZZWTZWTU9OTkF4TmNDaTAyTWNiajhlSzdMWl9BYTjSAbABQVVfeXFMUGVYUTNYYkFmQmtSdFdJRFJ5NldfYzBNY2RwSE9mYVVnMVR2OVZpV244ZWMtNzcxZzFKYUZFdWJrWEdfREF1OG5BbE9CMDNHcTdJWDNiUThXWGkzN1ktbVBfYURCclZseEhIZkdBNW5id0x2T2pXbXNEdTViUktZWnJiUnBtSkl1MTE4c0hETEc0eWJBTjlzU2VjYmxUSDZPWFo5MklzbFQ5THh0cHVjOEQ?oc=5",
-     "source": "Daily Sabah",
-     "published": "2026-12-27T11:56:14+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
     },
     {
      "title": "After SBI and Bank of India, Saraswat Bank reports cyber incident amid wave of attacks on Indian banks",
@@ -223,7 +277,6 @@
       "APAC"
      ],
      "also": [
-      "The Straits Times",
       "shattered.io"
      ]
     },
@@ -256,20 +309,6 @@
      "also": []
     },
     {
-     "title": "Indian banks hit by fresh cyberattacks; here's how to protect your accounts",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdDNlMnliMHZ0NWtvTnpGczEtcTd3dU1EMVd2NFc3dU9VMUhjSmdoZmZDRjVLbTBLSmxsellNT2FJQm9RNWcyZnZXSXJqM09Qa2lIdlltSk1EMC1NcHZLamo0WU1FQzZuUThLR1UtX3QzYUlYUGVMa0RRb254aFlXZkRWTWRxeEV3c1NGLUQ3V1J1ZG1zQi1IQXpjMTNkZDBTSFF4akU4WmsweHBnZF9QN0xZZkN0MnlmVnBmcjVURmV5dUE5bmk1WEplTTdBS0HSAdQBQVVfeXFMT19XM1pvanI2eFBjaGZFbWhGd3Z1a2E1VzRyNlFKZ2U1cktzR0FfVWlMS2d4SVJHYXZGRzZ0MHZhRHd3SklsTHQzLVBsakJLN2xUNXdubGNOb1IzelozNDRXUlJRNWV5WUpqcWhvUmdEZDNOUGNKX2RhVDdBNkViWmRKOENCd1NRNjJuYWxfUXpoRWk1anNIX1RpNGd1ZnlPYV9SNk1qZXdLbmxSOF9yOEZ4Z0htMkFjeXVNSlRWOEprSG5Na3QtN3BKLVhsajRHWk5xNVc?oc=5",
-     "source": "bfsi.economictimes.indiatimes.com",
-     "published": "2026-12-27T10:11:08+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
-     "also": [
-      "Livemint"
-     ]
-    },
-    {
      "title": "Data of 860,000 Travelers in South Korea Exposed in Cyberattack — New Turk Post",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTDBKMVh6MUxCbWJPdUMwbGhaa0p6OWcyOVVkbllvelhpRHI1Y2dQZ1lBcDIwczRFdGg5cU56R05KVVpzTVY3M09qcHZNZGc4RVoxRmsxVEVEYV8wMjBLQjUwRnFlc2pwUUlBeV9YdnNsbWZoMlMwZDNPM1BmSWl2eVpUWGtiRy1idFRqQzd1Y2RKdWlGd05oWmtwaVhLcTVQVlNFSlNJOGpzemYw?oc=5",
@@ -279,15 +318,25 @@
      "summary": "",
      "extra": "",
      "tags": [
-      "APAC",
-      "Breach",
-      "AI"
+      "APAC"
      ],
      "also": [
-      "French Breaches",
-      "UkrMedia News",
-      "www.techtimes.co.uk"
+      "French Breaches"
      ]
+    },
+    {
+     "title": "Some 18K customers impacted in Electrolux cyberattack in Australia | Daily Sabah",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOODRQY2k3TUlnZjQ1OVB3cGc0LVRzYUFodWVtVDBoTUpFVFlpV1gxUzdLTE1qLS12ZnpLMjB2MkE2LUM2eVc2aG43YVdJS1MzekduVFpmYVpyU2hLaDJzQW03akc5RnprSl9fbDlOUXhaMV9SZDhfMHp4SXpReEVSNFpMaUYtU3drc3UxdFZZWTZWTU9OTkF4TmNDaTAyTWNiajhlSzdMWl9BYTjSAbABQVVfeXFMUGVYUTNYYkFmQmtSdFdJRFJ5NldfYzBNY2RwSE9mYVVnMVR2OVZpV244ZWMtNzcxZzFKYUZFdWJrWEdfREF1OG5BbE9CMDNHcTdJWDNiUThXWGkzN1ktbVBfYURCclZseEhIZkdBNW5id0x2T2pXbXNEdTViUktZWnJiUnBtSkl1MTE4c0hETEc0eWJBTjlzU2VjYmxUSDZPWFo5MklzbFQ5THh0cHVjOEQ?oc=5",
+     "source": "Daily Sabah",
+     "published": "2026-12-27T08:56:19+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
     },
     {
      "title": "Singapore says overseas hackers used ARTEX AI agents in recent breaches",
@@ -331,67 +380,6 @@
      "extra": "",
      "tags": [
       "AI",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Data breach at South Korea university exposes military service records | University has asked police to investigate | Inshorts",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSWxhd2QtT0o4RWhJb3UwZEUxZnFLajVzdmhoOWdHSDd5SDlmMmN2RGF1WUZDOWpjd3kxWUc5U1NYejZCc0owNFh3QVMyYUVrN1JsSUwxOXJnT2Rvcl9WdXNLdTN6a2RYODZoVzNhS3hkendGdnZnY25xNUFlWUItcFVDcHpLR0VqTi1qWVRFNm9TeWVOQi13TVh4WTc0Y0h1cFVWa29kR0xPYlBKaDZvYTBNZV84ZTg30gG4AUFVX3lxTE1JbGF3ZC1PSjhFaElvdTBkRTFmcUtqNXN2aGg5Z0dIN3lIOWYyY3ZEYXVZRkM5amN3eTFZRzlTU1h6NkJzSjA0WHdBUzJhRWs3UmxJTDE5cmdPZG9yX1Z1c0t1M3prZFg4NmhXM2FLeGR6d0Z2dmdjbnE1QWVZQi1wVUNwektHRWpOLWpZVEU2b1N5ZU5CLXdNWHhZNzRjSHVwVVZrb2RHTE9iUEpoNm9hME1lXzhlODc?oc=5",
-     "source": "Inshorts",
-     "published": "2026-12-27T07:30:33+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Pune couple arrested in ₹92.5-crore Bank of Maharashtra cyber fraud case; cash, cards seized | India News",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdnlNdFVQdWw4OFF4YUc2SnpBaUE4NmZFd3RuLUVfNmI3cVpPZXZCOUJWQU9rSk5mWHNyOHZfb2xWV1FnVjQzZmNqWk45S1NmYzRIbm9JZVZsWVh3eGpzS2xlWVZyTy0yMkJveEwxVnlMc3h3b1FORXVzMDFaZVdFSnJ4NjFlbjBuaXZqcWpIdk53a0JCTnZUSi1PVmtsa2pmUmNQam4xdTg3Wk5vZmJTVGJzZUVpLVJqOFRaci1nbnJEMjRsc2dFbFVxYXlPOU1HQ1HSAdcBQVVfeXFMTjBTZWRLelhpV3R3TzctdEtBbVN6dGZ3NjVJVk9YQTJjb0trWDZpc0JyTkJZYWlzYkNaU1dXZ2JWRmgtbHpfcEJkdHA1dDcxUkVXc0xWWGFRelFyZ0tXajFjY2VwQ3JIcnZPaldKcWFxSGF5Y19rWUNkeXRIRVpEWUl5ejZoM2xrT2tSQzEyb1FkZGZDTnYxOHZOTDRrNnpvYms4cDRGU0NZOGdaS3FidnI4VmdJa3oxdkNZTHhHa0hxVjF1Y2RtQlhhLXo1R25yTFUxekxaSWs?oc=5",
-     "source": "Hindustan Times",
-     "published": "2026-12-27T05:26:03+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Japan Says Data Of 300,000 People Exposed After Cyberattack",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRTFLWDcyX3ducnpsM1dudDctU2s4enRIZTRuQ3dmYjYxSllhUndGVnJjOEJKWmw5UXNXbFk1OXczaTlhVkk3OVFRWThRUHdlSm1ubkxuU2NpQlN3c2hPWXhMVmZ5MXM3aXpsUjU1YURkNk1BLVZHRU5QeFR6RGNLeVZ4TDlVQXk1MnM2dGZvMEdEZ1NX?oc=5",
-     "source": "Sarawak Tribune",
-     "published": "2026-12-27T04:22:57+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC",
-      "Breach"
-     ],
-     "also": [
-      "Gridinsoft"
-     ]
-    },
-    {
-     "title": "Wego hit by data breach; personal and hotel booking details compromised, Singapore News",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVclhPZnFLcXZxeXRmS2RZUkV1UXJVM1pienI5UEw0RFMtSWpval9fOVhzekNJZVp0VEo2ZWJiZTJjR3hBcGtjcFJKWGswZXI2TThvWTE4SU9uMFVKSEhTTlBHazdlR1QwbFI0dTN3?oc=5",
-     "source": "AsiaOne.com",
-     "published": "2026-12-27T04:15:36+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
       "APAC"
      ],
      "also": []
