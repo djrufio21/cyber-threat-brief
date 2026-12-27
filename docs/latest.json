@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T18:57:28+00:00",
+ "generated": "2026-12-27T22:58:21+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -157,6 +157,51 @@
    "name": "APAC Watch",
    "stories": [
     {
+     "title": "Cyberattack wave hits China, Japan",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRVpFNWNYclN5ZUFTcXQzM1BHbHJOUlFnOVZ4VlpGamo1b1NIdUZkN3A3VEk1VXMxTVdvSEtDSGVlM0hrR25BOVJndldsdW1sQmEtd1oydTVlbkpYeFRRTy1ydkJZZ19rVm04LU0ySGRvclljdUItQkZFQmROcllCUldR?oc=5",
+     "source": "Semafor",
+     "published": "2026-12-27T22:19:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Hackers took USD 175,000 from 138 Maybank customers in Singapore",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9nZGJWN3JHZnZnMUxtVjlobDZpNmRqZDFzaHVmNGZoeUNSUTMwenU5MlNXU1dfT1ZyNUFjQWFpdFYxX1NSZ1E0UjRVY2JoQ1YxTGpWOEpWRThzV0NLYXBjMUNiLW5sS1lsdnVkdG1wZlpUM3p0VGt1LW5uYUE?oc=5",
+     "source": "Techish Kenya",
+     "published": "2026-12-27T19:58:26+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Maybank Singapore Hit by Cyberattack, With S$227,000 in Unauthorised Transfers & About 1,160 Customers Affected",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNX0d5NDdEdUpJV3lNejR0N0JkTTlUVTRENXRFSDdvNnYxSENmUDI1dVJwb040b1QwZWJwSmNqcWI2emZBa1lnaFRPN1pXbkh4ZkVubmRoY05wYktxdXVSemdWSzE5Rk5RRHpNVWo5QWJsaVpxMTFrcm5wSUpnMWhFdGJ1cldpcUlMWl9GNXZUTGg2X2ZDNC1aNkg5VExHb3k3eFc5d0QzUHpDWnl4dHA2ZlZtaVB4Y2J2d29FeEhnM3pLVG80S19R?oc=5",
+     "source": "Goody Feed",
+     "published": "2026-12-27T19:35:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": [
+      "The Straits Times",
+      "The Business Times"
+     ]
+    },
+    {
      "title": "Cybercrime cases double in India; AI attacks, deepfakes and ransomware pose fresh challenges in 2027",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZ3QxZWFEZTViMldOWE8tLTM0ZVlNYXRTZ0pVazBaVEhBT1BXeXN0YTZMUi16OVphdDNzY0VEWldFTXhnbU9YYmJNQXUyS01DYlloX0hhQ2ZDU21fckxMTm5aU0NxZl9QTktnaEJBZzNMenJJTU1LcVY5WDZLNjZWMk9iRzVvekJpY1pWWWhobDV6WmtlRWtBQThpcVdEVDBxYmpXSTdKemZuSjZjMzFQcnl6dFJzUUZUQ0MtYU9VYzVfbUJVdnV0d05QbV9WZTVGU0JpTE5yMXV3aXJLLVhBRmtJd0J2a21ERnJIZXpoZ0hteE9RX1HSAfsBQVVfeXFMUE9iak00c0ZBRHo2NGIzNmIyU3VqVzhycnE5OGFyQzhGYWF6SGhJbU9xdHl4T3AtTG9xbkVEQk02LXBWamgwSTlJRHAxWE5rZUptMjBKd0U3QmxYZ2R0d3ZJY1AzTExmWGpaRi1HODFNeDhpVDE4bXJINVFKRnd3Yy0yYmRaY0lRR21PYi1sVjhhWE9XeDFwZ2NIeEg1YjExOXpsdGhheXIxNzhWblBhdHFTR3ByckVkSmMyZFpkNkpySVI4ZklXd0tQSHBNa3lQdkRVaGtpNUU3UEZLZUZCUjU4OE9pNlMzNFhNMnlqbWlPV24yOEoxY0J2R2s?oc=5",
@@ -202,27 +247,23 @@
      "also": []
     },
     {
-     "title": "Maybank Singapore hit by cyberattack; unauthorised fund transfers total $227,000",
+     "title": "Hackers strike new targets in Asia on holiday weekend",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWk5jT1ZvNVB0RURNQjJaX2sxUFJsS0VaZ0Y4eGJRaXNLRW1xcHcxb1ByNHV0TC1ZWjhrRHRiclFFM3RvM3YtdVRLVF9GbXowQVBOaktibkxNdDFrLVk3dUw3M3lmdEgzdTJiUGRPS1J6c0FtLV9BVzVvS3Q5YlVybkVjcmozN2lGcFp4SUVXTW5za19aaXlWREJDQVgzdW1ROWtUc0s0MGxCQUF0QS1IM0c0T2VobFU?oc=5",
-     "source": "The Straits Times",
-     "published": "2026-12-27T15:13:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qZWVuR05CS0pTWUhsaHNqY01nYUlhaWs4Ry04bk11RDFFQlhES0tudjdLRzAzWXlKckVCWmxEa0dPcUNmV2Vqb2g4Vl9mdzl6cHlNS1hiTDBTODA5anN3ZTcyMHdPbnZwWVE1Vjd2ck1seHhYSVE?oc=5",
+     "source": "Taipei Times",
+     "published": "2026-12-27T16:00:00+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": [
-      "The Business Times"
-     ]
+     "tags": [],
+     "also": []
     },
     {
-     "title": "Electrolux Australia Online Stores Hit by Hackers, Credit Card Data of About 18,000 Customers Potentially Leaked",
+     "title": "Singapore healthcare data breach: Personal information of 1.1 million people exposed",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12elp5QzAwSUthclBDSFYzRGM1aHVfQkNJZ2xCbmc5MFI4U0pGNVRtV0Z0U2F6c3hZTFphRWc0NWJhbVA2aVgwSFhNSFdXTzVRaWdLNk5hSmFWcXBJNjdZeXB4ZnZqMWRpQWpTTmp1eEpZLU93R1E?oc=5",
-     "source": "BigGo Finance",
-     "published": "2026-12-27T15:05:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNjJLS0pZZ2ZOWEEyQmNmZEdzY1ZKX010TGVjc2F5LUxBOENqemtQTnRUMEpDNGdBZDZiQkJEYmg5TGE1SHdXNkRUTEp1c1RpS2RMdE9HSkVZXzlWLThnRjYtbDFsSWpWRVZPY3c4SThoQUZBQUdIckhWN1REOWEyN2hpQm1Qd1E0b1hWdm01b2o1NGtxazlvankzVktHS3V6X0hCSDFMZFBvVzZzUGk4UGlVc2w2ZXlNSG95a0pWVXAzemM?oc=5",
+     "source": "Indiablooms",
+     "published": "2026-12-27T15:31:06+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -230,9 +271,7 @@
       "Breach",
       "APAC"
      ],
-     "also": [
-      "The Straits Times"
-     ]
+     "also": []
     },
     {
      "title": "Christmas Cyberattacks Hit China, South Korea and New Zealand, Millions in Funds and Sensitive Data at Risk",
@@ -277,6 +316,7 @@
       "APAC"
      ],
      "also": [
+      "The Straits Times",
       "shattered.io"
      ]
     },
@@ -334,52 +374,6 @@
      "summary": "",
      "extra": "",
      "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Singapore says overseas hackers used ARTEX AI agents in recent breaches",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQVVPcW8wT1RLYURUT3Y4YjJkNW42SFpzUU9fOGNQd0R2NEgwdjcxZFFWUVBLZVJaVWN1NThiVmhpdTJqYm15VFZxMWJWTnI1dmMzdUpjTVBfSTBZeXctSUE4M0hKUHpJdTBndDhBaHBZZlgxMHFXZjZZckxSLTMyX1ptM3JqOXE5MGhVNldtUkNzR3RVSzZR?oc=5",
-     "source": "MLQ.ai",
-     "published": "2026-12-27T08:54:56+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "AI",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Contractor error triggers court data breach in India and New Zealand",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxONlZjcWlNeGVmMmROR1JpVkNIbXFvX2FhQ3E2dTVKRlZwOEtZOWxVNkhCcUpaRndzcDUybzQzN2xSeldjb2tzdm5KM3JIT3IwdlptQ1FSY0ZqZ2NtVlcxMUVyWFlZa3k1UDUzODlsbDJ5NVBOWi03ZE1SdW9kVVJoWXBPMUJRVEtBRUZDc2JYdl9Fd2kxRXU3ZDFFQlczRHBlamotUEpEREFtTVdGelFTQzFlYTJnbGJKVjE1eHltdGw0MXlMUlFkMWV5Y3RMUnVfekw4SEJJOWRTR0x1U21GYkFvM0xidWJodjF5R212NHcxTkdhRzJESWxOdjZKN0FLam0yNmJyQkJTZXdpOHpIQ3lwbktEUjhyREwzbFctdF9zNkJnN2N0ck5oNjY2X3ZfX0tHU2h4aw?oc=5",
-     "source": "The Australian",
-     "published": "2026-12-27T08:42:34+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "India Battles Rising Cyber Threats As AI Accelerates Attacks",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQejNraWNINWVDRWVFbGdzRllCNjl3M1RVTWlrUWtWaXRvOGU1M09nM296Mlo2VTVMYnRXUWtIZjZHT2hBaWJlV1RLZTF4Tm0xQklPWHJUaVc3MFpkSHBJckM2eVpyeFE0aEw2TExScUVhZGFLdkJac0RvNkEtTzNwdU1KcWFJX254dlF1b3FHUExoMUVibVZyR3Z2UzUyd2dGTlA1WWppUlhLZDBleFJDYmxR0gG0AUFVX3lxTE5QOWhRM0JjVVR3ZTNmaWlnSDNSVE5HNEFFLXZmXzVLUHlPWjlYWkZDMGVleWxJVEFXM3ZKSEZwQ0pMQ2xBYzBlTzlwRzQ2QU1zYmVMUm5VSGY4MEtXcGduMXNTakVsM2U0NnpwRTlfSmFEY2xwVTlNemRSVm13ZHZmVzlIMlg0bWdTNjd4S3k2dW1vRUpQODR4X3hRcUVZNE9OTy02QmROYTNhMWlmNjZHS1dBWg?oc=5",
-     "source": "Rediff.com",
-     "published": "2026-12-27T07:46:08+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "AI",
       "APAC"
      ],
      "also": []
