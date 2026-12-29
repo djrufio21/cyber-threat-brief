@@ -1,9 +1,60 @@
 {
- "generated": "2026-12-28T22:43:52+00:00",
+ "generated": "2026-12-29T04:43:06+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
    "stories": [
+    {
+     "title": "CVE-2026-152654: SonicWall SMA1000 Appliances",
+     "subtitle": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+     "source": "CISA KEV",
+     "published": "2026-12-28T00:00:00+00:00",
+     "date_only": true,
+     "summary": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance…",
+     "extra": "US federal patch deadline 31 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "SonicWall",
+     "product": "SMA1000 Appliances",
+     "cve": "CVE-2026-152654",
+     "also": []
+    },
+    {
+     "title": "CVE-2026-139968: Six Apart Movable Type",
+     "subtitle": "Six Apart Movable Type Code Injection Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+     "source": "CISA KEV",
+     "published": "2026-12-28T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+     "extra": "US federal patch deadline 31 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Six Apart",
+     "product": "Movable Type",
+     "cve": "CVE-2026-139968",
+     "also": []
+    },
+    {
+     "title": "CVE-2026-155261: Rocket Software Rocket Terminal Emulator",
+     "subtitle": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+     "source": "CISA KEV",
+     "published": "2026-12-28T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to…",
+     "extra": "US federal patch deadline 31 Dec",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Rocket Software",
+     "product": "Rocket Terminal Emulator",
+     "cve": "CVE-2026-155261",
+     "also": []
+    },
     {
      "title": "CVE-2026-156442: Quantum CatDV",
      "subtitle": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
@@ -121,6 +172,115 @@
      "summary": "",
      "extra": "",
      "tags": [],
+     "also": []
+    },
+    {
+     "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+     "source": "The Hacker News",
+     "published": "2026-12-29T04:18:04+00:00",
+     "date_only": false,
+     "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published…",
+     "extra": "",
+     "tags": [
+      "Zero-day"
+     ],
+     "also": []
+    },
+    {
+     "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+     "source": "The Hacker News",
+     "published": "2026-12-29T04:07:44+00:00",
+     "date_only": false,
+     "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by…",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
+     "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+     "source": "The Hacker News",
+     "published": "2026-12-29T03:48:40+00:00",
+     "date_only": false,
+     "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for…",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
+     "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+     "source": "The Hacker News",
+     "published": "2026-12-29T03:36:54+00:00",
+     "date_only": false,
+     "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+     "source": "The Hacker News",
+     "published": "2026-12-29T03:18:00+00:00",
+     "date_only": false,
+     "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the…",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": []
+    },
+    {
+     "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+     "source": "The Hacker News",
+     "published": "2026-12-29T03:17:05+00:00",
+     "date_only": false,
+     "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The…",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
+     "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+     "source": "The Hacker News",
+     "published": "2026-12-29T03:01:25+00:00",
+     "date_only": false,
+     "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Japan suspends some online services after My Number Portal breach",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+     "source": "BleepingComputer",
+     "published": "2026-12-28T22:51:08+00:00",
+     "date_only": false,
+     "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
      "also": []
     },
     {
@@ -342,112 +502,6 @@
      "extra": "",
      "tags": [],
      "also": []
-    },
-    {
-     "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
-     "subtitle": "",
-     "link": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
-     "source": "Dark Reading",
-     "published": "2026-12-28T14:00:00+00:00",
-     "date_only": false,
-     "summary": "A year after Dark Reading’s 2026 prediction roundup, the results show which cybersecurity trends accelerated, which stalled, and where AI changed the story without rewriting the fundamentals.",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "Microsoft Teams now lets admins block custom file extensions",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
-     "source": "BleepingComputer",
-     "published": "2026-12-28T13:28:56+00:00",
-     "date_only": false,
-     "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Academic publishing giant Springer Nature hit by cyberattack",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
-     "source": "BleepingComputer",
-     "published": "2026-12-28T12:23:41+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
-     "source": "SecurityWeek",
-     "published": "2026-12-28T09:57:23+00:00",
-     "date_only": false,
-     "summary": "The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
-     "source": "SecurityWeek",
-     "published": "2026-12-28T07:50:08+00:00",
-     "date_only": false,
-     "summary": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. The post Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns appeared first on…",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": []
-    },
-    {
-     "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
-     "source": "SecurityWeek",
-     "published": "2026-12-28T07:27:09+00:00",
-     "date_only": false,
-     "summary": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [
-      "Zero-day",
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-     "source": "The Hacker News",
-     "published": "2026-12-28T05:46:55+00:00",
-     "date_only": false,
-     "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
-     "source": "SecurityWeek",
-     "published": "2026-12-28T05:41:08+00:00",
-     "date_only": false,
-     "summary": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "Telecom"
-     ],
-     "also": []
     }
    ]
   },
@@ -455,11 +509,89 @@
    "name": "APAC Watch",
    "stories": [
     {
-     "title": "Maybank Singapore's banking platform hit by cyberattack, resulting in S$227,000 in unauthorised fund transfers",
+     "title": "Maybank breach raises bigger questions about Singapore banks’ cyberdefences",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45UzdWNS1yNzdseEpwMU5ZVVdJQXMwM1hqNklOem5XUFlsOHNuV0FpdXdyNGNFZEFZLWg2VjlYSGpxMlRXc19ZMEE2VDBibWxI?oc=5",
-     "source": "The Edge Malaysia",
-     "published": "2026-12-28T22:34:25+00:00",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPb1NhVXFGR2FIUDdUbTNDNHRaNThfeWRyUGczRm5fQ2NXY2FqUDhQUjBPcURPX25scFh5T2paM2doTTR2SDE1YWw0WkpSWW5XdGF0S05iWlRBZHFXcEpBZlZxZHdhUnlxR25wclNkbHBLdEIyTGFvekFwbk1VRUt3U1dMT0dVV1FsRnM5NGJoeVFPWEh4QktnVm5oYUtvcG5LMXhpNFFvODZHRldBYkJKR1NR?oc=5",
+     "source": "The Straits Times",
+     "published": "2026-12-29T04:30:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Singapore wealth manager Endowus reports client data breach",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPME5qS3FfUXRLRzlZa1FBNFVwMnY4M3AzVkxBQlRMWlc4UVk3M0pLS3lhTGpfc2E0UWxOdndlc3NtYldCcDVjanZOb2Z1dDBsRVhVWm1XRDF4a29JVEFiWDZmYWRhbkRHZkd5d1duUmR5TF94aHl0WmtOcEsyTTZKdXhqTUxDZ1ZKZjFjX21YSFp4dHZ3?oc=5",
+     "source": "Traders Union",
+     "published": "2026-12-29T04:10:33+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Electrolux cyberattack may have exposed Australian customer data",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPazA2SDJuYzUwZVRoWXBFcWdOMTRrTFkxV25fTE9lYUkxOF9WWUZvU0lFZ1JkNXd3cVlVOE5vVzdPYkJGN2NsMFB6VDYzT1h4bFJJUFhiS01qcXdLQ1I0Ym8zTndRTG1lbVNWU2NRa1RSNGQ4SGFlTnJkLVpuZUI0X0JwaG1zcTNoQTFmcHVrSEVIaVlxdF9PbUJyVFlCc0lyYjF0Q29HalBlNFBBaFBrMDUzQ1Atdktw?oc=5",
+     "source": "The Star",
+     "published": "2026-12-29T03:00:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": [
+      "Dataconomy"
+     ]
+    },
+    {
+     "title": "Cyberattacks hit SBI, BoI, 6 other Indian banks: Is your bank on the list? What happened? How to keep your money safe",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQWkVMVUpoY3cxdkZvemNmWElvVUNreWsyalBDa2NHSFRYQjk3eEZVd2RxM3AtekR4bVNRanh5Y0hrVFEzd2xlMmJGcV9Ec1dDOTg4a2RkcDVnOU9WN1NtdURRcm83MmxkeFBXN3M4Vl9QeW9sNGNlcG1fSzBTVmxyRG5wLWtkcGdFMWhfWnRLUTNxQ3dRZlJDaVZia2F6WWJMa0xVbjBiN3BjZy1DVWppdlh6S1VvLXZmTnVCaDQ1UVFKMU14djhBV1BLTmNfU2Zwc3N2N0pDdEgtR293T1AtZzhQWmZaSkRPR19FWHJCS2Y1ajY4am5lN2daQkxvVGFna0xYNdIBigJBVV95cUxPbTlKUTNBV1hVTmlmSzlZcEg2NzdRcG03Tm4yZFJMbVZkU2hYQS1GOGoxSnN6VzZpYzE1UlI3YTRwX3ROeTFfdHdVY0VmMzd4WmFhRWlpdDFrNG5CQUJ0MTJ6ZjNVYkVCTHdINmZJeVp0bHU4a0hra0JOMkhCOENyTnVwdXY3NG9TY2o5Wm55R21FVXNFZ1ZrUkpyUk9tTzlqUmgxRk14Tk9PbnExeXpuLVJ0bWlWMzlJaHlNVE1YR2U4cFgtbl95WTBlZ1FKenNvbGx3NWR0cHFDNFNvUy1LQkJqMEs2TmNtQXhycXFzZXRCYnA1dXpXNkt0Z3BCeVVnU2xjNU5YSnIwQQ?oc=5",
+     "source": "Livemint",
+     "published": "2026-12-29T02:58:22+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": [
+      "DNA India",
+      "Tempo.co English"
+     ]
+    },
+    {
+     "title": "Standard Chartered Restores Online Banking After Asia Outage, Rules Out Cyberattack",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ramY1NDZva2RiSmZaVnFuX3g1RkxRZXZLUlFWUTMxd2xEN2JfLUQ1Qmp5WHI5ZlJLbXZRdndoNWctSUxYXy1IMUFhd09BZVBiTDUzZ3gxcGZCQ0pVazU3ZUlyN3d5QzI5WHE3WWp1X01mN3RsZXc?oc=5",
+     "source": "BigGo Finance",
+     "published": "2026-12-29T00:35:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [],
+     "also": [
+      "Business Day"
+     ]
+    },
+    {
+     "title": "Maybank Suspends Singapore Web Banking After RM726000 Cyberattack",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE02a0xIVDZHZl9LYnhDVE1mSFFsMFMtRjhybjR1RUp4Y0NEZDFEVWxPTW9FZjE3S2hEUXVZMUdsZHI4UG04QWg3WTN0SHJzZFA2OGRiYlR5ZUF5VFZmcmhsc2lTd3lyR3RXNmwzYUdGRzMwdw?oc=5",
+     "source": "cwibc.co.id",
+     "published": "2026-12-29T00:23:59+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -467,17 +599,46 @@
       "APAC"
      ],
      "also": [
-      "FinanceFeeds",
-      "Stomp Singapore",
-      "The Edge Singapore"
+      "https://megaproject.com/",
+      "https://internationalfinance.com/",
+      "Free Press Kashmir",
+      "Business Recorder"
      ]
     },
     {
-     "title": "Maybank restricts Singapore web banking after cyberattack triggers SUSD 227,000 in ‘unauthorised transfers’",
+     "title": "Bloomberg: Maybank Singapore suffers cybersecurity incident, pledges refunds to affected customers.",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNXzJMSEtSS0VhTUZXMlJkWVEyZG1OWEZiTFBGWlVOd3BMWmxWUHZTNkFhQmEtQ1dONEh1VENyTDVWWFdxVUVkNngzMmtVZlBBSjM2OERaMjYwUDFQSUJCWXdCMXJjdXQ1dFpHSkdTWWUxZjMyWHVWcmpaT19fNnZQNHQyby0tSkZTZXFIOGtNQk53MzBpZGRJenRNRlp6RWE2ZFlkeU9yR255UUlwNUREektDeWVYT01YVC1OYVdGOVZBU0IwWkREemxjNWsyN1BGLUQzTTlDczhoZw?oc=5",
-     "source": "megaproject.com",
-     "published": "2026-12-28T22:06:33+00:00",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWmhGd0ZOYlFCbTNSTzV4NjI1RGhSNTBEeXFRT0c3MnU1eTZWRm4walY1QmdrWFR5S2VGR0I3WnE5dW5sV2RfR3YxQU5qaXdzd2pucEVFa0RqanItS3d5cy1SRF8tNzd0YjdicGdPeTlXZk00aEU1VXg2SDVzRjRXMEhpaEZTclhUMG9CSnFEcmhqaHN5QUswYzZqeW5JMHl6dWF0UVF6UHJJMjBHWkw3ZXpTTVlUSW1ESlFrQTlNcw?oc=5",
+     "source": "Vietnam.vn",
+     "published": "2026-12-29T00:17:50+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Japan Cyberattack: 300,000 People at Risk of Data Exposure",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd1NramtaZ2tfRTlXT2d6NVpvYzljZFh1dDhBZmhpOUt1Z1BKWGhyN01iTzVOaHRkeDNTcWtpTy1la1Z1aG5Cb0JGZDBoOEh3Unl2NnZ3N19mYnA5YVk1UEVEaTdENElUM1hWelhsYTVTeFY0UGtGWGM2c2t4Ukl3cjdUZlliR0l4V3V3RzBsRDZsSHpRdm9sQm92TU1ya3FjQmc0cWZYbFZiUFloMTBueGJrTl9IeUxWcElqRVVn?oc=5",
+     "source": "KarloBag.eu",
+     "published": "2026-12-29T00:14:55+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Key facts: Samsung revenue rises 127%; hackers steal Samsung data, South Korea investigates",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOaWF3cXo5Xy1oaS1xaGNMME9vVjg3YkZyZFJGdTc2VEVWMi1qMUduOFZCdFVYWHJRMDZodE9HRklGRC1yeTU3SlNPOGlHR3hEbjBQaUtGWGlsRGt1UXF5SmtqVDFqNGhxX1FMVjdnX3FXLTl1b1FuS1Jwd2s5bE9YcjNHbTVVWUlHVWhFZ1ZLMXFYNjRYZ0F4cXoyZmZhTDI4c05POWpQLWpxZEtrck9hb3VqWU9XaGR5a1JQby15OUR1M3RhdW9pMXU5bE03OWlJSnBiSE05eWhtVThWQ05JQnEyQQ?oc=5",
+     "source": "TradingView",
+     "published": "2026-12-29T00:00:00+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -486,22 +647,25 @@
       "Breach"
      ],
      "also": [
-      "https://internationalfinance.com/",
-      "Plataforma Media",
-      "Free Press Kashmir",
-      "VnExpress International",
-      "NewsBytes",
-      "China Labour Bulletin",
-      "scoop.my",
-      "Bloomberg.com",
-      "Reuters",
-      "Yahoo",
-      "marketscreener.com",
-      "The Economic Times",
-      "AsiaOne.com",
-      "Asia Business Outlook",
-      "TradingView"
+      "Root-Nation.com",
+      "The Cryptonomist",
+      "Livemint"
      ]
+    },
+    {
+     "title": "Western Australia’s data breach reporting mandate to take effect from Jan. 1",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMTJzdi10VWhPd2lzMGNSeXpOTW1rNUtDRkNKWjJuY284ZnpMMEt4NXFnZUhMalBCYlNKMzloZHE4ZDkxTWw2dVNTX2s5NUhqeHVpTkpQVzZPekp5UnU1all2OGxyeDJfVTN2WEEzSE1fcjBrLTI2TmZRSTRjRU5WSXhOVnducFVTZTFZUk5xcjJSV2RxWjE4ejBHbkJhMnMzcE9Mb2d2SDhKam9KRDBvMktrZDVUQ3hKVkZvTERZTUtERWFnRzlyOVRqT3B4QVFuaXAxTUZUWdIBWkFVX3lxTE1WTkJaSjJNU2xXUnh1Z1ZYRDI0M1dEYVZhQml6LVNlWHd4dGRwRlRQTnIzOVV4M29rRkE2LXFnV2NKY1k1ZG92VnljV0ZPeTZmZld2cVdQRFdqUQ?oc=5",
+     "source": "MLex",
+     "published": "2026-12-28T23:00:09+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": []
     },
     {
      "title": "Korea turns to China to pursue suspect in Coupang data breach",
@@ -519,20 +683,6 @@
      "also": []
     },
     {
-     "title": "Cyberattacks hit SBI, BoI, 6 other Indian banks: Is your bank on the list? What happened? How to keep your money safe",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQWkVMVUpoY3cxdkZvemNmWElvVUNreWsyalBDa2NHSFRYQjk3eEZVd2RxM3AtekR4bVNRanh5Y0hrVFEzd2xlMmJGcV9Ec1dDOTg4a2RkcDVnOU9WN1NtdURRcm83MmxkeFBXN3M4Vl9QeW9sNGNlcG1fSzBTVmxyRG5wLWtkcGdFMWhfWnRLUTNxQ3dRZlJDaVZia2F6WWJMa0xVbjBiN3BjZy1DVWppdlh6S1VvLXZmTnVCaDQ1UVFKMU14djhBV1BLTmNfU2Zwc3N2N0pDdEgtR293T1AtZzhQWmZaSkRPR19FWHJCS2Y1ajY4am5lN2daQkxvVGFna0xYNdIBigJBVV95cUxPbTlKUTNBV1hVTmlmSzlZcEg2NzdRcG03Tm4yZFJMbVZkU2hYQS1GOGoxSnN6VzZpYzE1UlI3YTRwX3ROeTFfdHdVY0VmMzd4WmFhRWlpdDFrNG5CQUJ0MTJ6ZjNVYkVCTHdINmZJeVp0bHU4a0hra0JOMkhCOENyTnVwdXY3NG9TY2o5Wm55R21FVXNFZ1ZrUkpyUk9tTzlqUmgxRk14Tk9PbnExeXpuLVJ0bWlWMzlJaHlNVE1YR2U4cFgtbl95WTBlZ1FKenNvbGx3NWR0cHFDNFNvUy1LQkJqMEs2TmNtQXhycXFzZXRCYnA1dXpXNkt0Z3BCeVVnU2xjNU5YSnIwQQ?oc=5",
-     "source": "Livemint",
-     "published": "2026-12-28T20:56:41+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
-     "also": [
-      "Tempo.co English"
-     ]
-    },
-    {
      "title": "Singapore to CEOs: hackers won't wait for the next budget meeting",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQkVnQlQ3ZDVlZW9DYzBDVWFJMWltR0tSV0tfZUpaWXFraTlWUnY0VUhTb0g3Q21COWZHRE9EYWs1RlVZZXV0M1ZPTmlHTWdrQnRLNEJ6elFFcGpTM2NPX3RpYXh2SlZhM3B2dE9BUEM5aTNGSXBZNEl4ZVR6d1NGTEE0WmhqanNK?oc=5",
@@ -547,6 +697,23 @@
      "also": []
     },
     {
+     "title": "Japan’s 2nd STREET Breach Exposes Card Data in 54,059 Records",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUTM2eHdSZ1hUMFVTeUdydkkxeDYzN0lDWDZoZlFIbDhqQlduVUtOZFBOQXFrbTdEb0YwRnlVVkwxN21tai1RRDh4dWY4YTRhUHhTLXNIS2lQMWFsb21VSlE3ZXUxWGJSdzRmRmRjblQtUXp2UjQxYUVqWGVNcDgzTUdNbWZxWUFwblROVkdLUS02QQ?oc=5",
+     "source": "eSecurity Planet",
+     "published": "2026-12-28T18:03:34+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": [
+      "TechGig"
+     ]
+    },
+    {
      "title": "Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breache..",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPb0ZSZ291T2V3R0JNVGpLUXdyREttYVBPN1BpaG5oV3VVNVdZb1BWMDlSZkh5RkhlSkhRZ04xMkNLNUw0emsxRzRNZUxtMnBISVhDWDJlVEhac0VjSjdBUUxrWUFpOWQzdjhFRFo0WFBTWnJRLWJ2dFpaR0RCRzltMV9kLTRQWldKekdZbUU2YUlobkNBN2hIQkNEaHFlRXAtR080TFFvQlVTZndJNVdnYWIxM2RuU1pUdzNLRUZPcHJHcklXWU05UC05SnBwclJMRmpfdWJya282OXVqTlpfNVFvS0RpbkZQSFVaYy0wZUZNNUJzSzd2SEcwOGZrQzE4bWlIejFkTdIBjAJBVV95cUxQWmE3SmxfZ2VjMmJubDQ0YWI0aHhOc1hFVzRsYmlRdERUMVVsRUdiaFd6M1NGR2tweTJFRWUzRXlBZVdYa3dKaGo5bUJXbE5VcVViUVlsYXpDZTRsM09VeTVYZ2JDaFZaMWQ4WktFQ0JoNVMtRFBJdEVVR1BjUERDMTYxODRUbG9zTHlpdzVjQWVCNHh4V3ptZXo0bFBDY1RDd3VBSFJNeHp3QTNGNTZzaDZRVkZfOEcyNHAyZ21hUmdjT1JSYU1MaGZfNXAtbktRNmhqRTA3OFFnWnBraDlnMHh0Ml9UUDNucDFHZkRMdHVJWUh1eko2cjRRUEptRTVrX3BhamR4bEQxdkpB?oc=5",
@@ -557,41 +724,8 @@
      "extra": "",
      "tags": [
       "AI",
-      "APAC",
-      "Breach"
+      "APAC"
      ],
-     "also": [
-      "TechGig"
-     ]
-    },
-    {
-     "title": "New Cyber Incident in South Korea: Hackers Steal Samsung Employees’ Data",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTVZxZWRWTE5LUEQwNGloTjNmQ0ZNaVZHSjc4TE1Gd05sTl8xbmdVLUtZMkd2Ymh3TWc0bDZ5SzVhSGRYQWxCcjdhcU9lYnM4WjJzU21zWE92dlp6NGswTlZUUUY2bTBlU0p2VFJiQ0FFZEhvTWlzemZ3RTVXejRlOTNPZm8xTktUNGNncjREWQ?oc=5",
-     "source": "Root-Nation.com",
-     "published": "2026-12-28T15:37:11+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC",
-      "Breach"
-     ],
-     "also": [
-      "Livemint",
-      "MLex"
-     ]
-    },
-    {
-     "title": "Standard Chartered denies cyberattack behind latest outage in Asia, Africa",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdTdfd0JZb2lOajlMWmNHS19DMTY2U21qdHljOGtVMExLNWVsTWlUUktkbzRKaVI5a2RjZ1JHVGpSWWNVQkxJUngyWnFtU3hiLXhmX1hEeklHdmFWTUh6X1JwZW5ld3hYZmdHREdjbE1kbU1CRTBORnZvbi04UVh3bUdmdVdHN1lBcnFEUDJSNWZ3aTdXa21LLWVFekZCbmJTYVdwbHU4SEVTVEE3N0s2bFM1NGVzRVQtOU1saVBhblk4aEpybHFsVFA5NWJDdkR1dVR0MDlqeE1FZU02eXc?oc=5",
-     "source": "Business Day",
-     "published": "2026-12-28T15:34:37+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
      "also": []
     },
     {
@@ -600,105 +734,6 @@
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZE54Ylg2R0FleHZob2pmV3FQX2dGX21IbWU5XzM5dllJNk5aSG9WeERPSXo3VjZBc2JoOW13N2NWa3IwdTcydnIyQVV2UDBfV2l2TEdtTUx3NXpIOVQ0S1NESWxIck92c09yNzVYclpjSVlaTG9GUmN1Qy01SVkxY1M4bHRKMVA5a1ZXNjJUZDQxNHRVU2lqUmwtZw?oc=5",
      "source": "LinkedIn",
      "published": "2026-12-28T15:20:57+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "BI on alert vs cyberthreats after South Korea data breach",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaUM5TjNocF9DdkgtQzV6NDV0Qy04SG5vdVd5TEQ0aFNiMnFJR3ZaNXp5aTNSaWdHbkJtREJUdzY2UWZsbERHaHV1UDVXR1Byc3VOb2tXY3RDUjY3clhqSlpEZTdvUGlkUXhXSGEtWTljQW5BT3JYREI4Mnk0bF9pYm9fNFZTS2lOSHU0QzFXOXNXRUJTRk5iNUJEV3R2QVNrM2gySzJnb3dqOElFNlHSAbMBQVVfeXFMT0VDbF9PWk90R0JUd3BKZEJXVkVvemV2enZwLTBwNFVoUVpuQ1liVGdFS2pRVlNOaTVkRzJMZmkzOUxSSjZaUjRDTkhRM1FTMzR3MVY1c1dySzZ6SzA2N0tacG5MWGY2X0YwRHNnNVpfNGdPSS1OekpMWFFJSXJHVk1LN2FLY1hBdzM5dDg1REZOb21mQXpRMGxDbFdtOUxaN21GSWRLZWx5cTBETE1yYkt5Y00?oc=5",
-     "source": "The Manila Times",
-     "published": "2026-12-28T15:14:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": [
-      "The Cryptonomist",
-      "PPC Land",
-      "The Filipino Times",
-      "GMA Network"
-     ]
-    },
-    {
-     "title": "Cyberattacks expose growing vulnerabilities for India",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWEhwb29tS0otTUs1eXdhZXJnOGxjVl9JYlRJcW95Z0lNWHlTeEV6WmJsZXhPV0xUcUdQZEJtLWNPWTFJSnNZeDhqSTV2VkNCR0ZtRnhNSFVwcW9xaS14Yy1jUFhod3hCU2JQOHlQTnlXOEpQZ3MxWXRhcTRKaWFhREQxYmRwVllKRWVZNEZVZklxSGNGNnRDUTBfSU43U2hsRkZldmROVHY0Mjd3VEZYWExTV0M1TWJBTkHSAb8BQVVfeXFMTzM0NVZxVjdtUVlwTktmX29pSGtuWlVXR01HU1oyNEp0LUlrSzZMUjBzblhsN2VyY09BeE4xbGpsZ2JrMzhvcTIwT3F1SGo4RDVzTDhqbV9BWTN6aHp6QnBBMll1Q1FSZ2Mtb243Z3VrUm5vQmVHNTZ6eFhVQmdmZnFsdjJHZG1BQ19XZXBRUFFrcHBNaEZaVzFlMTZ6UHhBczFKOVJSTUIxSzlVRE5iNlRHUHJMdHNqR0g3TW13cDg?oc=5",
-     "source": "ET Entrepreneur",
-     "published": "2026-12-28T15:08:54+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Malaysia's Maybank Singapore Cyberattack Hits 1,160 Customers, Triggers S$227K Losses",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNekI0MHFfbUVHalhZN3dlRG5xVnN5dk9IWEtMdm5zMVF0clBicklnaWkzcVZORVgtcFhqSW5HYkRLekkzQkR1bEE1M0F1M1dFM01EOVUwWTltVUQya1pKNmxieGNfNXd1RVl6R05rX2FlckZSQmlUdjBQdElGNklGWEpCTUtoQ005TF9ITTFVNlh6c0gxYmdFRGJ4TktuUG16aDlka3Q3eGx1WjFSYUE4NVEtUUhsTlkwWHc?oc=5",
-     "source": "CoinCodex",
-     "published": "2026-12-28T14:58:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": [
-      "The Next Web",
-      "KLSE Screener",
-      "Tempo.co English",
-      "Newswav",
-      "The Vibes",
-      "The Star",
-      "The Straits Times"
-     ]
-    },
-    {
-     "title": "Japan National ID Data May Have Leaked In Cyberattack",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNS1lFMndMUWJmYnBUQ1pYOXlGSWVJb1FFRjQtTkxMc1RRdGJpajBRVGp4Zzg2SjB1RHk1N3ZUQ0NMWl90RTA2WThFcEVqeG5lT3VaOC1hY2RPOFVkM0xlX1lCOEJwWENsSzEzT21ETm9UY055TS1mLXA3VFpUS2xkN3d4T19IbW5EWE84djcweWFFUQ?oc=5",
-     "source": "Dataconomy",
-     "published": "2026-12-28T14:38:02+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "What Did Hackers Access in Japan’s Travel Booking System?",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdlpTWmVocGQtbWIwb05MeUdCTlNVWVhsSFUycDZxOHdNa2NkSEdpZlRQeVdaVGx5Mzlyblk2cWV6Q1NjV2UxdXpoUEgwNzFxUUVxYzNUUjgtVmJsZ0pWRnV6RlI2UXJCOU1WWjAzelFiRGdfRTFNMXlNcnZDSXJuU2Z4U1BKNVY3bVg4d1JESS0ydjNEM2c?oc=5",
-     "source": "FTN news",
-     "published": "2026-12-28T14:17:21+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Cyberattack Disrupts Indonesia's Civil Registration System",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNU3lRNkh4RWJQWGVmUk10SFhuU0k4VHRkVlNaVXQ2VmF3Vnl0ZXFEaHVRa2NTZmIwWW5Lc0tlQzhQbTJJcmlMcGY0MG9CQW9zU2ktR0JOSjFRSXpZT1pUdnlTVzF3enZhVGRlZ1hiUzFOSHlQYnZuUG1jdk45NE5NTnFNV3BwbmljdlRjSXJibFRSTVhX?oc=5",
-     "source": "Tempo.co English",
-     "published": "2026-12-28T13:48:31+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
