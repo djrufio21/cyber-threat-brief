@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T21:21:12+00:00",
+ "generated": "2026-12-30T01:58:39+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -190,40 +190,6 @@
      "product": "Movable Type",
      "cve": "CVE-2026-144980",
      "also": []
-    },
-    {
-     "title": "CVE-2026-138442: ServiceNow ServiceNow AI Platform",
-     "subtitle": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
-     "source": "CISA KEV",
-     "published": "2026-12-22T00:00:00+00:00",
-     "date_only": true,
-     "summary": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary…",
-     "extra": "US federal patch deadline 25 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "ServiceNow",
-     "product": "ServiceNow AI Platform",
-     "cve": "CVE-2026-138442",
-     "also": []
-    },
-    {
-     "title": "CVE-2026-145459: Apple iOS and iPadOS",
-     "subtitle": "Apple iOS and iPadOS SQL Injection Vulnerability",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
-     "source": "CISA KEV",
-     "published": "2026-12-22T00:00:00+00:00",
-     "date_only": true,
-     "summary": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
-     "extra": "US federal patch deadline 25 Dec",
-     "tags": [
-      "Exploited"
-     ],
-     "vendor": "Apple",
-     "product": "iOS and iPadOS",
-     "cve": "CVE-2026-145459",
-     "also": []
     }
    ]
   },
@@ -238,6 +204,30 @@
      "published": "2027-02-09T16:00:00+00:00",
      "date_only": false,
      "summary": "",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+     "subtitle": "",
+     "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+     "source": "Krebs on Security",
+     "published": "2026-12-29T23:17:21+00:00",
+     "date_only": false,
+     "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+     "subtitle": "",
+     "link": "https://therecord.media/wyoming-state-government-cyberattacks",
+     "source": "The Record",
+     "published": "2026-12-29T21:19:00+00:00",
+     "date_only": false,
+     "summary": "The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”",
      "extra": "",
      "tags": [],
      "also": []
@@ -419,20 +409,6 @@
      ]
     },
     {
-     "title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
-     "subtitle": "",
-     "link": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
-     "source": "The Record",
-     "published": "2026-12-29T13:27:00+00:00",
-     "date_only": false,
-     "summary": "The attorneys general of New York, Connecticut and Massachusetts alleged that a hacker gained access to the academic health system — and data for about 5.83 million patients — after a firewall engineer temporarily turned off multifactor…",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": []
-    },
-    {
      "title": "CISO Conversations: James Blake, CISO of CISOs",
      "subtitle": "",
      "link": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
@@ -550,18 +526,6 @@
       "Zero-day"
      ],
      "also": []
-    },
-    {
-     "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-     "source": "BleepingComputer",
-     "published": "2026-12-29T09:16:32+00:00",
-     "date_only": false,
-     "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday…",
-     "extra": "",
-     "tags": [],
-     "also": []
     }
    ]
   },
@@ -569,11 +533,11 @@
    "name": "APAC Watch",
    "stories": [
     {
-     "title": "Singapore Pools Data Breach Hits 494,000 People",
+     "title": "South Korea's Personal Data Breach Reports Surge 3.4-Fold",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORy11TU0xSU5qdjA0SDByZXNtQjVEdzZ3azVnYThYNzhOVS1YbkFrbFhXTThjOTh1dHo1RHhnbVRVUU9zUHUzdDhmd3p1dUdYSG15WDd0blJ2aS1ZVEVJcHpLQXdNbnpyNVBicEFPQ3BwUkxiSDhLZ25KZjduN1lnT2lyVQ?oc=5",
-     "source": "remio",
-     "published": "2026-12-29T19:20:32+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52T1RjY2RiVm10WDJ3Q0ktRDMyNFI2OHhCQVE3UFpyMlB6WDJBYm5QUjZ0MUNyX2xwSkp3TUQtX2h1TUp4THl5NWJ0M2hMRnRkbVZEaDh6ZmpacmVlTVAxTk1GOFZ0VFU?oc=5",
+     "source": "THE ELEC, Korea Electronics Industry Media",
+     "published": "2026-12-29T23:20:49+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -582,10 +546,47 @@
       "APAC"
      ],
      "also": [
+      "The Times of India",
+      "www.nampa.org",
+      "Antigua News",
+      "BigGo Finance"
+     ]
+    },
+    {
+     "title": "Maybank Singapore Hit by Cyberattack, Affecting 1,160 Customers and S$227,000 in Unauthorized Transfers",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU3QyQWpPTnFoaUZ0QkZrOHJDUWppa1poWnVoU2M2Nmotanc0QUJWSHlfdWlWR2hSbXVSNEZ1cWJKQlMyUWtHSzRYY3JvLVhHTmUzdEw5dTQ5X2U2bDVhWWJ4Q1k3MW0wVUtUMFZBQWwzcHZ0UktSTE1UeWpES1hFYUFHQmNTQW4xd0JkRk1oUXB2SDgxTGVPV0ZCckppQ2Jna2EwMWFOYXJmbWpGeDJMVzJ6d0RibTl1RGZaQm44b3NYd2s?oc=5",
+     "source": "FinanceFeeds",
+     "published": "2026-12-29T21:07:30+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": [
+      "Tekedia",
+      "Plataforma Media"
+     ]
+    },
+    {
+     "title": "Singapore Pools Data Breach Affects About 494,000 Customers; Identification Numbers & Home Addresses Accessed",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYTdJQzNYMWlYaDlzamZYS1BpRy1pOHo0QjR3NmpPRG1xRW9MUzZ3TmFnZzE1MGoxb3EyQmJ3QWlHaElNeWt5djR4NDh4RGxvYS1VSFJ3YTF0amw3QUc0VHByUEFLUDNVN3VHYUJLRTZwa0c1UE9MVERHSEpzcXdCbXNFT3Fhb2JMa3FMb3dsdTFobGJMbTdRX3dPVXQzSG1lSUYtUHBreTk3cC1vZUhNejFZaUFRZTVjZ2JPbUY2VXJobEM1T2dR?oc=5",
+     "source": "Goody Feed",
+     "published": "2026-12-29T19:35:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": [
+      "remio",
       "Briefs Finance",
-      "AsiaOne.com",
-      "UA.NEWS",
-      "Traders Union",
+      "The Sun Malaysia",
+      "Anadolu Ajansı",
       "The Business Times",
       "The Straits Times"
      ]
@@ -604,9 +605,6 @@
       "APAC"
      ],
      "also": [
-      "The Times of India",
-      "www.nampa.org",
-      "Antigua News",
       "MLQ.ai",
       "Digital Watch Observatory"
      ]
@@ -675,22 +673,6 @@
      ]
     },
     {
-     "title": "Cyberattack compromises data of 494,000 customers at Singapore lottery operator",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVFFsSUIyX3pUSFEwUzRrcVM1REJOSjRkYTJTS3ZDa042N2s5UjVZaUJBY3BrYW02bVRLM3Yxd3hpa2tBSXJwMV9EbHBjdG5DVkwwZkFWMXUtYjZNLXBHNEpGcXl5Wk9rMEdOMVVRMGQ5Sk1TdDNCdXpwaTNsS1VaRWpmZWtOSDZFbXB6MWpnT1dhSDFoTGdiTHplYmpsd1lfeE1QX0IwZHIxaFhFeGRIM3JZbjVDXy16OUE?oc=5",
-     "source": "The Sun Malaysia",
-     "published": "2026-12-29T15:07:33+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": [
-      "Anadolu Ajansı"
-     ]
-    },
-    {
      "title": "Singapore Pools and Endowus Data Breaches: What We Know",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQV2V2ZVRSSWllMm0yVGJIa04xeFBxd3VIWnZaWTNRa1hwb19ZLXp2cDJfWHUxSnc2UHdRTnZYR0JKRWdTdW0ya0hzSUdyaURUWHB5YjN3VF92ODVzWXZaZzJxRzhOR3JKRnoyWFVFeldDNFVhNldVLVY3ckRRT2JzZGhtSndkVTFsWXBPWm82aXY?oc=5",
@@ -703,26 +685,41 @@
       "Breach",
       "APAC"
      ],
-     "also": []
+     "also": [
+      "The Business Times"
+     ]
     },
     {
-     "title": "Maybank restricts Singapore online banking after cyberattack triggers S$227,000 in unauthorised transfers",
+     "title": "Nearly 500,000 Singapore Pools customers affected by data breach; betting accounts not compromised",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPd3MtOVhDNnlqek8tWTNvWjJtRmJEa3hTMTM5Ykdpa0s3SUUxci1EN0dlZjBFSzg2V25MVW1RckhaVVU0TjNsVThnN2tzRlloalZKVmJyblBFaHZwazFJYW5CTllzTWFvMVRidlAtYU5EdW1XMjZLQ3NnUHhFcmp2TVJ3bG8wcFRXSUY2UEVId2Z5SXFJcGlUMjR6UU1MMVRoWmNfUXVJX2l2eUZobWVZNmVxQjBDQm55cERiVjRpdC0wekZPMmFz?oc=5",
-     "source": "Tekedia",
-     "published": "2026-12-29T13:24:14+00:00",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRQ2dTaGViTWVLX0JGRkRwS1RmM0s5M0kweVhKeEJLbDNzUkVLeVgydU9qMnJON3NLRTRHWkM3MldBNUg4b0N5RHBxUWROVjdJZGdiOUhUY05ud2FFQkNBUGJVa2xSd29xZ0Q1aENB?oc=5",
+     "source": "AsiaOne.com",
+     "published": "2026-12-29T14:15:10+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": [
+      "Traders Union",
+      "The Straits Times"
+     ]
+    },
+    {
+     "title": "Cyberattack compromises data of 494,000 customers of lottery operator Singapore Pools — Anadolu Agency",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZGdIUVdIclo0RGYtR2IxLVdqVmZ2SkVGMnBfQURJQjc5bWQ3azVoTkdNY0VyQUVmeWZwZG9rZFE3Z3hkcTJzbGFQTU5XdlhGbm14a2VvQjZUenJGbzZ5aHl3RUlaWTNESzVwaklNT2NIZ09ZaWR4cVFXN2VTcGZ5Ti1POVRncVZZUTVQWmo0ZDJmTGE3NlZfSllDQWVsbWNBal9qVmFGUUl1bUtoRVEwaDJYSDdNRy1HZk1YTnVVS1UyV01WNkU5SUpmdTlxcklWWG1IcGJn?oc=5",
+     "source": "UA.NEWS",
+     "published": "2026-12-29T13:23:31+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
      "tags": [
       "APAC"
      ],
-     "also": [
-      "Plataforma Media",
-      "Reuters",
-      "cwibc.co.id",
-      "https://megaproject.com/"
-     ]
+     "also": []
     },
     {
      "title": "South Korea says 398,000 foreigners' personal information leaked in website hacks",
@@ -781,40 +778,6 @@
       "APAC"
      ],
      "also": []
-    },
-    {
-     "title": "Singapore wealthtech Endowus reports data breach after vendor hack",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcC1YWnhCWXZCZEk5amlxM0x2QzQ2ZHhHb2k5WUJjQkU1MXNQVzQyLXdETHpfdVJHd3ZGbkZQcjZ6bTdENnhKSEp3bnBGS2h6bmNFUmgxa255MGhuMk1fMXk4MmxmU0JHQUJNa2NENE1BNjRMX2t2Sm4wNXdMMXhaVWhZbW11cXR1X2JNWk81Q2ZUdVl4UVNIUnhFMUZlSlhDNmVDdEhzNElRZ0N1dW13U2pjQU11UQ?oc=5",
-     "source": "Private Banker International",
-     "published": "2026-12-29T10:18:26+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": [
-      "CXO Digitalpulse",
-      "Traders Union"
-     ]
-    },
-    {
-     "title": "North Korean hackers stole record $6.95 billion in crypto, South Korea says",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObmZqdFBnMVA2eG1kUFZFTVlqc2JFN2ozZ3FkektsZzRoM21WQ09yd0M2R2IySy1nOHZNU3JLM0NKWEJoTkJCN1NRc1ZpRFVUbk43VXJHZmQyYjVPWTluSi1GOFNDZDl4UXdWU09GaVBzaFVsbDVXS0tiX1dCMEVqbUt2Szh4ZjY0?oc=5",
-     "source": "Cybernews",
-     "published": "2026-12-29T10:04:53+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": [
-      "The Times of India"
-     ]
     }
    ]
   },
@@ -907,18 +870,6 @@
      "published": "2026-12-23T02:43:08+00:00",
      "date_only": false,
      "summary": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps. The post Defending against a critical JSON.parse vulnerability in Node.js…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
-     "subtitle": "",
-     "link": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
-     "source": "Unit 42",
-     "published": "2026-12-22T23:00:48+00:00",
-     "date_only": false,
-     "summary": "Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers. The post A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47…",
      "extra": "",
      "tags": [],
      "also": []
