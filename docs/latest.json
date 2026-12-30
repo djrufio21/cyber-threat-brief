@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T01:58:39+00:00",
+ "generated": "2026-12-30T09:34:52+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -209,6 +209,147 @@
      "also": []
     },
     {
+     "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+     "source": "BleepingComputer",
+     "published": "2026-12-30T09:16:32+00:00",
+     "date_only": false,
+     "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+     "subtitle": "",
+     "link": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+     "source": "SecurityWeek",
+     "published": "2026-12-30T09:06:43+00:00",
+     "date_only": false,
+     "summary": "Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. The post Oscar Health Data Breaches Impact 8.1 Million People appeared first on SecurityWeek .",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
+     "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+     "subtitle": "",
+     "link": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+     "source": "SecurityWeek",
+     "published": "2026-12-30T09:03:21+00:00",
+     "date_only": false,
+     "summary": "Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information. The post Wyoming Becomes Fourth State to Declare Cyber Emergency in December appeared first on SecurityWeek .",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": [
+      "The Record"
+     ]
+    },
+    {
+     "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+     "subtitle": "",
+     "link": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+     "source": "SecurityWeek",
+     "published": "2026-12-30T08:22:42+00:00",
+     "date_only": false,
+     "summary": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. The post Critical ByteDance AI Agent Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+     "extra": "",
+     "tags": [
+      "Supply chain",
+      "AI"
+     ],
+     "also": []
+    },
+    {
+     "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+     "source": "BleepingComputer",
+     "published": "2026-12-30T08:14:11+00:00",
+     "date_only": false,
+     "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external…",
+     "extra": "",
+     "tags": [],
+     "also": [
+      "The Hacker News"
+     ]
+    },
+    {
+     "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+     "source": "The Hacker News",
+     "published": "2026-12-30T07:57:59+00:00",
+     "date_only": false,
+     "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+     "subtitle": "",
+     "link": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+     "source": "SecurityWeek",
+     "published": "2026-12-30T07:23:20+00:00",
+     "date_only": false,
+     "summary": "ezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek .",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
+     "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+     "source": "The Hacker News",
+     "published": "2026-12-30T05:18:45+00:00",
+     "date_only": false,
+     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog…",
+     "extra": "",
+     "tags": [
+      "Exploited",
+      "Breach"
+     ],
+     "also": []
+    },
+    {
+     "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+     "source": "The Hacker News",
+     "published": "2026-12-30T02:38:42+00:00",
+     "date_only": false,
+     "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope…",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
+     "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
+     "subtitle": "",
+     "link": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
+     "source": "Dark Reading",
+     "published": "2026-12-30T02:00:00+00:00",
+     "date_only": false,
+     "summary": "Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach.",
+     "extra": "",
+     "tags": [
+      "AI",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
      "subtitle": "",
      "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
@@ -216,18 +357,6 @@
      "published": "2026-12-29T23:17:21+00:00",
      "date_only": false,
      "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
-     "subtitle": "",
-     "link": "https://therecord.media/wyoming-state-government-cyberattacks",
-     "source": "The Record",
-     "published": "2026-12-29T21:19:00+00:00",
-     "date_only": false,
-     "summary": "The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”",
      "extra": "",
      "tags": [],
      "also": []
@@ -404,127 +533,6 @@
      "tags": [
       "Breach"
      ],
-     "also": [
-      "BleepingComputer"
-     ]
-    },
-    {
-     "title": "CISO Conversations: James Blake, CISO of CISOs",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
-     "source": "SecurityWeek",
-     "published": "2026-12-29T13:02:30+00:00",
-     "date_only": false,
-     "summary": "James Blake is a British – one could say ‘very British’ – cybersecurity expert. The post CISO Conversations: James Blake, CISO of CISOs appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Red Hat Investigating Ansible Galaxy Hack",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
-     "source": "SecurityWeek",
-     "published": "2026-12-29T13:00:19+00:00",
-     "date_only": false,
-     "summary": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [
-      "Zero-day",
-      "Breach"
-     ],
-     "also": [
-      "BleepingComputer"
-     ]
-    },
-    {
-     "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-     "source": "The Hacker News",
-     "published": "2026-12-29T12:46:39+00:00",
-     "date_only": false,
-     "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-     "source": "The Hacker News",
-     "published": "2026-12-29T12:31:15+00:00",
-     "date_only": false,
-     "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "A Defensive Framework to Mitigate Agentic Attacks",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
-     "source": "The Hacker News",
-     "published": "2026-12-29T12:15:11+00:00",
-     "date_only": false,
-     "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again…",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-     "source": "The Hacker News",
-     "published": "2026-12-29T12:03:05+00:00",
-     "date_only": false,
-     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal…",
-     "extra": "",
-     "tags": [
-      "Exploited"
-     ],
-     "also": []
-    },
-    {
-     "title": "Microsoft Defender fails to block malicious sites on iPhones",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-     "source": "BleepingComputer",
-     "published": "2026-12-29T10:56:50+00:00",
-     "date_only": false,
-     "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
-     "source": "SecurityWeek",
-     "published": "2026-12-29T10:50:00+00:00",
-     "date_only": false,
-     "summary": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
-     "source": "SecurityWeek",
-     "published": "2026-12-29T10:25:43+00:00",
-     "date_only": false,
-     "summary": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [
-      "Zero-day"
-     ],
      "also": []
     }
    ]
@@ -533,31 +541,43 @@
    "name": "APAC Watch",
    "stories": [
     {
-     "title": "South Korea's Personal Data Breach Reports Surge 3.4-Fold",
+     "title": "Reserve Bank of India reportedly orders banks to simulate more than 24 cyberattack scenarios",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52T1RjY2RiVm10WDJ3Q0ktRDMyNFI2OHhCQVE3UFpyMlB6WDJBYm5QUjZ0MUNyX2xwSkp3TUQtX2h1TUp4THl5NWJ0M2hMRnRkbVZEaDh6ZmpacmVlTVAxTk1GOFZ0VFU?oc=5",
-     "source": "THE ELEC, Korea Electronics Industry Media",
-     "published": "2026-12-29T23:20:49+00:00",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1nMEYtU3pJVlZ3SUlUR2pyOHd0X2dyTjJZd25RYjY5Um9ndWlMV2RvdGRhZkRINW5RVlYyaGNhWUNQQ2QtSnEyN2FNeWxoakxjZDc4SXJJbWwwNFdQVEFiUC1mYWhtNUVZX0FtRTQteTA1OWZPMjdv?oc=5",
+     "source": "Crypto Briefing",
+     "published": "2026-12-30T09:22:13+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
      "tags": [
-      "Breach",
       "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "South Korea says cyberattack exposed foreign travellers' data",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU2xMOGhpTWx6YlhMd3FSY0p2MlRkZ2tLa2NadVJyZ3VwaVlFVjM3MTFXTTZLd1ZUdldlWjVTVEZDYk12QjJpdkFwUDR4cVhweTZ1QjZnX1VUWmM3aFZTdkZ5ZFhfSGNlRjZBT3MwNWdmZzByWGd3Z25BMWpDT3VKaXExZC1RUWZPbjJNTENzb01wa204ZXVNc0lvWk1aMUxsRUZXVEZJU01QejlrTVJhUXVFaGhpSjRhT0tKQUdB?oc=5",
+     "source": "Euronews",
+     "published": "2026-12-30T09:11:48+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC",
+      "Breach"
      ],
      "also": [
       "The Times of India",
-      "www.nampa.org",
-      "Antigua News",
-      "BigGo Finance"
+      "www.nampa.org"
      ]
     },
     {
-     "title": "Maybank Singapore Hit by Cyberattack, Affecting 1,160 Customers and S$227,000 in Unauthorized Transfers",
+     "title": "Bank of India Flags Rs 5.2 Crore Fraud as Hackers Bypass MFA on 175 Transactions",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU3QyQWpPTnFoaUZ0QkZrOHJDUWppa1poWnVoU2M2Nmotanc0QUJWSHlfdWlWR2hSbXVSNEZ1cWJKQlMyUWtHSzRYY3JvLVhHTmUzdEw5dTQ5X2U2bDVhWWJ4Q1k3MW0wVUtUMFZBQWwzcHZ0UktSTE1UeWpES1hFYUFHQmNTQW4xd0JkRk1oUXB2SDgxTGVPV0ZCckppQ2Jna2EwMWFOYXJmbWpGeDJMVzJ6d0RibTl1RGZaQm44b3NYd2s?oc=5",
-     "source": "FinanceFeeds",
-     "published": "2026-12-29T21:07:30+00:00",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QN0R0cnpPZzR3Vy1qc2UxNTE4VUZzVjJ3X0NkSnZPN3loLWlHdUl6OTVZOFFIN2c3UHlOM2EzTFdNWDBTcXptX1hZdzBQZnc1WEF4eG5wSkVTd1hma1R6TVhBcUpLcklmNXVNaFB2dE9JTV9EZ0E?oc=5",
+     "source": "BigGo Finance",
+     "published": "2026-12-30T09:06:00+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -565,38 +585,15 @@
       "APAC"
      ],
      "also": [
-      "Tekedia",
-      "Plataforma Media"
+      "India Today"
      ]
     },
     {
-     "title": "Singapore Pools Data Breach Affects About 494,000 Customers; Identification Numbers & Home Addresses Accessed",
+     "title": "Up to 4,000 profiles may have been exposed after data breach at NTUC Health, Singapore News",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYTdJQzNYMWlYaDlzamZYS1BpRy1pOHo0QjR3NmpPRG1xRW9MUzZ3TmFnZzE1MGoxb3EyQmJ3QWlHaElNeWt5djR4NDh4RGxvYS1VSFJ3YTF0amw3QUc0VHByUEFLUDNVN3VHYUJLRTZwa0c1UE9MVERHSEpzcXdCbXNFT3Fhb2JMa3FMb3dsdTFobGJMbTdRX3dPVXQzSG1lSUYtUHBreTk3cC1vZUhNejFZaUFRZTVjZ2JPbUY2VXJobEM1T2dR?oc=5",
-     "source": "Goody Feed",
-     "published": "2026-12-29T19:35:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": [
-      "remio",
-      "Briefs Finance",
-      "The Sun Malaysia",
-      "Anadolu Ajansı",
-      "The Business Times",
-      "The Straits Times"
-     ]
-    },
-    {
-     "title": "South Korea Data Breach Exposes Immigration Records",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUlMtUmVqM1diWFhyUk13Ml9DTFVJR2pRdnY5a0NfRHQ1RG5QT1prVGRMR3NqZ0hSVDl5clJpSnpHbWJEX0ZkVHpyZFBnbzhic0tLOFlBUV9yMDhUYmYwRHh2QUNrNnFINFdKUmtSLU1QQmtpSnlKWGZVeXFIR0VISDlNWjRKaXBI?oc=5",
-     "source": "remio",
-     "published": "2026-12-29T19:20:32+00:00",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQXhIMmlFRTE2V2hKMnJpemg1Mk5NdjFRRjB0TGgxaVpVUlpINFJRSGliZEx4M3J1MHBUWDlwQTJ0YzJOSFdzS2x4Ykk2Q08tZmtEN01Na3pVRElkalFfTW9oNEF6ekxfUFBGRUlqNUlNekNDWWtjbXlUaWxVOFpkd0RYWjZIcFkyek9jLWNkRzhoR3ZK?oc=5",
+     "source": "AsiaOne.com",
+     "published": "2026-12-30T08:39:00+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -604,17 +601,88 @@
       "Breach",
       "APAC"
      ],
-     "also": [
-      "MLQ.ai",
-      "Digital Watch Observatory"
-     ]
+     "also": []
+    },
+    {
+     "title": "Bank of India Hit By Cyberattack, Hackers Drain 67 Accounts Of Rs 5.22 Crore",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObU53R2FEQ0FJXzZsSjBNaUhKSkpVZlp5dHlxVjl5cEdMOHdyZmE3WUtueGhyN2RTd1ZtY29MaTBTNmFlX0ZGdV9sa0hnS2sxVnlLeXpqVW9IUlhuSnJZNmlsUEJWcVBLYURuNnhHM2xQalRCNjctZmowTmZPMDE5THBjZWxqcGJMeE9MeWtyNVZMdGhYZHpuUlBQVC1xWENkQ0RiYWFjMS10TUFEZ01HR3dNdVlqTWpLN0ZR0gHDAUFVX3lxTE91WVNaRi11ejdBMW9QNmhkMFhhUEV0b3RSZFEtYTY0R011a1VRNktxSF80VUVPRk5VR1habk9YSE02dVhlX1lYUmFiVHQ2R3RwSDZFTXh2aHJHZmthYkxGZVVxNkdNeUI0NjVycGs0LVhIZE5LMVRmLXlDakY1MzVvZ3JvMmlPMWJ0WnVvaHhleVA5b1dzQ0lib3dOcmtHb0lCSk5Cb1VRaTVsTUZCTHNEa3FYcDRZLWFWZ3Z3U05HZlhvYw?oc=5",
+     "source": "NDTV",
+     "published": "2026-12-30T08:15:23+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Bloomberg: Singapore Cyberattack Wave Exposes Millions, Including 1.7M Changi Airport Passport Records, as CSA Pins Surge on AI",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUEFlYktubG5kdEZNVHBVUU1oTWwtUno5Qjg5UlZTVFdUMmFOWmhlTDRRM3BYckpvT081VGpvYUpsUVFVQ011WjVBdHJJUW1jX0l0LUJrWHBqUFl5Y29nRFdxN0hoZ0RKR2RDbUtUTzlHSTFtSWVrajI1QWtUWEVzbkg0U3NvcXcwVnp1U1cxSlNrRHNYY3ZwcjRxa1gzNE80VGdJ?oc=5",
+     "source": "AI Weekly",
+     "published": "2026-12-30T08:04:13+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "AI",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Singapore Reels From Cyberattacks as AI Raises the Threat Level",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNm9ROW1SaVJabmkwa1lrWVhWbWxDS1JzRUJzTEpBOVhKcmFtUDlRWnNXc2hYeGhPbFkyQ3lDSkw5Y2psamw4M0tfNVIxZlIyTGxJOW1JQVBLcWk0Z293LXQ3WFhGalFNdms1ZG9pZ1YzcGZTUEpPeUdTcjF6V042QlZiWGFJXzdqeEdMTlhtVWRnLXhMNHVHMUVCaHF3eFRxOWoxWWdjQWVFbWM1a3VScmU2MnlWN0dUdWNXakVzalltMjlXV0JN?oc=5",
+     "source": "Bloomberg.com",
+     "published": "2026-12-30T08:02:14+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "AI",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHJfTTlVbzFzRXJhN1dWVm1UVGd3enN4MVpFWlE0SUVjTmZCQTFfMDhfWlktUW9wT3R5MjNFTVRldVc5LXVfQnV5NVlZTjljRTE3b1Q1QXo3QkhBTXlNeWZCSkZGSEg4WTY2SWNrX3gwTFVkQ3I1aHBobWxsNmdpXzhFa2ZkcksydmkycHJ1RENWbkhkRldnS0JySHotT3JNcTFIbExPT09pVnktSktGZ0NSWG84Vmd3ZmJBa3FtNC0?oc=5",
+     "source": "Reuters",
+     "published": "2026-12-30T07:53:18+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "AI",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Shades of India, Episode-105: Pakistan's Nuclear Capability, Facebook Data Breach and More",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNdm9GRVZYamppQTlpWWQ0Vl9hNXpfOHg3ZWRKX3AxZGJ2cHJ0VXFGYTBlZ3M3NmZ6VUNJZTVoSVRwczVlU1QzR3BYQzZ1djdQcmpsOWgzNUdMVllYN1lDNVZJc01RbDR2cnBqbUtkRG1vanJXTFBtc2hkN3dTZnAzWW9JZ0xXbmxFN2tFd0o5Z3BoeUtEeDV0OGpnSGg1Z1NoVXZHVkFxN3pXOXRMeUcxZ2VaVzlZR0JIZkoyLXp6c1lYYkZBSUFtSHVsUmdaMmV2bHBOUng1dFEwSURSR3IxMnQ0RjBwOVg4QWR3eHdKMi1MSUhoRVFnQl8zbzZ2R0ds0gGAAkFVX3lxTE12b0ZFVlhqamlBOWlZZDRWX2E1el84eDdlZEpfcDFkYnZwcnRVcUZhMGVnczc2ZnpVQ0llNWhJVHBzNWVTVDNHcFhDNnV2N1Byamw5aDM1R0xWWVg3WUM1VklzTVFsNHZycGptS2REbW9qcldMUG1zaGQ3d1NmcDNZb0lnTFdubEU3a0V3SjlncGh5S0R4NXQ4amdIaDVnU2hVdkdWQXE3elc5dEx5RzFnZVpXOVlHQkhmSjItenpzWVhiRkFJQW1IdWxSZ1oyZXZscE5SeDV0UTBJRFJHcjEydDRGMHA5WDhBZHd4d0oyLUxJSGhFUWdCXzNvNnZHR2w?oc=5",
+     "source": "News18",
+     "published": "2026-12-30T07:29:37+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": []
     },
     {
      "title": "Hackers Hit Jeevansathi And Zwayam As Cyber Wave Rocks India",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSXFzWmdTVWtYM0ppdFphQkpTVDl6bmtWaWlxUE5aRGM2eUdlYlUwWkJ4TEd5UmtJdmp6dE92aU5QNWJOdWFIZlB3OEFYdGNpamZlLUc5NkJLX3ZOSVV0SzQ3ck1aRm9DUHZHSkhCWFVFcG1oMm5Ga3FVSlo1R1JhYk1WZDVDeE0tWnRzQ0FNSG1rMnlvVlJtV2F6cWhUUQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORmpGREhkMzEyMF9fbWJoaXp3MXhMT0tqUWJja29tU0JRUmNRY25PYk9INHFEbkVvRVBvWXlnS1RKcFQzS0k2VEJmc194NG90aWQtUUptNWV5ZGJZOERsUklMZDgtU1ctV2h6TTU4Y1BBUmhUTlE3SWczZURlQTJOTFhNdVhOcWlsYWt0WVFZbm5jaUdkdDRUcUZidWdLWkZ5aDNuSUhFLU1jLWVpX3piUzFLVDBIdTN5M2c?oc=5",
      "source": "APAC Media",
-     "published": "2026-12-29T17:54:44+00:00",
+     "published": "2026-12-30T07:23:56+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -624,65 +692,15 @@
      "also": []
     },
     {
-     "title": "Action for AIDS Singapore investigates alleged data breach involving HIV test results and sexual history",
+     "title": "Singapore banks to compensate customers for losses from cyberattacks: ABS",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQaHJtQ0F5dU1QOHY2VnNTd1l1UEE1d1R0SW9jMDdhMjJCNWtxQ2hJQzVJc0twSDBsZFk3cGtIaUs4QjNWS2VHYWdHVUNzdGFhRW5ZM2puV1FvUGVKYmtiNHMtZ2dvby1BOVU3SEl0ajN4ZkJXUFV4ZXlUMmEwcUZUN1VkdGhydkM5ZnpxbHZoWmhTeVl1SGxCSmYxOWJyNUM1RjBXVUlVd0RybkpobF95TVAyR2hHZ0JiZm9CYURwZGRrLXJHZjU3UzZrMDZDZm1WR0d5bUNVNFlUUmhOeFRYTEVDZUJZUQ?oc=5",
-     "source": "Plataforma Media",
-     "published": "2026-12-29T16:12:33+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ0hIRVRHM011clo2TjhyUmd0N0JQRTFmTjNuVFc2bTJCYUlkZ1BZeUplTm1zTmdrM3Z5U0ppVzJpOURqTEFlS3ZQeWlnVXBLMm95N2dBVHZMc2hqU1Fwb0hibHZJSHpHOHYyU2duS0ZGbkg4WWFSNE4tMkVOWkRTYVRzTU5hTlFzb3RxTllOZTlta0trRjZ5UlRmWVd0ZURkTmZDM1BKWU1mZWFBSTB3enAwYkxSTzhtNTdXdTdXRkJZenhmalQxZg?oc=5",
+     "source": "The Straits Times",
+     "published": "2026-12-30T07:17:00+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
      "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": [
-      "The Online Citizen",
-      "CNA",
-      "The Straits Times"
-     ]
-    },
-    {
-     "title": "Maybank Singapore Cuts Transfer Limits After S$227,000 in Fraud",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSGdGUjZGbXVHWE5yNzFvMDhxYjRValN6NmVDSlo5blJvQjIzelU0cGFaLWx0U2dtb2R3M3VBSjQxSjhyOXJiVUxCck5FQ3NucERNS1NoVXdIRERheERja3NOaTctbmd4UWR6R2xCa05CWENrNXpLT0cySWlqV2x0UkVnNTRGSC1XWXZoMW5zUHZNSWJTX1JpenJsOHI?oc=5",
-     "source": "eSecurity Planet",
-     "published": "2026-12-29T16:07:32+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Singapore Pools, Advancer Global join growing list of cyberattack targets in city-state",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQ0tQa0hzSmNPTkthNl9iVjhVM1NTUXI2S2ZVbmRVWU4xdW1mUk9XMlo4T1RPSWxad3lONVBpb2JWNFRvMHFOendUYlZiZzVaSmg0NUdWWGdqamdiMHlKTG40WFBWd1hEb1c2akgwaHBQbl9kTy1vRkx4alFDbkUwSlN5VnFUQWxZdkRXTXl0UEVwLTNNWk9uVmloR2VweFFZTEtRaXhHRG9UdVVYMDVFLURaaVN2UWxXZHhyaQ?oc=5",
-     "source": "740 The FAN",
-     "published": "2026-12-29T15:41:03+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": [
-      "Reuters"
-     ]
-    },
-    {
-     "title": "Singapore Pools and Endowus Data Breaches: What We Know",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQV2V2ZVRSSWllMm0yVGJIa04xeFBxd3VIWnZaWTNRa1hwb19ZLXp2cDJfWHUxSnc2UHdRTnZYR0JKRWdTdW0ya0hzSUdyaURUWHB5YjN3VF92ODVzWXZaZzJxRzhOR3JKRnoyWFVFeldDNFVhNldVLVY3ckRRT2JzZGhtSndkVTFsWXBPWm82aXY?oc=5",
-     "source": "Tempo.co English",
-     "published": "2026-12-29T15:01:21+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
       "APAC"
      ],
      "also": [
@@ -690,11 +708,27 @@
      ]
     },
     {
-     "title": "Nearly 500,000 Singapore Pools customers affected by data breach; betting accounts not compromised",
+     "title": "Maybank cyberattack drains S$227,000 from 138 accounts in Singapore; 1,160 customers affected",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRQ2dTaGViTWVLX0JGRkRwS1RmM0s5M0kweVhKeEJLbDNzUkVLeVgydU9qMnJON3NLRTRHWkM3MldBNUg4b0N5RHBxUWROVjdJZGdiOUhUY05ud2FFQkNBUGJVa2xSd29xZ0Q1aENB?oc=5",
-     "source": "AsiaOne.com",
-     "published": "2026-12-29T14:15:10+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVjVBS3Vqc3ZVQVBrRTQ3R1pCbS1OSmtBYllHSTFwOV95Q09GTURIelctcTZ6SGRTSjBlbk5MV1ZYTDNsU1BSMHZaUFlsWjM2eVVVUFczVV9LYWZ1b3dvV3NKbHF4VUptM0EyeWdoVWQycWl2ZVVGZDhUQTU2cGp1X2NucHo2TE44VHZaVXg3OXMtYVQzT08tOEo2OFdBbTlXT0ZBTFZnWElMVDREajdmd1lsaE1Zem1lU085NHZwWVFoT2_SAdABQVVfeXFMUGhvSXdKNHhSbU5GbnN6ZmViWGtoeTBSX0V4ZVNxNUhpWElCaWVpMl9VS0hyU291UHhfM0x3YUJ0V1phdUp0QW5feXF4ZW1uY3N4VXQyem1GNzNKTEttUDNXbFJaVVJVQU1VZzRRQlJiMGF4Um1nVEJrazJINFNOTm5wd1YyaHNmemxuNmxNT2daTGpDaXVlbXdzNXJMUFk1RXdsenpMMTJkZWgtWlpDRXE3TEdROXM0UDl0YndvWVliUnZSMlJXUHRMSE9GcUwyUA?oc=5",
+     "source": "The Pioneer",
+     "published": "2026-12-30T07:10:40+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": [
+      "FinanceFeeds"
+     ]
+    },
+    {
+     "title": "South Korea's Neowiz Pimang Reports Data Breach Affecting 56,926 Users, Notified 18 Days After Reporting",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Ydm45SWZkX3hHWlFqbHc3OVNYYnNzNU5NRnJsb1AtcVN2RnEzZWg0aE9FRGlGbXNfT2lWelVjal84Q3VYMUFFajZSV2pMS1Q1ZmRlT2ZZSWlXREZ5UVFEN0cxTGVFWFpyVXVPdlYtU2RyV0ZOOHc?oc=5",
+     "source": "BigGo Finance",
+     "published": "2026-12-30T07:05:00+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -703,30 +737,16 @@
       "APAC"
      ],
      "also": [
-      "Traders Union",
-      "The Straits Times"
+      "THE ELEC, Korea Electronics Industry Media",
+      "Antigua News"
      ]
     },
     {
-     "title": "Cyberattack compromises data of 494,000 customers of lottery operator Singapore Pools — Anadolu Agency",
+     "title": "Hong Kong Health Department Investigates Matilda Hospital Data Breach: 5 outlets compared",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZGdIUVdIclo0RGYtR2IxLVdqVmZ2SkVGMnBfQURJQjc5bWQ3azVoTkdNY0VyQUVmeWZwZG9rZFE3Z3hkcTJzbGFQTU5XdlhGbm14a2VvQjZUenJGbzZ5aHl3RUlaWTNESzVwaklNT2NIZ09ZaWR4cVFXN2VTcGZ5Ti1POVRncVZZUTVQWmo0ZDJmTGE3NlZfSllDQWVsbWNBal9qVmFGUUl1bUtoRVEwaDJYSDdNRy1HZk1YTnVVS1UyV01WNkU5SUpmdTlxcklWWG1IcGJn?oc=5",
-     "source": "UA.NEWS",
-     "published": "2026-12-29T13:23:31+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "South Korea says 398,000 foreigners' personal information leaked in website hacks",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQam4zZW1ZTktaNnNJSUVXQzM3YWNJM1FYYnB3SDVqSUlObXB5b2FYdFpqdU9qcndHMDV2SXY5dkI4TnVZX2l0aVhsQkgxTG4yWjNOWUJkUV9LWVNJdGRtb2RBZFlDRThZTnRfREtRLTAxZFdNZDJvbHkwZks5eHVTbmlfMVgyTG5BWG85aEtzWnQ2SzQ3NHdlNzBWOXZRcDNTUFZjU3BfUjNoZ3MzTGxQSDdXN2lPQ3Zqc2pkUkZJTWc1U0FvMDNUMjNZd29YbEZlMWNFZVdaZl9sNXNF0gHiAUFVX3lxTFBjRWdtTjJZdlhFVkNmOGRoRTVrSlZuWmI1MHRUWnVhMHFpNTNFQXQyQTlkUTNQaDNjUkMwZGUwaE5PemNtR0luV2N3SDZIR3ZKUkFWSENTaWFHdjB3SHQ1YlowNnJLaFFaR3lyVVBGaXNIMmdLUGtub0NWOFBhRmpralgzekg2VVVSeE1ySFRweng4a0M2SW9waGY3NUJzS3A0M2lCMkdEZzIxeTNDQVBZTlBra1FFYWtLN0lwVkxobHhiSjJqWmdLbno3dWRJNDhycENnMC1PbzZaa0dkUmxpLVE?oc=5",
-     "source": "GMA Network",
-     "published": "2026-12-29T13:01:40+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdmtWSS1pME5LQVVrWmRTRklrTlQwZ3pNZmZvLTdMWkZ0UGRqdTZ6S3ZIMkNTV1BROUQ5NElGbG1GWGttOXdDLTFiVFNNRDZRZi0zaW94U0J3b3R6dXFsaXgxNjNGYUlldy1BUV82TWNIYXZKX3F6TUNDOS1zcjN2cmhqSDlUTUY2SkkyVk5ZaFRJVTdmV3JDaF90VVdiTEV5WFUwMjJobHFYMno1TlcydjBpLTBjSGF4d0dCcE9pc2NqUFRYdzEtVjdPQ1FaUjlTeXNrdVVyeDdqaFU?oc=5",
+     "source": "NewsCord",
+     "published": "2026-12-30T06:21:13+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -737,47 +757,21 @@
      "also": []
     },
     {
-     "title": "KFC Japan Data Breach May Affect Up to 17 Million",
+     "title": "Singapore wealth manager Endowus reports hack of client data",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRnp1bTRsb0VCWVcwMnV4S0RSdEp5M1c5ZlExOUJFelhMWXNOZmJCNzhCV21zNkpoenB1R0pGbFQ5djFadzhBS2xvVUdMRXBVcWhqNVVrVHNCbWRuaXY5MEp1OEwzNEE0bGNPYXRLZXI0V2ctV21sQk1zUWZFaTN2ZDFyYUwwWFdiaFFQdEIyUV9IWXltdlhzNl84OFFDWXlYY1NlYUtR?oc=5",
-     "source": "Bitdefender",
-     "published": "2026-12-29T11:06:31+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPY0VEYXgydnFvQ3J5SU1GV3VVeUl0c09rUDZUcHpKYnZOZzV5QkREdUJBVW1ZTzVFX2pmTm96clFNSnFVVDBpWnlSQXV5VWhVSUpoVlNvWkpDU2dMNW1ZZkJhVFpwWE13T3c3Q25qWnhNTXJBclYtV3VSczkzOUw3aXJIekd6Rk43WnVEUkFWTFdsUzJlSjBkeGZvcWxPNTdrMUtYUUJmdTB5U3V3WFNDWGxzZw?oc=5",
+     "source": "The Star",
+     "published": "2026-12-30T05:30:00+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
      "tags": [
-      "Breach",
-      "APAC"
+      "APAC",
+      "Breach"
      ],
-     "also": []
-    },
-    {
-     "title": "Singapore Pools, Endowus among latest to be hit by cyberattacks",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYnBHaDZtdnFjRFZwaTV3cVBsdlpPRXpxZzhrdms0Vjg4cTY5RjNTQjZiSmZPR3ptR04zQXRwdnozd2hJQTZHRTFuSjhNRFB2dVBEeVNIUXhXMElhb0VWX1VVeFh3b0FEb0tHOHRXdHlOMGp0UFhoR2YyY2QwMlhDY0tKbkZMMHgxNzhReDJqNVQzZU5NNTFkb0xDeW9TMTRq?oc=5",
-     "source": "The Business Times",
-     "published": "2026-12-29T10:47:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "12,300 patient records possibly accessed in cyberattack on Singapore’s Catholic hospital",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZUZLX0FkSFdHVzNiVE03QjVnRURfaTlVcExDRXdLaG1GdEdJUGJ2cWxzLWxYeVBzejJMWTUzZzVYQmdRTzRFXy1Sc3VfNU5POGtVMmxyNFNyOUtVT0lmTHptRjlmc0NlVEpxOWNuWENuaERYTjJDaDYwT3FXSDFWbXRkXzNtODJSNXNNWVg1Vmc1MGdoeW5GMnktV2lpWHRfV3FMNWFNdXpTWmRfc3FIVDVNX2h5ZkhhbTRscWVTc0RWemwwUUUxc1h3?oc=5",
-     "source": "Herald Malaysia Online",
-     "published": "2026-12-29T10:20:58+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
+     "also": [
+      "Private Banker International"
+     ]
     }
    ]
   },
@@ -848,30 +842,6 @@
      "tags": [
       "AI"
      ],
-     "also": []
-    },
-    {
-     "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-     "subtitle": "",
-     "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
-     "source": "Microsoft Threat Intelligence",
-     "published": "2026-12-23T03:35:12+00:00",
-     "date_only": false,
-     "summary": "Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover. The post Storm-3429 uses AOFs and targets Ivanti integration credentials for…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Defending against a critical JSON.parse vulnerability in Node.js",
-     "subtitle": "",
-     "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
-     "source": "Microsoft Threat Intelligence",
-     "published": "2026-12-23T02:43:08+00:00",
-     "date_only": false,
-     "summary": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps. The post Defending against a critical JSON.parse vulnerability in Node.js…",
-     "extra": "",
-     "tags": [],
      "also": []
     }
    ]
