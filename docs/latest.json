@@ -1,9 +1,145 @@
 {
- "generated": "2026-12-30T17:47:44+00:00",
+ "generated": "2026-12-30T23:47:32+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
    "stories": [
+    {
+     "title": "CVE-2026-107105: Trellix Trellix HX Console",
+     "subtitle": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+     "source": "CISA KEV",
+     "published": "2026-12-30T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application…",
+     "extra": "US federal patch deadline 2 Jan",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Trellix",
+     "product": "Trellix HX Console",
+     "cve": "CVE-2026-107105",
+     "also": []
+    },
+    {
+     "title": "CVE-2026-149566: Broadcom VMware vCenter",
+     "subtitle": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+     "source": "CISA KEV",
+     "published": "2026-12-30T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
+     "extra": "US federal patch deadline 2 Jan",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Broadcom",
+     "product": "VMware vCenter",
+     "cve": "CVE-2026-149566",
+     "also": []
+    },
+    {
+     "title": "CVE-2026-13403: Trellix Trellix HX Console",
+     "subtitle": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+     "source": "CISA KEV",
+     "published": "2026-12-30T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and…",
+     "extra": "US federal patch deadline 2 Jan",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Trellix",
+     "product": "Trellix HX Console",
+     "cve": "CVE-2026-13403",
+     "also": []
+    },
+    {
+     "title": "CVE-2026-107101: Trellix Trellix HX Console",
+     "subtitle": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
+     "source": "CISA KEV",
+     "published": "2026-12-30T00:00:00+00:00",
+     "date_only": true,
+     "summary": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to…",
+     "extra": "US federal patch deadline 2 Jan",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "Trellix",
+     "product": "Trellix HX Console",
+     "cve": "CVE-2026-107101",
+     "also": []
+    },
+    {
+     "title": "CVE-2026-94182: PaperCut PaperCut NG/MF",
+     "subtitle": "PaperCut NG/MF Weak Authentication Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+     "source": "CISA KEV",
+     "published": "2026-12-30T00:00:00+00:00",
+     "date_only": true,
+     "summary": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application…",
+     "extra": "US federal patch deadline 2 Jan",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "PaperCut",
+     "product": "PaperCut NG/MF",
+     "cve": "CVE-2026-94182",
+     "also": []
+    },
+    {
+     "title": "CVE-2026-160616: PaperCut PaperCut NG/MF",
+     "subtitle": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
+     "source": "CISA KEV",
+     "published": "2026-12-30T00:00:00+00:00",
+     "date_only": true,
+     "summary": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.",
+     "extra": "US federal patch deadline 13 Jan",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "PaperCut",
+     "product": "PaperCut NG/MF",
+     "cve": "CVE-2026-160616",
+     "also": []
+    },
+    {
+     "title": "CVE-2026-160618: PaperCut NG/MF",
+     "subtitle": "PaperCut MF External Control of File Name or Path Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
+     "source": "CISA KEV",
+     "published": "2026-12-30T00:00:00+00:00",
+     "date_only": true,
+     "summary": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.",
+     "extra": "US federal patch deadline 13 Jan",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "PaperCut",
+     "product": "NG/MF",
+     "cve": "CVE-2026-160618",
+     "also": []
+    },
+    {
+     "title": "CVE-2026-160619: PaperCut MF",
+     "subtitle": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
+     "source": "CISA KEV",
+     "published": "2026-12-30T00:00:00+00:00",
+     "date_only": true,
+     "summary": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.",
+     "extra": "US federal patch deadline 2 Jan",
+     "tags": [
+      "Exploited"
+     ],
+     "vendor": "PaperCut",
+     "product": "MF",
+     "cve": "CVE-2026-160619",
+     "also": []
+    },
     {
      "title": "CVE-2026-161211: Validator Nu.Validator",
      "subtitle": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
@@ -209,6 +345,71 @@
      "also": []
     },
     {
+     "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+     "source": "BleepingComputer",
+     "published": "2026-12-30T22:47:28+00:00",
+     "date_only": false,
+     "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": []
+    },
+    {
+     "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+     "subtitle": "",
+     "link": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+     "source": "The Record",
+     "published": "2026-12-30T22:00:00+00:00",
+     "date_only": false,
+     "summary": "The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should replace four for higher-security, post-quantum encryption.",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Snap to pay $350 million and make sweeping changes in deal over child safety harms",
+     "subtitle": "",
+     "link": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
+     "source": "The Record",
+     "published": "2026-12-30T20:52:00+00:00",
+     "date_only": false,
+     "summary": "A proposed settlement with dozens of state attorneys general includes significant changes to how Snapchat will treat minors.",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Rhode Island cancels New Year court dates after cyberattack",
+     "subtitle": "",
+     "link": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+     "source": "The Record",
+     "published": "2026-12-30T19:55:00+00:00",
+     "date_only": false,
+     "summary": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6.",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+     "subtitle": "",
+     "link": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+     "source": "The Record",
+     "published": "2026-12-30T18:30:00+00:00",
+     "date_only": false,
+     "summary": "A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting the country.",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
      "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
      "subtitle": "",
      "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
@@ -325,21 +526,6 @@
      "also": []
     },
     {
-     "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
-     "subtitle": "",
-     "link": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
-     "source": "The Record",
-     "published": "2026-12-30T13:00:00+00:00",
-     "date_only": false,
-     "summary": "A hacker used autonomous artificial intelligence to scan Uzbekistan’s internet infrastructure and reportedly gained access to dozens of systems in approximately 16 hours, according to new research.",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "AI"
-     ],
-     "also": []
-    },
-    {
      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
      "subtitle": "",
      "link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
@@ -401,9 +587,7 @@
      "tags": [
       "AI"
      ],
-     "also": [
-      "The Record"
-     ]
+     "also": []
     },
     {
      "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
@@ -472,67 +656,105 @@
       "Breach"
      ],
      "also": []
-    },
-    {
-     "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
-     "subtitle": "",
-     "link": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
-     "source": "Dark Reading",
-     "published": "2026-12-30T02:00:00+00:00",
-     "date_only": false,
-     "summary": "Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach.",
-     "extra": "",
-     "tags": [
-      "AI",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Happy 17th Birthday to KrebsOnSecurity.com",
-     "subtitle": "",
-     "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-     "source": "Krebs on Security",
-     "published": "2026-12-29T23:17:21+00:00",
-     "date_only": false,
-     "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-     "source": "BleepingComputer",
-     "published": "2026-12-29T20:36:45+00:00",
-     "date_only": false,
-     "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
-     "extra": "",
-     "tags": [
-      "Zero-day"
-     ],
-     "also": []
-    },
-    {
-     "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
-     "subtitle": "",
-     "link": "https://therecord.media/playstation-privacy-policy-ai",
-     "source": "The Record",
-     "published": "2026-12-29T19:45:00+00:00",
-     "date_only": false,
-     "summary": "Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence.",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
     }
    ]
   },
   {
    "name": "APAC Watch",
    "stories": [
+    {
+     "title": "Australia's Woolworths says recent cyberattacks hit sales by $647 million",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRmh0RTVPN2N6VF95Rm55SlJkX09fd2dDZllrV3RUZlVheDJQSVB5QlZHMzkteFBrNkxBd21jX0M3RXZzNlBJT0tNV2lwTEFJQ0pNRGtqZWZHMEtHSUlTdVl1UXFkVDRrUGFSUjB2a0YwVGhJcHFxT0F6WDNYRzBibndkRWlLa0tJRWJGZmMwRlIxOXRmUmhKaHpGZmJZM2MxRVlTRFV6VWVsd25IYzI4NmRVbi0wM3FMb3FDMnU4NzBjeG5u?oc=5",
+     "source": "Reuters",
+     "published": "2026-12-30T23:20:13+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Weaknesses in Maybank Singapore's authentication process allowed cyberattacker to make unauthorised transactions: Authorities",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQajlkM1laSzVNRXE3a0lpOEpvSFVNN2RnYmZqNVhWZm9RRnJNZ0t5MnNiZkhHNE9XWEI0NHVDenZVZG1OaTFoWlpJUXVvMnpLcUxhdEVRSG02Yno0UHV6cWFIU3V6TldhcFhVcFpkTDFGcmVXYlFsVnlhZkZzcFNXeFNKRnUxT1V5MlJnd0Y5NnFXcERITFVDc3VKQmVJcm9VWnhtZkZpTWdqeVNWOG9MNg?oc=5",
+     "source": "CNA",
+     "published": "2026-12-30T22:33:11+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "South Korea: 398,000 records of foreigners’ personal info leaked in cyberattack",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSHY2MHpyLVdLZ2FVd2lYdFI4VUt5Y2ZrSmFyT08tSmk4ZEdBOHhGMXJOMXBxNHdiX3hxZ1V1eGpoR1VCOFJTd0swTHBXLTRsdU1vVU9yU1Z2UVExdmNKeXNrMWRqSlpoMnhXRndrTExLemRpWm4yYm1Fb1VqUklYRW5wSkJZYllKaUxaN1pTSlNtQk9LQk5PelRwdzVkeGxRSHF6TTlRRG00WWM?oc=5",
+     "source": "Borneo Bulletin",
+     "published": "2026-12-30T22:13:23+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Bank of India Cyberattack Hits 67 Accounts, Steals ₹52.2 Million",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkMTdOX3JRUEQwRUE2dm5UWVc2RnZPVzJIeDE3VWZDWHN1bFBsRUFiYkxSa2ZTZDVjaDltSUw2U0ZsUXV2ZEdVd2FhYzRjelJBLWtSSUtYb29iYmc?oc=5",
+     "source": "www.tokenpost.com",
+     "published": "2026-12-30T19:30:53+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": [
+      "NDTV Profit",
+      "KarloBag.eu",
+      "Free Press Kashmir",
+      "NDTV"
+     ]
+    },
+    {
+     "title": "Deloitte Japan confirms data breach affecting 1,604 recruitment records",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSMmZJTTFEVkFaNnl4bVhmTGllQnZ4dUQ1SEUxbUpHbWs4c3RNalM4elNRNkQzRlRXRTI4VENKODF4cHZ0YnRBVXM4b1lYYzlHN3BrMUs1ZjNqcVFiQWZRNTBZbldUM3J3cUV0UTJCdWFEM28?oc=5",
+     "source": "https://www.big4news.com/",
+     "published": "2026-12-30T18:44:27+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "India’s central bank orders banks to conduct AI-era cyberattack stress tests after surge in financial breaches",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVWhRNXV2Wk5mbXpNd0VJQ2hVamYxUDhtS25wOGcwRUk1Z1lKeW5vMjBaY3gxU05ubFVkNmh5ajZHRHc3TGlCQjV2OG5VSG9EN0VuVkROMUtpeGZ2TlFzZmdJaVRFTGJVaW5oQXVTR29XWGJLa1ZYQ21iZ0VqT1VTQnVQWVVRNkIwYjdoVkU5dnJ3NlBTZVU0dDR0UHduVk5oTkJFd2VaNHVKejlzQlRXdTgyZ0ZVZGs1Vk92N0RhUVpsR1d3LXNWNVJuZUdQM0k?oc=5",
+     "source": "Tekedia",
+     "published": "2026-12-30T18:18:39+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "AI",
+      "APAC"
+     ],
+     "also": []
+    },
     {
      "title": "Maybank Singapore’s cyberattack exploited two flaws in web banking security",
      "subtitle": "",
@@ -550,9 +772,9 @@
     {
      "title": "Maybank Singapore cyberattack caused by authentication flaws, central bank says",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9GbUJpaURNMjk1TS1yOXdOcXNmLU94Z3BwZ3g2dVBoN21zaXFaMzRNcTc2RXotQ0xjWEFfMTY3TTZrQU4xUmlTMVNucUhQNFdO?oc=5",
-     "source": "The Edge Malaysia",
-     "published": "2026-12-30T16:40:10+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPc0VYZENWNjNZRWUtalZIQXFyRHh1VGItZ0lhaDUyY2gxenE2QTJtOEV0UTYzOWVFc0swUGJOZmV2MEVSSDhlQldyVzdEdDRPWVlDRG9iY2dHaEp0OW54bWhmcVhaQm5WYS1SS21xWTlYQXczSTg3Y3BwSlpDZXBMay14dW1JRS1DdzN1S3RvVXo0UldmanE5TWgtZ1EydnZhc29RVVFFb21CSV9NSWdjLTNETkh4U0lIMVBWZ2c4SUl2T2Z2NWhfbmNtTQ?oc=5",
+     "source": "Reuters",
+     "published": "2026-12-30T17:13:28+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -561,6 +783,34 @@
      ],
      "also": [
       "marketscreener.com"
+     ]
+    },
+    {
+     "title": "Asia, Europe banks tighten cyber defences following wave of attacks",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOb3ZkOUE5STlraEFGWU1sc3J2MWVkZlNFaUUyWDgyN29lQjVXT252NmQ2TG82N1dLNHBMTnpmMS1EYTc1RWsxRlgzUWQ2ZjdpeGF6d0VPaC00Nk5lemRPREJWb3cxcDFabzR3X1drM0RhNURrUHlEaG1TWXJEMEx5ek5SNFd4YnBaSFYzdGtFS3oyYjlhTklENHJINWEtTmp0bzlGOUQwZl8zR0gyaU5OcVFYZGhQSjYxdXBYUU9KTTB6UnhveDZDTw?oc=5",
+     "source": "BNN Bloomberg",
+     "published": "2026-12-30T16:47:41+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Bank of India hit by Rs 5.22-crore cyber fraud, hackers bypass security system",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMExpa0JsNVFOaVdLdnI2UDRPZjJWeVJpWDBOQVE0UktiRUphYktEODR6dkJ1bEdtc1JBNzZXUDMxRE5VRWluaXZYXy1oYnM5V0pBZ2FkUW81Z0lFWjJYQkQyVVhSRFVpSFFlbDgwaDlPc1ZqY2o4dzFkMENEVUlROGNsVldCekU4N3VjYzFqMWNSMzR2LWRpOC1IeXE5UW9Ca25HLUNkMzFQSHNDRnVFcWNXWkJZMlFyZWpfaA?oc=5",
+     "source": "Indiablooms",
+     "published": "2026-12-30T16:04:58+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": [
+      "BigGo Finance"
      ]
     },
     {
@@ -575,11 +825,7 @@
      "tags": [
       "APAC"
      ],
-     "also": [
-      "NDTV Profit",
-      "BigGo Finance",
-      "NDTV"
-     ]
+     "also": []
     },
     {
      "title": "Personal data of over 200 people compromised in cyberattack on 2 police e-services, Singapore News",
@@ -623,10 +869,8 @@
       "APAC"
      ],
      "also": [
-      "PRESS Insider",
-      "Goody Feed",
-      "remio",
-      "Briefs Finance"
+      "CEO Economy",
+      "PRESS Insider"
      ]
     },
     {
@@ -639,135 +883,33 @@
      "summary": "",
      "extra": "",
      "tags": [
-      "APAC"
-     ],
-     "also": [
-      "The Jakarta Post",
-      "The Straits Times",
-      "The Business Times"
-     ]
-    },
-    {
-     "title": "Hackers reportedly drain nearly $600,000 from 67 Bank of India accounts",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kUll2aDdIamxuNnJZM1Ixako3ZU1qYzNvU1AzSW9HUW9JVjQyYkN1RDdGa1lOdHVmdUlyeDMzd2RmUmpJelVyS2pseVpVQ253YXdxazk0dDFUR0FsYU5kazgwTkdRbG5qS2ZRZTZ5Zw?oc=5",
-     "source": "Crypto Briefing",
-     "published": "2026-12-30T11:07:10+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHJfTTlVbzFzRXJhN1dWVm1UVGd3enN4MVpFWlE0SUVjTmZCQTFfMDhfWlktUW9wT3R5MjNFTVRldVc5LXVfQnV5NVlZTjljRTE3b1Q1QXo3QkhBTXlNeWZCSkZGSEg4WTY2SWNrX3gwTFVkQ3I1aHBobWxsNmdpXzhFa2ZkcksydmkycHJ1RENWbkhkRldnS0JySHotT3JNcTFIbExPT09pVnktSktGZ0NSWG84Vmd3ZmJBa3FtNC0?oc=5",
-     "source": "Reuters",
-     "published": "2026-12-30T10:33:23+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "AI",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Singapore Reels From Cyberattacks as AI Raises the Threat Level",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNm9ROW1SaVJabmkwa1lrWVhWbWxDS1JzRUJzTEpBOVhKcmFtUDlRWnNXc2hYeGhPbFkyQ3lDSkw5Y2psamw4M0tfNVIxZlIyTGxJOW1JQVBLcWk0Z293LXQ3WFhGalFNdms1ZG9pZ1YzcGZTUEpPeUdTcjF6V042QlZiWGFJXzdqeEdMTlhtVWRnLXhMNHVHMUVCaHF3eFRxOWoxWWdjQWVFbWM1a3VScmU2MnlWN0dUdWNXakVzalltMjlXV0JN?oc=5",
-     "source": "Bloomberg.com",
-     "published": "2026-12-30T10:19:20+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "AI",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Beware of MR ROBOT: Hackers using Android banking Malware-as-a-Service to target Indian customers",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaDJEZGgzWGdlUzdIUWlYaW9raEtwZzM5d1l6SUxaTlZjXzZFRWxUTXdlc1pqT2p2eFoyZnA1WVgwOVd5dU96NjllV05lXzYxSlBidFZEb2xQNU5CaUNTdUZnNWlNejVXdnp3VUM5UVZtc2tyS2lxNmJ3d1hyOXItMEJWUVJ3c1JpLUdxVlpBZTN3cFhSbm9Qa3RBU2N5VWctc2J5Nnl2cWVja1hTemRCc2plRm5pVzVESXJVSUJDTEgzWDJiU3N6Slg4eEpvdjFXNzBUbEg2SEVDdGR6?oc=5",
-     "source": "Deccan Herald",
-     "published": "2026-12-30T10:12:42+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "OPINION | Cyberattack wave exposes cracks in India’s banking infrastructure",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOUhkZmFkYlZ4YWpjTXdza3VtdGR6SHFRSkJTN3BfeTE5cjFlRHJBOHRvYkg1S3VDUndmdm1Ya2tWYm1sWHY3YkVleTk2UmxQb1ZkZzFUQnZhVW9lZGtMWi1wWmRWbUtHZ0U5OUEtcWc2YTJIZDZVSWNMYl9KZXdMVlJ0bzVPZTZqYzNUMlRtdjJncUlJV3JKblZScFJORGZwNnBuaDM0Xy1IYXNZaTdtYnl5VkwzaHhLQnRGNWo1aEZoT3PSAcgBQVVfeXFMTzlkMnlDcFBGNXo3d1huYl9nSkl5VFZ4YUtUQTkyMzNyaDFGRHRudXNYYWZKNU9UR2lHRXlIT2ZMR1pMT1MzWUVXMklTZFc2UFd0MWQwaU9oLUowVUFSelNPUHNoWjlIaUYtYy1fLTMzcVNHS0dLa1VvSU1xcGlIUG43MGcxUDZZZURzd1RubXVHQlp5bWk3MWY1XzVjWS1TSTZHX0Q2UWdfTVZucjRqZUZKV05zZmQzZW1JUV9rUTFnZUVyR3pWMGU?oc=5",
-     "source": "The Week",
-     "published": "2026-12-30T09:32:29+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "South Korea says cyberattack exposed foreign travellers' data",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU2xMOGhpTWx6YlhMd3FSY0p2MlRkZ2tLa2NadVJyZ3VwaVlFVjM3MTFXTTZLd1ZUdldlWjVTVEZDYk12QjJpdkFwUDR4cVhweTZ1QjZnX1VUWmM3aFZTdkZ5ZFhfSGNlRjZBT3MwNWdmZzByWGd3Z25BMWpDT3VKaXExZC1RUWZPbjJNTENzb01wa204ZXVNc0lvWk1aMUxsRUZXVEZJU01QejlrTVJhUXVFaGhpSjRhT0tKQUdB?oc=5",
-     "source": "Euronews.com",
-     "published": "2026-12-30T09:11:48+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
       "APAC",
       "Breach"
      ],
      "also": [
-      "The Times of India"
+      "https://internationalfinance.com/",
+      "The Jakarta Post",
+      "The Straits Times",
+      "The Business Times"
      ]
-    },
-    {
-     "title": "Up to 4,000 profiles may have been exposed after data breach at NTUC Health, Singapore News",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQXhIMmlFRTE2V2hKMnJpemg1Mk5NdjFRRjB0TGgxaVpVUlpINFJRSGliZEx4M3J1MHBUWDlwQTJ0YzJOSFdzS2x4Ykk2Q08tZmtEN01Na3pVRElkalFfTW9oNEF6ekxfUFBGRUlqNUlNekNDWWtjbXlUaWxVOFpkd0RYWjZIcFkyek9jLWNkRzhoR3ZK?oc=5",
-     "source": "AsiaOne.com",
-     "published": "2026-12-30T08:39:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Singapore banks pledge compensation for losses from cyberattacks",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNamQwMjFjcHlseHVQVUJtMENVa00xbmIwWmRKOW9MUEhsUkotZUoxcjVDamNmRDFlb3RCSzBBX0lwOG9CVlp6TU5wV1ZvcE9kUlN0QkRFM2VZWUtySHJlZFlfZHpBQlZoSG1PeW1hM0pHWS1mZHZGOGZOSGVhM3hzcjlxUHQxUzg0SlNVYW5ZZzVLbUFJZWhnRGFUbzhQV1EyN2IxVnMzZ1RQWmlHWHpmTnZPa05LUTgwMWc?oc=5",
-     "source": "The Standard (HK)",
-     "published": "2026-12-30T08:07:36+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
     }
    ]
   },
   {
    "name": "Threat Research",
    "stories": [
+    {
+     "title": "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails",
+     "subtitle": "",
+     "link": "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/",
+     "source": "Unit 42",
+     "published": "2026-12-30T21:00:43+00:00",
+     "date_only": false,
+     "summary": "Our fictional fintech test proves ARTEX ignores prompt-based guardrails. For AOFs, defenders must enforce hard, external limits. The post Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails appeared first on Unit 42…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
     {
      "title": "What is a data breach? Costs, causes and how to respond",
      "subtitle": "",
@@ -821,32 +963,6 @@
       "AI"
      ],
      "also": []
-    },
-    {
-     "title": "2026 Wrapped: Unit 42 Insights Edition",
-     "subtitle": "",
-     "link": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
-     "source": "Unit 42",
-     "published": "2026-12-23T23:00:36+00:00",
-     "date_only": false,
-     "summary": "Unit 42 recaps its five most popular Insights blogs and offers strategies for security teams planning for 2027. The post 2026 Wrapped: Unit 42 Insights Edition appeared first on Unit 42 .",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
-     "subtitle": "",
-     "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
-     "source": "Microsoft Threat Intelligence",
-     "published": "2026-12-23T22:22:29+00:00",
-     "date_only": false,
-     "summary": "AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes. The post Behind the prompts: What agentic…",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
     }
    ]
   },
@@ -854,13 +970,13 @@
    "name": "Government Advisories",
    "stories": [
     {
-     "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+     "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
      "subtitle": "",
-     "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+     "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
      "source": "CISA",
-     "published": "2026-12-29T12:00:00+00:00",
+     "published": "2026-12-30T12:00:00+00:00",
      "date_only": false,
-     "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability…",
+     "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut…",
      "extra": "",
      "tags": [
       "Exploited"
