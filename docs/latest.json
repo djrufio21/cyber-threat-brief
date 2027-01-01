@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T21:58:04+00:00",
+ "generated": "2027-01-01T02:53:33+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -294,6 +294,22 @@
      "also": []
     },
     {
+     "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+     "source": "The Hacker News",
+     "published": "2027-01-01T02:03:26+00:00",
+     "date_only": false,
+     "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make…",
+     "extra": "",
+     "tags": [
+      "Ransomware",
+      "Breach",
+      "AI"
+     ],
+     "also": []
+    },
+    {
      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
      "subtitle": "",
      "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
@@ -364,9 +380,7 @@
      "tags": [
       "Breach"
      ],
-     "also": [
-      "The Hacker News"
-     ]
+     "also": []
     },
     {
      "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
@@ -566,66 +580,92 @@
      "extra": "",
      "tags": [],
      "also": []
-    },
-    {
-     "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
-     "source": "The Hacker News",
-     "published": "2026-12-31T02:17:50+00:00",
-     "date_only": false,
-     "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after…",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-     "source": "The Hacker News",
-     "published": "2026-12-31T01:14:13+00:00",
-     "date_only": false,
-     "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be…",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
-     "source": "BleepingComputer",
-     "published": "2026-12-30T22:47:28+00:00",
-     "date_only": false,
-     "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
-     "subtitle": "",
-     "link": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
-     "source": "The Record",
-     "published": "2026-12-30T22:00:00+00:00",
-     "date_only": false,
-     "summary": "The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should replace four for higher-security, post-quantum encryption.",
-     "extra": "",
-     "tags": [],
-     "also": []
     }
    ]
   },
   {
    "name": "APAC Watch",
    "stories": [
+    {
+     "title": "IMDA's Pick Network hit by cyberattack, 224 parcel transactions illegally accessed, Singapore News",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lVjg3UjFNRG1oOENlNmlpa2p4c2RKRkdmNDlHT3Z4eC1YSTUwTjU3R0dMZjlsVGFSQnV4WEtJZlIyV190VUQxb2o4YURBbVpydVMtTlI1X1NieWp1a0pCbDB6QXBMSGtLNlE?oc=5",
+     "source": "AsiaOne.com",
+     "published": "2027-01-01T02:13:22+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": [
+      "Goody Feed"
+     ]
+    },
+    {
+     "title": "Singapore HIV testing organisation warns of possible data breach affecting 2,100 clients",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObUhOUF9NQ1ZYbnVHYWFMNndOYl9wRWxOWFN2SnFubm1DNEc3ZVJnaTVlY0w5aGdjSlBtcEd2ZktsYmo1TkY1dWQ2bllTUWVsbWwxMVZFOVhGdFU5TWt6aVFNaXk5cS1uUE5zRkZ3YkN2R25iVVVqSnVMQmJDTzF4R1l0czlNV09saXhPWDFndXBTQnFFc0RnNjJObFRsQUs1U0w3Vnk5cTZOOGZXR0dBZ004NVV4QQ?oc=5",
+     "source": "OUTinPerth",
+     "published": "2027-01-01T01:21:18+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": [
+      "CXO Digitalpulse"
+     ]
+    },
+    {
+     "title": "Why the cyberattack on Maybank Singapore has security experts worried",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTzhHUDI3MldycHlRckR1dEFKNDkyVFFJaWVYa0VyS2d6X21qekRVdGNObEVwYzNMOEtXWk5tU1dzd2N2TjBBUDU3Ni1DcDRDeTY2WFYwTTRUcnpnMGFESDF4S0NLUU5SMXVmZk1NVDE5QW1jZXRKREd2b2phRGxmSXk2eVhNdDI4ZHhQUnJhMVdlX2NQdVJjd1VJWUJqclptMTVORDNZUDZIT0NZUHppQnhzenQ3R2ZCa0FPZDB0aE1YeWpXZk9TUVdqZ3dpMGxZ0gHQAUFVX3lxTE1kV0tCaGNlQTl1a3R2MHRsLVdWb2ItNlFfZ0xVa2lDbjR5cjFfV1E0N2p2R1RRR0s1U1JFQXpMUG4yZ2JPSEEwN19oREMwSkdzeDlXT2ZqYWN1TXVmZkIzcE1jaXpMN2dlWHY0WHFBRlo1ak1hOEUzU2F6X0VMY0FEcE5WT1lkZTNOZDRucEtXb0dMTUpUZjgzeGQ3a2g5LU9ibXRiUU1YSE50WkZ2TE0wVzhaZVBqbTRIb0tiT1p4SFNzZXBQQ1d6dHNZS2NNSFM?oc=5",
+     "source": "South China Morning Post",
+     "published": "2027-01-01T00:00:16+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "GMO Internet cyberattack in Japan: New digital evidence points to a network linked to North Korea",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOb0loeDdlOXcxSlktSWxCT1NNVzJVUnA1WW10OElFYzFtbmhqNUZCQmFZc1N2Mm8wREREb3VZeTdhWGl1Rk1YSTlCc1BqN1N3c1oyTWtYckl0dlk1Z0FmRVF5YUFsdzZCaFNCcGdwMkQyVERpZW5qb3VHbVhzZ252UTFDd0diQzVkVnVmNUhmU1NMN3ZOT25WOWpuQU5Xb2tndTA5SHR4OVFEangtTEpiWGUySGViV2o0c0Fycm9R?oc=5",
+     "source": "KarloBag.eu",
+     "published": "2026-12-31T23:19:57+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Australia’s Woolworths reveals massive sales hit after cyberattack",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM3RTV1RGcG5GSW1LSlNzYU9fSHZpZllFQ2xWNEFqRmE1QlVIVDc2b0hOREdQeXNlay0tLW9WUWVSaDRxdk91cUEwRXNaY1hrbXNpUC1sb1ZnZERRWDhldWdBdVhnNXRlOXgwWVlEcFhoenBjLXhhREpFbHczbFJ6ZEs2dXpXQjRUcEpSQkd5c2k4MmJQSTljM2VnYkg?oc=5",
+     "source": "Borneo Bulletin",
+     "published": "2026-12-31T21:09:44+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": [
+      "NewsBytes",
+      "The Hindu",
+      "Yahoo",
+      "Free Malaysia Today"
+     ]
+    },
     {
      "title": "Equifax Australia data breach linked to attempted A$1,000 loan fraud",
      "subtitle": "",
@@ -637,20 +677,6 @@
      "extra": "",
      "tags": [
       "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Singapore Parcel Locker Operator Pick! Network Hit by Cyberattack; 274 Records Accessed Without Authorisation",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPM0kwczZ4Tzh4MkEzb1ZDc0ZhRGRZeG13d3RwTXRTXzVPV0ZJUkpIMnFxQ29FbTFhRXBPdk5kQWMzTklCU0JwdUtnc2xPajdMNTZvSGNlSllOX0JCMUtYeDl1dzJuZy1BcGxkNUZMblFUdmN0c0dYbGY3XzlKNW5IOW1UYkt4MGdIeVBndm1uaXQ0QjFSQTBHdE05MzNMYTlaYVE2TDZYMGpHY3QzSmQ4Mnc4cGw1UTlaWWp6bmlCRHRIZ09WSzR2U01R?oc=5",
-     "source": "Goody Feed",
-     "published": "2026-12-31T20:47:47+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
       "APAC"
      ],
      "also": []
@@ -674,6 +700,20 @@
      ]
     },
     {
+     "title": "Singapore Recorded More Cybersecurity Incidents in December Than in Previous Four Months Combined: PM Wong",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObW1FUkJpNWtVTk14azlfbGk2NF9OTE9EOUFOQUlzdHVrUWFLa0pRUnBySkxjbmVxd3Jael9RbGE2cnExNWhlN1BxUUZaVEdwVkYwenZIUGl0bHVZSmFtXzJrSm9Yd3RWb2JiREo3R0dHUFdiZ1B1Z3ZKbVZ3ZWpJaFcwM1p1dnVXeFMyVnljNzdBVndkZkdHUlh4eVpaTGZKeHJiQlZoZmliUjJZdUI3VUdndGNFaTJHRjRGcU94OTVJX3d0VHU0?oc=5",
+     "source": "Goody Feed",
+     "published": "2026-12-31T18:35:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
      "title": "India asks banks to simulate cyberattacks as 'AI-powered threats mount' | Gulf Times",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ0F3NWVTYjliUHllclM2SEhHcWU2T3c3VUhxRFlvV041c0pFSldSZEhnTm9uSEpKeWFTQV8yM0lJQVJjRUJEVlZWLTF5aEtQc0hINFZvc2lHRVNiV1hIeW5TYzV0UGlIV2FaZjFYaThmVjFlemNoZ3BsazVubkdZc003bkFFaXNxQ2JhbTRvaHk3cGtTdHJNN0xHVG9oWVRaUmhOSkd1WGNjd1RRbWlsZHVjS1Ezc3Z2ZnRNedIBwgFBVV95cUxOdzdlaHNsa29YTlh5RVlpeGpITWJ3R0oydWVBbExKQjdzR2xoZU5SWXd2WkZuWFlZX1NVR3kyRjNGSDdXdXQtdG52ZnBfNVRjZzd3UDhtVXI5RXFLUWFESFYtOVlzTHpyN0ZaT1Y2WERwZG1yZkQ5RGp1UFBSUlFnd0MwVTZweTUxUW5CWHQzWHB0R2l5QzB5NUR4ZXgxbWx1ckRsLXh6ZGtjZmlMbm56OVdTRDBYLXozVGJOT3JWWkFZQQ?oc=5",
@@ -692,15 +732,13 @@
      "title": "Indian Banks Face Outages & Cyber Incidents; RBI Steps Up",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYndXVEN6d3Q5eXMtVF9hRnBFZ1lKNDN5NXdYMG9vWUY5YmJ6TlVqMHRrWXhYeS1lU3QwZXdxTE1XaFhFNmRkQTljSXVXMWtJUFF0Z3FkSDBkWW51UHlhWVJvUmszRFhCZzFrV3dSaGZzYVIxaHBya1l0amhpMFEwcWg3LXdjWnJNdWJCVGNDOUdrN2l2b0x2QjhyVTZNNmcyUnpzQWRHWGRJXzNCbTVHZURkQdIBuAFBVV95cUxPQk9PU1E5WVlOTjdZTkl1THVXZWI2WkhGZU1KcXdERUg2TFEzd1U3M0RxZTA3OVRKVDA1OTJJSHhZcWU3RkM5YVNVZEgzSW5FUGJUbmRPbWwzTFhpbjFxRkM4UEhuTlZRRHBUbWtXaUJIWS0tTXcxRnpsVmdPTUdkUktwZ0hsSE1pdnhiLWlXajNDZHhUUTk1Vm9WSHRCV1ZSc3RwYnNJMXkyMXpKR1E5a3B5Rkpva3JX?oc=5",
-     "source": "Rediff Money",
+     "source": "Rediff MoneyWiz",
      "published": "2026-12-31T14:31:01+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
      "tags": [],
-     "also": [
-      "varindia"
-     ]
+     "also": []
     },
     {
      "title": "Empty shelves and offline shopping | Australia’s Woolworths counts the cost of a cyberattack",
@@ -717,23 +755,11 @@
      "also": []
     },
     {
-     "title": "North Korean hackers and record crypto thefts in 2026",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSnhsSXJWTWQweUh4d3djTjlwUWx2QXk0Y1E0YWwtU2trVUhGMXFLcUR4YzNvV1JRQUdXTUptajNab2lXSk12ZHk4MDJPR2FjQ3JobC1tTW56NFp2M1o4WkVuZklWSEpzWFB6S0YtVUZmbjZqMXU0dElZb3h4MUNyVTg0NXI0cDFjMTJBZFgwV1dEdm1wMGJBR1lZb1FMb2xYZWdpbXpqQW56V1pFUW5FaFZSRmEyemhXRmdESU9R?oc=5",
-     "source": "KarloBag.eu",
-     "published": "2026-12-31T13:45:07+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
      "title": "Bank of India Loses ₹5.22 Crore in Cyber Fraud as Hackers Exploit Authentication Loophole",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdVZUcGJjcDRYMU5fUXhTdEJnQVRZM1Q4MDhrNGdtRVozSVdWdEdCRC1MbUViYlMwOUllaE5WLXhLdXpKTUFPaDFkaG5MWkNFMlZ5S1l0YTNXcUxwaVBvVkFJYjVENGIzNl9WUVA1RFBWZjBXdW9CZ0s0SXAycmVoaUFRdVp4SjdjVnIwVFpqSjZuV0F6OXRJY01hYXE2UDlzSjB1b3ZrTl9wa2pHQ2hjQ2xSdnVrZ0ZQN1pON1NzajJwSHhNeVE?oc=5",
      "source": "Thekanal",
-     "published": "2026-12-31T13:39:44+00:00",
+     "published": "2026-12-31T13:39:45+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -780,65 +806,6 @@
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRDRhaVBrM3h0WEZKTEdqZmxkVlZSNUxWNi1RU1hzaUhvdFYtMTJBU1VIa1FhSzVSaUsxY1I5THVKd3JINXR1cEpnOWhQMFd4Z0ZYMEZrVFJPekQ1RlpWcUJyZWg1RDA4TEhRSkZteTd1NUtDSUdWQU1DYW9oUUFEVi1WTmdGWU56WVB6WE9lWThaeWcyNzJNR210ZTdfQzQ?oc=5",
      "source": "ET Edge Insights",
      "published": "2026-12-31T12:00:41+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Maybank Singapore Cyberattack Exposes Banking Authentication Weaknesses, Affects 1,160 Customers",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQmZmYzBCU3pPZ082dHFkQks4MUdSTXBLdkQwWXdIRVBuN2NQZjNGR2Z2SDdiZkpSTWxoc2lPd0hKR2ViZmFpNnhjZExCcE5pNWl3V1FwaTVoYTR0T3hkVkdWaVhESUFEb0NFZHFGRGROeWRtTHQ3WUVXV0VxRHR2TUdwZkxzdGppYldvNk81eU1JZlpHNWoxVzBwZC02OGp1U1hNdWJzN0lCQWphVGlWRUNzRm5ib0toRVBB?oc=5",
-     "source": "Tekedia",
-     "published": "2026-12-31T11:42:20+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": [
-      "NST Online",
-      "BusinessToday Malaysia"
-     ]
-    },
-    {
-     "title": "Bank cyberattacks surge in India: 5 money moves that can help in a digital lockout",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNck5CbnZMT1d6bEtndmhoN3F3ZFR6VElwWEJYX1p1YXJ1UHlZejZhQjY4bkpFeWtQVW5kR1JQN2I1dHdKNV9XQi1NY1ctQ0dQbEVaWXEzT2Vyb0hUZXA0bFFtdXJKU2dObjgtcmdzZ3FSdW9XUjllRThyOXBSaTdvUHo3TG1jNi13T2VoMWFNS1JYdTlhT0FjSGgwc2prYjJBQzRheFZfNk9wazNrejZFM0ozdTBGS18wUDJPVTJ3b0FaQmR2WkJHMDNvTXYxTm9RaVJlSnJWb0owb1UtUHU1WjBMYzdIcEpZ?oc=5",
-     "source": "Upstox",
-     "published": "2026-12-31T11:41:25+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Singapore under cyberattack, healthcare sector among key targets",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQWlleFlZZVZoc3Z2SUlQTVN1OWljR1V0NWdhMzdyZzdMa1M0dmZLRHE2a2J1dzhWTlUzN0xPQU5obXhGOGFxMUlGWmNJekdMSmd3NnRPSndpQm1zMjZ6MDBrMVVtb01kVFQySWFIT25TaFRwbVhDTXhUX1IwS2tFSHlYZWN1eDhvc3ZjYjFkODZ2UF9CLWtXNHlYN2tnM2pBa0xZZEo1WldHZHg5MXc?oc=5",
-     "source": "Anadolu Ajansı",
-     "published": "2026-12-31T11:25:36+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "India’s Banks are Losing to Hackers in the Race Against Time",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcDZvTEViaW15ekF4YlZqdnAyUWFvLV9EajFjNWtoY1hjQkJFWG5yanlhNktpSXdpekxUaXpzZmprVHNaWFNiX2tSS2lUNVhldlp3a1IwV3NyQXozN2s1YXAtOTZjVXFOV2dSSjlIX3dXaTRBUmJCanlEcmlqTzFLM2ZWYjJHNGhOOE9LdHEtZlFkbDMwTGlEZzllOXU0R0g0YnIyel9n?oc=5",
-     "source": "Analytics India Magazine",
-     "published": "2026-12-31T10:49:30+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
