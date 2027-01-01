@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T02:53:33+00:00",
+ "generated": "2027-01-01T11:27:28+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -294,6 +294,60 @@
      "also": []
     },
     {
+     "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+     "source": "The Hacker News",
+     "published": "2027-01-01T10:32:44+00:00",
+     "date_only": false,
+     "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently…",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+     "source": "The Hacker News",
+     "published": "2027-01-01T07:02:29+00:00",
+     "date_only": false,
+     "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a…",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
+     "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+     "source": "The Hacker News",
+     "published": "2027-01-01T06:54:38+00:00",
+     "date_only": false,
+     "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its…",
+     "extra": "",
+     "tags": [
+      "Breach"
+     ],
+     "also": []
+    },
+    {
+     "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+     "source": "The Hacker News",
+     "published": "2027-01-01T05:47:13+00:00",
+     "date_only": false,
+     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score…",
+     "extra": "",
+     "tags": [
+      "Exploited"
+     ],
+     "also": []
+    },
+    {
      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
      "subtitle": "",
      "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
@@ -460,132 +514,70 @@
      "extra": "",
      "tags": [],
      "also": []
-    },
-    {
-     "title": "European banks shut off online services as cyberattacks surge",
-     "subtitle": "",
-     "link": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
-     "source": "The Record",
-     "published": "2026-12-31T11:00:00+00:00",
-     "date_only": false,
-     "summary": "At least 18 banks in six European countries have restricted their online services over the past two weeks — some after security breaches, others as a precaution — amid growing concerns that AI-enabled cyberattacks could cause widespread…",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
-     "source": "SecurityWeek",
-     "published": "2026-12-31T10:47:21+00:00",
-     "date_only": false,
-     "summary": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks…",
-     "extra": "",
-     "tags": [
-      "Zero-day"
-     ],
-     "also": []
-    },
-    {
-     "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
-     "source": "SecurityWeek",
-     "published": "2026-12-31T10:30:44+00:00",
-     "date_only": false,
-     "summary": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution. The post Third VMware vCenter Flaw Flagged as Exploited in Two Months appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
-     "source": "SecurityWeek",
-     "published": "2026-12-31T10:11:07+00:00",
-     "date_only": false,
-     "summary": "Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer Data Exfiltrated in Social Engineering Attack appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-     "source": "The Hacker News",
-     "published": "2026-12-31T08:51:31+00:00",
-     "date_only": false,
-     "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems…",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
-     "source": "The Hacker News",
-     "published": "2026-12-31T08:48:35+00:00",
-     "date_only": false,
-     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog…",
-     "extra": "",
-     "tags": [
-      "Exploited"
-     ],
-     "also": []
-    },
-    {
-     "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
-     "source": "The Hacker News",
-     "published": "2026-12-31T08:34:19+00:00",
-     "date_only": false,
-     "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
-     "subtitle": "",
-     "link": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
-     "source": "SecurityWeek",
-     "published": "2026-12-31T08:33:19+00:00",
-     "date_only": false,
-     "summary": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next. The post US Government Names Crypto Algorithms at Risk From AI Discoveries appeared first on SecurityWeek .",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "New Vim flaw allows Linux, macOS command execution when opening files",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
-     "source": "BleepingComputer",
-     "published": "2026-12-31T08:15:23+00:00",
-     "date_only": false,
-     "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
-     "extra": "",
-     "tags": [],
-     "also": []
     }
    ]
   },
   {
    "name": "APAC Watch",
    "stories": [
+    {
+     "title": "South Korea's Seoul National University hit by cyberattack, personal data leaked",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVEdWX1FzWTdlcVhzTlRFaUpIMDdRSWRqOEVRYUY4RUhoWDd2OGpjcGZWUjdnbGxxOGZDR0kwZnVyQmNsX3BRN3lHRm95RENiWW5UcXptYTRpc0lSSDM5bTZPdkZYcWhCa0NpZ091b2dMWkZKUTYxYXFTSjJDb3AxVEV5VTdoUUZkOGRVV0dJdkZFRGdvb1B2NVE1cHkydHNid1VoR1d1SDN0UU1pSU5hWUpla1VWZlJERnNiY2JqNTQ?oc=5",
+     "source": "Anadolu Ajansı",
+     "published": "2027-01-01T10:12:22+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Singapore Counselling Centre reports data breach involving mental health platform Mindlistic, US$50,000 ransom demand",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdjVSTkFLWWNGSldIdGRGeENBOFgxZ2h2eklGeXlacDRwOXpJZzVUTE5jWjJGenEydGM5cjhIRjR4d0w5YXpSUEdtNjljX190Qjk2eEFScGxDcUNjYnFVRGpWeHUwcG1vN2RZZ255cmRTeWdtcVNZVjJlUHYtSXRPNU1Od1k0Q29XRXh3S2tGaHlVTDl3OXM3U0d5a3Y3elA5N0hZenV0Sm9iNVNBdC1oZFZkN0gxTlZS?oc=5",
+     "source": "CNA",
+     "published": "2027-01-01T09:30:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Cordlife latest caught in Singapore’s wave of healthcare cyberattacks, probes possible data compromise",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdi1ZX2V1QkxocHdHaGFLUTAwUkNfdGtONjQzd3dUQlpXb2FkQUROc2ZjT0FrbVlqTktDcFV0STBPaVJLTFRRenY2a05SVFZ0VjdKWTdRZE1sby1mSjA1eldSS0ZrTEhjOFdwOE8zTXExbmtKakVaa2c5WXlUYUkyS1g1a1B6N01TMUhuQWY3aFhnOTVIV0hFdlBRd0pjVW5WX1JZSWtBUHkweGhZM0NYbkJLOE1Ca2xpWGc1dldYMTJMbHM2Z2Y2UmhwcXJGSVZtcTIzX082OTMzeUVrNnJtaV9ONDc5V2Y3SzBHdnBSMDjSAfYBQVVfeXFMUFhvcGxQTzRpQUkyVUtmOVpSVkJObW1vZjNseXJNdDh5djUzRzNXTUlXTUlnamhvVC03ajhzemdjU2NUMXRrakhfSGk4dUZPdmRkVDhQeDhXWXhlQ1pMV1pVRnhvdmtEb25ReGx6amZ2VWRqSTdkWlhjYU1HeGVyYS10cDhHRVNIbFUtVUdLWVdscjNUMElURjFEZlIxZlJyZGRpbzY4N1FmM2NfaVlwZG9kWEV4Z3RlWWNkUG5kem1FQzI2bDhwOFhkcW8wUGxUUlhDc1hkcXFDbXd3NnJlR0puSDROTmlNZVI5amdmMS1zN0lKdW93?oc=5",
+     "source": "Malay Mail",
+     "published": "2027-01-01T08:04:36+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Many iPhones in Vietnam are infected with malware that steals data.",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcExQU20xMUkwWWF5NWxGemRydS04WTR5dHhZRGg4WEV3MXhUclhpZzZaSHI4NU5KVE9jX21mdjJzUEoxMzlrbTFHVkNDMWhBbVJZSjJHM2VrRzdPazFTVmZIdTN2S1dlMFdHNHc0aUJySkhwaUF6N2hyTlJFUTdsMlktb0c1T2xZ?oc=5",
+     "source": "Vietnam.vn",
+     "published": "2027-01-01T05:50:40+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
     {
      "title": "IMDA's Pick Network hit by cyberattack, 224 parcel transactions illegally accessed, Singapore News",
      "subtitle": "",
@@ -603,6 +595,21 @@
      ]
     },
     {
+     "title": "Healthcare sector cyberattack: Tan Kiat How stresses need to bounce back from breaches, Singapore News",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeE1DMGxOdUYyemswWHhxZzZSMHQ2anBuNVJ5clg4eERQWXRVdXgzOXBjckNpNE95bWF2TVpsZmhuUWYxcE5mX2dFMGtDWnhqZDJwWTZEdUd4WFVTNkpIR1BaRjZtSlJJdFpIa2FFTWxxTVk4M25YSHJpc0MzSnY5Z2lMS2dfdXlUaV9SXzBRWUtRQlVkRDQ4Z0VObDlyX0ZSYmc?oc=5",
+     "source": "AsiaOne.com",
+     "published": "2027-01-01T02:00:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
      "title": "Singapore HIV testing organisation warns of possible data breach affecting 2,100 clients",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObUhOUF9NQ1ZYbnVHYWFMNndOYl9wRWxOWFN2SnFubm1DNEc3ZVJnaTVlY0w5aGdjSlBtcEd2ZktsYmo1TkY1dWQ2bllTUWVsbWwxMVZFOVhGdFU5TWt6aVFNaXk5cS1uUE5zRkZ3YkN2R25iVVVqSnVMQmJDTzF4R1l0czlNV09saXhPWDFndXBTQnFFc0RnNjJObFRsQUs1U0w3Vnk5cTZOOGZXR0dBZ004NVV4QQ?oc=5",
@@ -615,9 +622,7 @@
       "Breach",
       "APAC"
      ],
-     "also": [
-      "CXO Digitalpulse"
-     ]
+     "also": []
     },
     {
      "title": "Why the cyberattack on Maybank Singapore has security experts worried",
@@ -660,10 +665,7 @@
       "APAC"
      ],
      "also": [
-      "NewsBytes",
-      "The Hindu",
-      "Yahoo",
-      "Free Malaysia Today"
+      "Manila Standard"
      ]
     },
     {
@@ -695,8 +697,7 @@
       "AI"
      ],
      "also": [
-      "Quartz",
-      "AsiaOne.com"
+      "Quartz"
      ]
     },
     {
@@ -705,6 +706,20 @@
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObW1FUkJpNWtVTk14azlfbGk2NF9OTE9EOUFOQUlzdHVrUWFLa0pRUnBySkxjbmVxd3Jael9RbGE2cnExNWhlN1BxUUZaVEdwVkYwenZIUGl0bHVZSmFtXzJrSm9Yd3RWb2JiREo3R0dHUFdiZ1B1Z3ZKbVZ3ZWpJaFcwM1p1dnVXeFMyVnljNzdBVndkZkdHUlh4eVpaTGZKeHJiQlZoZmliUjJZdUI3VUdndGNFaTJHRjRGcU94OTVJX3d0VHU0?oc=5",
      "source": "Goody Feed",
      "published": "2026-12-31T18:35:00+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Bank of India hit by cyberattack; Rs 5.22 crore siphoned off from 67 accounts",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVmpHQ0xGdlpMQzJZeERnR3hsWERlZEI2eXlLa3NMV0l2STFqOEdRM1FuUTNxMkFjNEhnc0lGcWJVQ0NzVWd0cEVTd210cjJxV2tzZW5zVGhaRDNBc1NJa0VwOHplWVJpQ1ZobWktVVp4NzNrYW0za2E4T241ZEdKMmRnckNmV0trSVJ2aXRWVUlUZUxrWWlTN0RPVjRZZFVoNlRNajVNMFpKci1Zd2xJZkpna2ZuNFd2WUFIblF3?oc=5",
+     "source": "Udayavani",
+     "published": "2026-12-31T14:49:14+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -724,92 +739,6 @@
      "extra": "",
      "tags": [
       "AI",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Indian Banks Face Outages & Cyber Incidents; RBI Steps Up",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYndXVEN6d3Q5eXMtVF9hRnBFZ1lKNDN5NXdYMG9vWUY5YmJ6TlVqMHRrWXhYeS1lU3QwZXdxTE1XaFhFNmRkQTljSXVXMWtJUFF0Z3FkSDBkWW51UHlhWVJvUmszRFhCZzFrV3dSaGZzYVIxaHBya1l0amhpMFEwcWg3LXdjWnJNdWJCVGNDOUdrN2l2b0x2QjhyVTZNNmcyUnpzQWRHWGRJXzNCbTVHZURkQdIBuAFBVV95cUxPQk9PU1E5WVlOTjdZTkl1THVXZWI2WkhGZU1KcXdERUg2TFEzd1U3M0RxZTA3OVRKVDA1OTJJSHhZcWU3RkM5YVNVZEgzSW5FUGJUbmRPbWwzTFhpbjFxRkM4UEhuTlZRRHBUbWtXaUJIWS0tTXcxRnpsVmdPTUdkUktwZ0hsSE1pdnhiLWlXajNDZHhUUTk1Vm9WSHRCV1ZSc3RwYnNJMXkyMXpKR1E5a3B5Rkpva3JX?oc=5",
-     "source": "Rediff MoneyWiz",
-     "published": "2026-12-31T14:31:01+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "Empty shelves and offline shopping | Australia’s Woolworths counts the cost of a cyberattack",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTkVOS0ttQkhvbUdsenRRaTFzYXoyWGMyRk5pS01GSzhLWENyRFkyQTljZlZzQk04VmxyWXNYd3l5ZmNaN1ZoS2ZYT21HeUpKWHJaOHpYbDJVcEx5dkNtemQ5VWtfQUVPM011YlFVUlFvc2kydFRSRkhfWnQwTWFaWkVDUDNySW5VS3lrOHU5VElzcE9pWnFUTGlSWHhObDlJZV9QQndVS2dMT3EyRDVTbG14Yw?oc=5",
-     "source": "https://novanews.co.za/",
-     "published": "2026-12-31T14:20:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Bank of India Loses ₹5.22 Crore in Cyber Fraud as Hackers Exploit Authentication Loophole",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdVZUcGJjcDRYMU5fUXhTdEJnQVRZM1Q4MDhrNGdtRVozSVdWdEdCRC1MbUViYlMwOUllaE5WLXhLdXpKTUFPaDFkaG5MWkNFMlZ5S1l0YTNXcUxwaVBvVkFJYjVENGIzNl9WUVA1RFBWZjBXdW9CZ0s0SXAycmVoaUFRdVp4SjdjVnIwVFpqSjZuV0F6OXRJY01hYXE2UDlzSjB1b3ZrTl9wa2pHQ2hjQ2xSdnVrZ0ZQN1pON1NzajJwSHhNeVE?oc=5",
-     "source": "Thekanal",
-     "published": "2026-12-31T13:39:45+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": [
-      "LawStreet Journal"
-     ]
-    },
-    {
-     "title": "Cyberattack costs Australia's largest supermarket chain ₹6,053 cr | Online shopping to be restored by the end of Jan | Inshorts",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLXVqU3BWbm84T0pMSWcwc3ZvUUtjeVJwWXVfYUlFZjVTTlRGbkpUYVJrWHROdUNJb3ZoVXRQZHI5SXVYME9kZFR0MUtLNlByNGdWdDBXR0VBZExKUjA2bmMtWDdHQjlMNWNvc2tkWE9hQS0yc1FNSzdyZ3VnXzFQYzI2Tld2aElEM3BabGFabVU4Z2dpb05LYUMwcnZ3aUhUaFo2Q1J2bzhZZGZabmfSAbMBQVVfeXFMTkR0V3VJMFlQOEgzYnZZTWRaZ2FnWDhfeW5paUw5NVRmSU5CcC1RaVlqaTY2Q2xEbXIxTDM1SHE4S2tVZ2dvMkNOZUg1aEhfMGlVZHRCLTgtZzlfdkpGVHNZQW1BV0tEZVRKT0FBVWYwZkkyVlNJZ1NRb3FscF9TV2I2OXpkY05RUEh2Z09BUi14QkVhUXctWWt2cklIa20wdTRkVWY0aFVQMVNYZ1gzLVRaZjA?oc=5",
-     "source": "Inshorts",
-     "published": "2026-12-31T13:13:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": [
-      "联合早报"
-     ]
-    },
-    {
-     "title": "Singapore banking body’s pledge to cover cyberattack losses welcome, but execution is key",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYzdFY2dNVEJBdm9zWjBJRlU5MTlYLVJRZUY2WWx0STR5aElNdTVfbEt0TW1nMXNnRGluS0VZRFhSM0ttbzl6RTA0UlZMOEphc2tTQkw0U3lhSS1HSmYtcHBqS3lhYlVCLTB0U1hrazNtQTFxeE05S24zVUlJU21ZWWlVYXBJMjBncHdudk0xWU1DVWFvXzhkY1g0ZmpDZTlIS01INUxGQUZiZ3dBRERvRDZta0Zwc3pwQV9JamlyNGxqZTQ?oc=5",
-     "source": "The Straits Times",
-     "published": "2026-12-31T12:29:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Why 2026 changed India’s cybersecurity story",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRDRhaVBrM3h0WEZKTEdqZmxkVlZSNUxWNi1RU1hzaUhvdFYtMTJBU1VIa1FhSzVSaUsxY1I5THVKd3JINXR1cEpnOWhQMFd4Z0ZYMEZrVFJPekQ1RlpWcUJyZWg1RDA4TEhRSkZteTd1NUtDSUdWQU1DYW9oUUFEVi1WTmdGWU56WVB6WE9lWThaeWcyNzJNR210ZTdfQzQ?oc=5",
-     "source": "ET Edge Insights",
-     "published": "2026-12-31T12:00:41+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
       "APAC"
      ],
      "also": []
