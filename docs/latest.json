@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T11:27:28+00:00",
+ "generated": "2027-01-01T20:05:01+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -294,6 +294,46 @@
      "also": []
     },
     {
+     "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+     "subtitle": "",
+     "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+     "source": "BleepingComputer",
+     "published": "2027-01-01T13:31:39+00:00",
+     "date_only": false,
+     "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+     "extra": "",
+     "tags": [],
+     "also": []
+    },
+    {
+     "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+     "source": "The Hacker News",
+     "published": "2027-01-01T11:30:00+00:00",
+     "date_only": false,
+     "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies…",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": []
+    },
+    {
+     "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+     "subtitle": "",
+     "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+     "source": "The Hacker News",
+     "published": "2027-01-01T11:20:28+00:00",
+     "date_only": false,
+     "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted…",
+     "extra": "",
+     "tags": [
+      "AI"
+     ],
+     "also": []
+    },
+    {
      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
      "subtitle": "",
      "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
@@ -376,144 +416,6 @@
       "AI"
      ],
      "also": []
-    },
-    {
-     "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
-     "source": "BleepingComputer",
-     "published": "2026-12-31T16:14:11+00:00",
-     "date_only": false,
-     "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
-     "source": "BleepingComputer",
-     "published": "2026-12-31T15:49:47+00:00",
-     "date_only": false,
-     "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
-     "extra": "",
-     "tags": [
-      "Ransomware",
-      "Breach"
-     ],
-     "also": []
-    },
-    {
-     "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
-     "source": "The Hacker News",
-     "published": "2026-12-31T15:17:26+00:00",
-     "date_only": false,
-     "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the…",
-     "extra": "",
-     "tags": [
-      "Zero-day",
-      "Breach"
-     ],
-     "also": []
-    },
-    {
-     "title": "Zoho confirms data breach after hackers compromise employee accounts",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
-     "source": "BleepingComputer",
-     "published": "2026-12-31T14:45:30+00:00",
-     "date_only": false,
-     "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": []
-    },
-    {
-     "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
-     "subtitle": "",
-     "link": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
-     "source": "The Record",
-     "published": "2026-12-31T14:37:00+00:00",
-     "date_only": false,
-     "summary": "The company said it received the demand on December 30 and was investigating whether the attack was linked to a breach disclosed earlier this month, when a ransomware group claimed to have stolen data from four major Italian luxury brands.",
-     "extra": "",
-     "tags": [
-      "Ransomware",
-      "Breach"
-     ],
-     "also": []
-    },
-    {
-     "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
-     "subtitle": "",
-     "link": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
-     "source": "Dark Reading",
-     "published": "2026-12-31T14:30:54+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
-     "subtitle": "",
-     "link": "https://therecord.media/france-cyberattacks-website-offline",
-     "source": "The Record",
-     "published": "2026-12-31T14:15:00+00:00",
-     "date_only": false,
-     "summary": "The French government took its tax website offline and suspended driver’s license applications following a cyber intrusion, with Prime Minister Sébastien Lecornu warning that an unprecedented wave of cyberattacks is disrupting public…",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "The Good News: Cybersecurity's Bright Spots in 2026",
-     "subtitle": "",
-     "link": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
-     "source": "Dark Reading",
-     "published": "2026-12-31T14:00:00+00:00",
-     "date_only": false,
-     "summary": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
-    },
-    {
-     "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
-     "subtitle": "",
-     "link": "https://therecord.media/spain-football-rfef-cyberattack",
-     "source": "The Record",
-     "published": "2026-12-31T13:15:00+00:00",
-     "date_only": false,
-     "summary": "Spain’s national soccer federation disclosed a cyberattack that affected the digital platform used to register players and issue licenses.",
-     "extra": "",
-     "tags": [],
-     "also": []
-    },
-    {
-     "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
-     "source": "The Hacker News",
-     "published": "2026-12-31T11:54:01+00:00",
-     "date_only": false,
-     "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that…",
-     "extra": "",
-     "tags": [],
-     "also": []
     }
    ]
   },
@@ -521,16 +423,78 @@
    "name": "APAC Watch",
    "stories": [
     {
-     "title": "South Korea's Seoul National University hit by cyberattack, personal data leaked",
+     "title": "iPhone Malware Hides Hacker Servers Inside Nike and Facebook Logos: Can Cybercriminals Face Liability Under India’s IT Act and BNS?",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVEdWX1FzWTdlcVhzTlRFaUpIMDdRSWRqOEVRYUY4RUhoWDd2OGpjcGZWUjdnbGxxOGZDR0kwZnVyQmNsX3BRN3lHRm95RENiWW5UcXptYTRpc0lSSDM5bTZPdkZYcWhCa0NpZ091b2dMWkZKUTYxYXFTSjJDb3AxVEV5VTdoUUZkOGRVV0dJdkZFRGdvb1B2NVE1cHkydHNid1VoR1d1SDN0UU1pSU5hWUpla1VWZlJERnNiY2JqNTQ?oc=5",
-     "source": "Anadolu Ajansı",
-     "published": "2027-01-01T10:12:22+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOU2ViVGQ4TWtSYWxwMmc4alNzSHJHb21kX05XOFVEblgtREU4Yi1GYTBnTXNPOU0yQmdaNUg3SUZWZjB0S3QwYWlYaUxmSFdWVGpfYVd3SEpadlBGa3ppWlBwUzlBR0Z3RW1rRkJJbzR3U3BQVnQ5Vkx3RDF0MjFobi1hQkRJaVpYYVRWVHN5S0ZoUlZRY3h2aHE3S1d3ZGliVnE2UXBQaFF1NVVTZ2lZNFJlZHE5XzFPQmRPSDNfN3JDZXAtVndUWGEyTV9EU2lHNC1BREthaENuTnRQbXpnMGg3OHNOdV9SVHVHSDJ3elk2dmt2VnhWSlNKZEw2MTE1QkJGZllVdjNnbF9WSXJVTkRFcnlFY2RKUkpicjJYUzBBSmM?oc=5",
+     "source": "Legal Maestros",
+     "published": "2027-01-01T15:50:59+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Chemist Warehouse confirms data breach affecting around 4,300 customers in Australia and New Zealand",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQczczZGw2MFpuN3RzSDJiX0JiTDRNNDYyOEgyVkpqRUJmdWI5Y2Q1cnVFWV8yY1A0QWp4d2NyMmtEWUgwblR6enhGZ2JpWXY0Skg4SDA1cE5zemZwaTZXZ1JmTDhVTHZPU05jdDNqYVJ4UDJ3QXdOV0lwUUFNRWwtc21rUmRtS0FaQUxDbjNDYmZHYVRzcHBzY213?oc=5",
+     "source": "Gizmo Times",
+     "published": "2027-01-01T14:42:16+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
      "tags": [
       "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Singapore Counselling Centre Data Breach: 8,700 Clients Affected, Some Passwords Copied. What to Do",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWG1mNkV0YXVzcW9IeW9wZk5TdVF1bWhjQ2VyZFpGdEZBLVdldnlFS012UjJ1Y1NWY0FMNUp4VEZXaEtKbzNqSUx5a2dueExMVHpUMldYeWE1RU9CNkppU3pBdjljZ0pKOHJZWjBrbnRYY3JRems5S3Y2cnRfSjlOR2h0MjU4UnRVbERua2RuSzk4WG1ycmV0bGY0RQ?oc=5",
+     "source": "https://www.misslobang.com/",
+     "published": "2027-01-01T14:30:29+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Singapore’s Pick Network Hit by Cyberattack, Personal Data Exposed",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GNlFyczVIMGxUUWt1dDF6RGxKVXdpV25faVNXZVR3cmYyaFZsRFYzd2ltSERQSHNRWWhQd2ZBSk44NWs2TTU4NWp2MHZvdEVwcExOT3o2dHRWc1Q0UWk4Sl9pSkwyZHJzRmpWVGVFcEdnMms?oc=5",
+     "source": "The 420.in",
+     "published": "2027-01-01T14:07:57+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC",
+      "Breach"
+     ],
+     "also": [
+      "Anadolu Ajansı",
+      "Malay Mail",
+      "AsiaOne.com"
+     ]
+    },
+    {
+     "title": "The P7 malware on iPhones hides the server address in a fake logo; Vietnam is among the countries most severely affected.",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYjZqNndpSHN5TTBzOFpWUExHbzBVYk91OTVxazMtblJ1cEd5WEEyM2pXaWhOWDdDc01WUmtzZWoyV3hTWFY1VUpkZXdPRmhQMGVXQ3ptd0VnYXEyOUxqMWhVbGZOOGlHOUxJblZJcWR2bU1kanl6X2NPRzh1VXVfMkd4dGE0d2ZpQXA0MmVValZKaXpLbHlRUWdBZGt5dWl2ZVNZQmx0WmJOTTBDYWhMQmQ1dzA3Y29uTkQyTXV3?oc=5",
+     "source": "Vietnam.vn",
+     "published": "2027-01-01T10:59:16+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
       "APAC"
      ],
      "also": []
@@ -551,11 +515,40 @@
      "also": []
     },
     {
+     "title": "South Korea’s AI Job Incentives, Google’s Christmas Cyberattack and the Changing Future of Technology Companies",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNGNIZTFKSEk3azNxclpiUHpkNF9vZWI5MVpQcjgxcnB3cHNOTXpHeUZXNDVLSjNfdFpOVFlsQ3Z4TzB3RHdlUU40V09mVTc3VC1FaGVzQl9LWDQyVzZCQ1hySHRtc2dITVhsRkVIQkZGWFFwM0kyNVJHMm93bFF1MThDcnV4T0tVX2ZJNzBkOXZVRGtKWmhhMlluTGRMdU1MdFozdlhLRDdsaloyQzVYS0cwMGMzbDNPSnlPVzV0MHFTZUJMSjFTZ2FnUXJoZw?oc=5",
+     "source": "Tekedia",
+     "published": "2027-01-01T08:25:26+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "AI",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
      "title": "Cordlife latest caught in Singapore’s wave of healthcare cyberattacks, probes possible data compromise",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdi1ZX2V1QkxocHdHaGFLUTAwUkNfdGtONjQzd3dUQlpXb2FkQUROc2ZjT0FrbVlqTktDcFV0STBPaVJLTFRRenY2a05SVFZ0VjdKWTdRZE1sby1mSjA1eldSS0ZrTEhjOFdwOE8zTXExbmtKakVaa2c5WXlUYUkyS1g1a1B6N01TMUhuQWY3aFhnOTVIV0hFdlBRd0pjVW5WX1JZSWtBUHkweGhZM0NYbkJLOE1Ca2xpWGc1dldYMTJMbHM2Z2Y2UmhwcXJGSVZtcTIzX082OTMzeUVrNnJtaV9ONDc5V2Y3SzBHdnBSMDjSAfYBQVVfeXFMUFhvcGxQTzRpQUkyVUtmOVpSVkJObW1vZjNseXJNdDh5djUzRzNXTUlXTUlnamhvVC03ajhzemdjU2NUMXRrakhfSGk4dUZPdmRkVDhQeDhXWXhlQ1pMV1pVRnhvdmtEb25ReGx6amZ2VWRqSTdkWlhjYU1HeGVyYS10cDhHRVNIbFUtVUdLWVdscjNUMElURjFEZlIxZlJyZGRpbzY4N1FmM2NfaVlwZG9kWEV4Z3RlWWNkUG5kem1FQzI2bDhwOFhkcW8wUGxUUlhDc1hkcXFDbXd3NnJlR0puSDROTmlNZVI5amdmMS1zN0lKdW93?oc=5",
      "source": "Malay Mail",
      "published": "2027-01-01T08:04:36+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Cyberattack on Bank of India steals over USD 560,000 crore through 175 fraudulent transactions",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5BYTJFc01XWG1FOHJzXzg2NE5mR1NCUHhQMEtjTTdaSkRFUllDVTFrVVZfMVRqVnFobDd5YXNERkFTemNJNEE?oc=5",
+     "source": "Hiru News",
+     "published": "2027-01-01T08:03:29+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -577,22 +570,6 @@
       "APAC"
      ],
      "also": []
-    },
-    {
-     "title": "IMDA's Pick Network hit by cyberattack, 224 parcel transactions illegally accessed, Singapore News",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lVjg3UjFNRG1oOENlNmlpa2p4c2RKRkdmNDlHT3Z4eC1YSTUwTjU3R0dMZjlsVGFSQnV4WEtJZlIyV190VUQxb2o4YURBbVpydVMtTlI1X1NieWp1a0pCbDB6QXBMSGtLNlE?oc=5",
-     "source": "AsiaOne.com",
-     "published": "2027-01-01T02:13:22+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": [
-      "Goody Feed"
-     ]
     },
     {
      "title": "Healthcare sector cyberattack: Tan Kiat How stresses need to bounce back from breaches, Singapore News",
@@ -662,83 +639,6 @@
      "summary": "",
      "extra": "",
      "tags": [
-      "APAC"
-     ],
-     "also": [
-      "Manila Standard"
-     ]
-    },
-    {
-     "title": "Equifax Australia data breach linked to attempted A$1,000 loan fraud",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVFBkT3VUN0FDaWt6QzBCN1oxYUthUVZUcVJQTUMtbERnb1lWRXEzUVlDZWpSNVpwSGM4WXlvSmcwWllnYm1ZRnVsR1VEWE8zZkltbjRwbnhBTHBkcFN0QTRXVGxNbTlIRkdvYklrdldqY1MycEJ4OEdKNHM5dXRUSVRKQ24zbDE5QURaUzdwQzVaM2UxUmVSUQ?oc=5",
-     "source": "Beinsure",
-     "published": "2026-12-31T21:07:29+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Singapore's Healthcare Sector Under Attack By Hackers: Ong Ye Kung",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd2RHcGZ2UlNNdHRVaFV4b3FfYmY4a3ZqY1liNjJRQXl5S1RORXRjMmJIdGIxVnQ1ODF3X0JQZXdHakMxTTlXX3JQbmU2MU9HZVRGSVdXdnNldEFLQ2FiZ1lTY0MwZHRzNGpabUFZYkQzcGR4UkhMZ3pFa2R4UGFkeTlZZk1FS2NGYkN5UGtxdmxuNWduM1E?oc=5",
-     "source": "www.planb.sg",
-     "published": "2026-12-31T18:44:55+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC",
-      "AI"
-     ],
-     "also": [
-      "Quartz"
-     ]
-    },
-    {
-     "title": "Singapore Recorded More Cybersecurity Incidents in December Than in Previous Four Months Combined: PM Wong",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObW1FUkJpNWtVTk14azlfbGk2NF9OTE9EOUFOQUlzdHVrUWFLa0pRUnBySkxjbmVxd3Jael9RbGE2cnExNWhlN1BxUUZaVEdwVkYwenZIUGl0bHVZSmFtXzJrSm9Yd3RWb2JiREo3R0dHUFdiZ1B1Z3ZKbVZ3ZWpJaFcwM1p1dnVXeFMyVnljNzdBVndkZkdHUlh4eVpaTGZKeHJiQlZoZmliUjJZdUI3VUdndGNFaTJHRjRGcU94OTVJX3d0VHU0?oc=5",
-     "source": "Goody Feed",
-     "published": "2026-12-31T18:35:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Bank of India hit by cyberattack; Rs 5.22 crore siphoned off from 67 accounts",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVmpHQ0xGdlpMQzJZeERnR3hsWERlZEI2eXlLa3NMV0l2STFqOEdRM1FuUTNxMkFjNEhnc0lGcWJVQ0NzVWd0cEVTd210cjJxV2tzZW5zVGhaRDNBc1NJa0VwOHplWVJpQ1ZobWktVVp4NzNrYW0za2E4T241ZEdKMmRnckNmV0trSVJ2aXRWVUlUZUxrWWlTN0RPVjRZZFVoNlRNajVNMFpKci1Zd2xJZkpna2ZuNFd2WUFIblF3?oc=5",
-     "source": "Udayavani",
-     "published": "2026-12-31T14:49:14+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "India asks banks to simulate cyberattacks as 'AI-powered threats mount' | Gulf Times",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ0F3NWVTYjliUHllclM2SEhHcWU2T3c3VUhxRFlvV041c0pFSldSZEhnTm9uSEpKeWFTQV8yM0lJQVJjRUJEVlZWLTF5aEtQc0hINFZvc2lHRVNiV1hIeW5TYzV0UGlIV2FaZjFYaThmVjFlemNoZ3BsazVubkdZc003bkFFaXNxQ2JhbTRvaHk3cGtTdHJNN0xHVG9oWVRaUmhOSkd1WGNjd1RRbWlsZHVjS1Ezc3Z2ZnRNedIBwgFBVV95cUxOdzdlaHNsa29YTlh5RVlpeGpITWJ3R0oydWVBbExKQjdzR2xoZU5SWXd2WkZuWFlZX1NVR3kyRjNGSDdXdXQtdG52ZnBfNVRjZzd3UDhtVXI5RXFLUWFESFYtOVlzTHpyN0ZaT1Y2WERwZG1yZkQ5RGp1UFBSUlFnd0MwVTZweTUxUW5CWHQzWHB0R2l5QzB5NUR4ZXgxbWx1ckRsLXh6ZGtjZmlMbm56OVdTRDBYLXozVGJOT3JWWkFZQQ?oc=5",
-     "source": "Gulf Times",
-     "published": "2026-12-31T14:36:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "AI",
       "APAC"
      ],
      "also": []
