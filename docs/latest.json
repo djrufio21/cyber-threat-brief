@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:19:05+00:00",
+ "generated": "2027-01-02T07:53:00+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -294,16 +294,18 @@
      "also": []
     },
     {
-     "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+     "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
      "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
-     "source": "BleepingComputer",
-     "published": "2027-01-01T13:31:39+00:00",
+     "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+     "source": "The Hacker News",
+     "published": "2027-01-02T01:52:58+00:00",
      "date_only": false,
-     "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+     "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed…",
      "extra": "",
      "tags": [],
-     "also": []
+     "also": [
+      "BleepingComputer"
+     ]
     },
     {
      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
@@ -344,64 +346,6 @@
      "extra": "",
      "tags": [],
      "also": []
-    },
-    {
-     "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
-     "source": "The Hacker News",
-     "published": "2027-01-01T07:02:29+00:00",
-     "date_only": false,
-     "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a…",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": []
-    },
-    {
-     "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
-     "source": "The Hacker News",
-     "published": "2027-01-01T06:54:38+00:00",
-     "date_only": false,
-     "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its…",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": []
-    },
-    {
-     "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
-     "source": "The Hacker News",
-     "published": "2027-01-01T05:47:13+00:00",
-     "date_only": false,
-     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score…",
-     "extra": "",
-     "tags": [
-      "Exploited"
-     ],
-     "also": []
-    },
-    {
-     "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
-     "subtitle": "",
-     "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
-     "source": "The Hacker News",
-     "published": "2027-01-01T02:03:26+00:00",
-     "date_only": false,
-     "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make…",
-     "extra": "",
-     "tags": [
-      "Ransomware",
-      "Breach",
-      "AI"
-     ],
-     "also": []
     }
    ]
   },
@@ -409,11 +353,55 @@
    "name": "APAC Watch",
    "stories": [
     {
+     "title": "mycar Australia cyber breach: booking and card data",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEZmNVpCcmpPR29GZDd1RmNrSnh2dHRJUmJRMUI1di1vNmlvYjNuT05jLWdvajkwRzBBNVZGaXgxZWVldHhzZ25EcU1ISktYYW95aTRCOVI4WVZOUG14bERfOXJkNnRDUmVoTjRxVW0yOTVLNy1xYjJhOWhqaXFjUDZZX0NvUWM4NmFNQ0xzQWdKWmtqTUw3MVItZThTbG9s?oc=5",
+     "source": "Gizmo Times",
+     "published": "2027-01-02T06:36:54+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
      "title": "North Korean Hackers Target South Korea for Money and Information",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOVFhOXY2SElnU1ozRlFxX0M3ZXM5ZEpuVW91dlptWGZwZE03SFMwcXFVR3lBUWlWaW9iNkN3Q1BYdTRjMy01U3NxQTByWDM2aTBidG91ZnNrWDF1LS01M1pKejc1STdEVVJXOGlyQVNMZEQxZTd4MDhmUjFuMXdoMGpRMmc4VzVw?oc=5",
      "source": "조선일보",
-     "published": "2027-01-02T01:01:09+00:00",
+     "published": "2027-01-02T03:58:21+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "WealthPark breach puts tenants on alert for fake rent bills in Japan",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tX2lQcmJZTlJzUXV0OGl5N1dkamtrZ281SVE2dW5fd3BLaFpEUnZ1VlA0V2dVaEFldVBqelB4U2tuNnl5Rk5MWEhON01lUnlCbENlQUlRVjc2Yy1WLTZ5Y0E3b1BBSE1vSkk1dEp5dnV4a0NP?oc=5",
+     "source": "Hacked.com",
+     "published": "2027-01-02T03:14:33+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Japan’s Riraku corrected 1,507 members’ phone records after a cyberattack",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TRElma3NsTVVmVXJkYVV4LVFvY1hCX2RSdXB6SWtTNFhSV21ERE5CYnJEaGhpUzN3Y3pQLTdYV1czdUcyVm9ESnR3UU9aWnNXU1RHWVVpaUVMaVZ4bDk4LXR3eUJFX0NzY0hhRWVIWHZnUWU0cFE?oc=5",
+     "source": "Hacked.com",
+     "published": "2027-01-02T03:14:31+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -454,6 +442,35 @@
      "also": []
     },
     {
+     "title": "Maybank Singapore Hit by Cyberattack, Affecting 1,160 Customers and S$227,000 in Unauthorized Transfers",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU3QyQWpPTnFoaUZ0QkZrOHJDUWppa1poWnVoU2M2Nmotanc0QUJWSHlfdWlWR2hSbXVSNEZ1cWJKQlMyUWtHSzRYY3JvLVhHTmUzdEw5dTQ5X2U2bDVhWWJ4Q1k3MW0wVUtUMFZBQWwzcHZ0UktSTE1UeWpES1hFYUFHQmNTQW4xd0JkRk1oUXB2SDgxTGVPV0ZCckppQ2Jna2EwMWFOYXJmbWpGeDJMVzJ6d0RibTl1RGZaQm44b3NYd2s?oc=5",
+     "source": "FinanceFeeds",
+     "published": "2027-01-01T15:28:26+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Clients’ personal data leaked in cyber breaches at Singapore Counselling Centre and confinement nanny agency",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdXJ1LUU2cGxMTmx0UEFsYlplcEpWZ29BOWs2UmJGOEVPQXRmRUNUQXRvYjFnZ05vZjNXVG1mckd5enYtcHZnbVpCbXZDVERxa192Vmk0eDFKVmpOY0RYQWVmWE82N3F4cFBoOEVsMWVwOHZQdW5vT2FETHF3TUtvY1ZNYWxRTkpmWEk5d053a2stQjBtYjgzZ3ZoX3lkQjdocm1mb29qUWZzSllPMEt1TEstTGhtUmVhbDZLWUxYakhLaEVLR0RfQkl0ZV9IZU1IeGdIbQ?oc=5",
+     "source": "联合早报",
+     "published": "2027-01-01T14:36:39+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
      "title": "Singapore Counselling Centre Data Breach: 8,700 Clients Affected, Some Passwords Copied. What to Do",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWG1mNkV0YXVzcW9IeW9wZk5TdVF1bWhjQ2VyZFpGdEZBLVdldnlFS012UjJ1Y1NWY0FMNUp4VEZXaEtKbzNqSUx5a2dueExMVHpUMldYeWE1RU9CNkppU3pBdjljZ0pKOHJZWjBrbnRYY3JRems5S3Y2cnRfSjlOR2h0MjU4UnRVbERua2RuSzk4WG1ycmV0bGY0RQ?oc=5",
@@ -483,7 +500,7 @@
      ],
      "also": [
       "Anadolu Ajansı",
-      "AsiaOne.com"
+      "Malay Mail"
      ]
     },
     {
@@ -516,6 +533,21 @@
      "also": []
     },
     {
+     "title": "AI-Powered Cyberattacks Target Singapore Healthcare Sector",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5sUFM1Um9pZ3JyQUlRSWpURFIzbUh0SGVGZi1WVHc3MTdrWUJGczg3N1ZQc1lhTWtSZ1J3NHAyM0w1a3Bxc1hoVElfSm9VanBRb3ozQ0FPaw?oc=5",
+     "source": "OECD AI Policy Observatory",
+     "published": "2027-01-01T09:01:58+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "AI",
+      "APAC"
+     ],
+     "also": []
+    },
+    {
      "title": "South Korea’s AI Job Incentives, Google’s Christmas Cyberattack and the Changing Future of Technology Companies",
      "subtitle": "",
      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNGNIZTFKSEk3azNxclpiUHpkNF9vZWI5MVpQcjgxcnB3cHNOTXpHeUZXNDVLSjNfdFpOVFlsQ3Z4TzB3RHdlUU40V09mVTc3VC1FaGVzQl9LWDQyVzZCQ1hySHRtc2dITVhsRkVIQkZGWFFwM0kyNVJHMm93bFF1MThDcnV4T0tVX2ZJNzBkOXZVRGtKWmhhMlluTGRMdU1MdFozdlhLRDdsaloyQzVYS0cwMGMzbDNPSnlPVzV0MHFTZUJMSjFTZ2FnUXJoZw?oc=5",
@@ -540,79 +572,6 @@
      "summary": "",
      "extra": "",
      "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Singapore Police Join Operation Against Akira Ransomware",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQVM5bV9GRl9CRzliWTdsYkpReHg5WW04VFpXbEtsZlJlbEtzM29vclMwdUVxWHdWWlhXelBGd3FEWmVKRnBtOU9rcEFKQWN3UnJQNjdPNUNTV2xXVWMxYmlwekJ3d1JRQ2NjbnNLbXc3clNleFNOOExtUWc3ak1HS1EycW1mSkNRbVFtU0thS3RSaGpLc0ZwUEFtRkx2Ukw3OHJEcFNPNEdha0RHVVE?oc=5",
-     "source": "Portal ERP",
-     "published": "2027-01-01T07:32:08+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Ransomware",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Personal info of South Korean SNU students, faculties, staff leaked in cyberattack",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVGVoR3Q4TUdzaU1zemRFRDJJNlNpdll2V0owdlVBLVNBcURSR0UzbEtXVXlBMDFobUNWTXZEMEg4eUNVekpIYTlyMGlPbGVEVzhVYzFxWExwNzhNbVJ6Q3pkZWNBQ2Y2VlFEZjRpZ2RHMllidy00STRSMUJPWEhjcVp0Q2d3anZBS1ViMzJsLXh2NF9rMWNqWjVKY1B1dmhIaHZlU2lZQk5JQUt5S3NpODRETDg5Zw?oc=5",
-     "source": "The Sun Malaysia",
-     "published": "2027-01-01T06:42:09+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach"
-     ],
-     "also": []
-    },
-    {
-     "title": "Many iPhones in Vietnam are infected with malware that steals data.",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcExQU20xMUkwWWF5NWxGemRydS04WTR5dHhZRGg4WEV3MXhUclhpZzZaSHI4NU5KVE9jX21mdjJzUEoxMzlrbTFHVkNDMWhBbVJZSjJHM2VrRzdPazFTVmZIdTN2S1dlMFdHNHc0aUJySkhwaUF6N2hyTlJFUTdsMlktb0c1T2xZ?oc=5",
-     "source": "Vietnam.vn",
-     "published": "2027-01-01T05:50:40+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Healthcare sector cyberattack: Tan Kiat How stresses need to bounce back from breaches, Singapore News",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeE1DMGxOdUYyemswWHhxZzZSMHQ2anBuNVJ5clg4eERQWXRVdXgzOXBjckNpNE95bWF2TVpsZmhuUWYxcE5mX2dFMGtDWnhqZDJwWTZEdUd4WFVTNkpIR1BaRjZtSlJJdFpIa2FFTWxxTVk4M25YSHJpc0MzSnY5Z2lMS2dfdXlUaV9SXzBRWUtRQlVkRDQ4Z0VObDlyX0ZSYmc?oc=5",
-     "source": "AsiaOne.com",
-     "published": "2027-01-01T02:00:00+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Singapore HIV testing organisation warns of possible data breach affecting 2,100 clients",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObUhOUF9NQ1ZYbnVHYWFMNndOYl9wRWxOWFN2SnFubm1DNEc3ZVJnaTVlY0w5aGdjSlBtcEd2ZktsYmo1TkY1dWQ2bllTUWVsbWwxMVZFOVhGdFU5TWt6aVFNaXk5cS1uUE5zRkZ3YkN2R25iVVVqSnVMQmJDTzF4R1l0czlNV09saXhPWDFndXBTQnFFc0RnNjJObFRsQUs1U0w3Vnk5cTZOOGZXR0dBZ004NVV4QQ?oc=5",
-     "source": "OUTinPerth",
-     "published": "2027-01-01T01:21:18+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "Breach",
       "APAC"
      ],
      "also": []
