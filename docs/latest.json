@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T20:05:01+00:00",
+ "generated": "2027-01-02T01:19:05+00:00",
  "sections": [
   {
    "name": "Actively Exploited",
@@ -402,20 +402,6 @@
       "AI"
      ],
      "also": []
-    },
-    {
-     "title": "Virginia declares state of emergency over escalating AI cyberattacks",
-     "subtitle": "",
-     "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
-     "source": "BleepingComputer",
-     "published": "2026-12-31T20:56:54+00:00",
-     "date_only": false,
-     "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
-     "extra": "",
-     "tags": [
-      "AI"
-     ],
-     "also": []
     }
    ]
   },
@@ -423,11 +409,11 @@
    "name": "APAC Watch",
    "stories": [
     {
-     "title": "iPhone Malware Hides Hacker Servers Inside Nike and Facebook Logos: Can Cybercriminals Face Liability Under India’s IT Act and BNS?",
+     "title": "North Korean Hackers Target South Korea for Money and Information",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOU2ViVGQ4TWtSYWxwMmc4alNzSHJHb21kX05XOFVEblgtREU4Yi1GYTBnTXNPOU0yQmdaNUg3SUZWZjB0S3QwYWlYaUxmSFdWVGpfYVd3SEpadlBGa3ppWlBwUzlBR0Z3RW1rRkJJbzR3U3BQVnQ5Vkx3RDF0MjFobi1hQkRJaVpYYVRWVHN5S0ZoUlZRY3h2aHE3S1d3ZGliVnE2UXBQaFF1NVVTZ2lZNFJlZHE5XzFPQmRPSDNfN3JDZXAtVndUWGEyTV9EU2lHNC1BREthaENuTnRQbXpnMGg3OHNOdV9SVHVHSDJ3elk2dmt2VnhWSlNKZEw2MTE1QkJGZllVdjNnbF9WSXJVTkRFcnlFY2RKUkpicjJYUzBBSmM?oc=5",
-     "source": "Legal Maestros",
-     "published": "2027-01-01T15:50:59+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOVFhOXY2SElnU1ozRlFxX0M3ZXM5ZEpuVW91dlptWGZwZE03SFMwcXFVR3lBUWlWaW9iNkN3Q1BYdTRjMy01U3NxQTByWDM2aTBidG91ZnNrWDF1LS01M1pKejc1STdEVVJXOGlyQVNMZEQxZTd4MDhmUjFuMXdoMGpRMmc4VzVw?oc=5",
+     "source": "조선일보",
+     "published": "2027-01-02T01:01:09+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
@@ -437,16 +423,32 @@
      "also": []
     },
     {
-     "title": "Chemist Warehouse confirms data breach affecting around 4,300 customers in Australia and New Zealand",
+     "title": "Chemist Warehouse security outage: cyberattack affects customers in Australia and New Zealand",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQczczZGw2MFpuN3RzSDJiX0JiTDRNNDYyOEgyVkpqRUJmdWI5Y2Q1cnVFWV8yY1A0QWp4d2NyMmtEWUgwblR6enhGZ2JpWXY0Skg4SDA1cE5zemZwaTZXZ1JmTDhVTHZPU05jdDNqYVJ4UDJ3QXdOV0lwUUFNRWwtc21rUmRtS0FaQUxDbjNDYmZHYVRzcHBzY213?oc=5",
-     "source": "Gizmo Times",
-     "published": "2027-01-01T14:42:16+00:00",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZLWQxNmYyUE44UFRTWE9ReE1MZWNEaERXZTdsbkljTUpibUkzQTFmclJBbHlJdVNQOU4wRml3TnFCUTdjMkdyTjJ1b2JXenAxU0pqVXpCZlRGR2lTMWZDOHdjMWEtaWFVT2FtMA?oc=5",
+     "source": "Beinsure",
+     "published": "2027-01-01T20:27:30+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
      "tags": [
-      "Breach",
+      "APAC",
+      "Breach"
+     ],
+     "also": [
+      "Gizmo Times"
+     ]
+    },
+    {
+     "title": "iPhone Malware Hides Hacker Servers Inside Nike and Facebook Logos: Can Cybercriminals Face Liability Under India’s IT Act and BNS?",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOU2ViVGQ4TWtSYWxwMmc4alNzSHJHb21kX05XOFVEblgtREU4Yi1GYTBnTXNPOU0yQmdaNUg3SUZWZjB0S3QwYWlYaUxmSFdWVGpfYVd3SEpadlBGa3ppWlBwUzlBR0Z3RW1rRkJJbzR3U3BQVnQ5Vkx3RDF0MjFobi1hQkRJaVpYYVRWVHN5S0ZoUlZRY3h2aHE3S1d3ZGliVnE2UXBQaFF1NVVTZ2lZNFJlZHE5XzFPQmRPSDNfN3JDZXAtVndUWGEyTV9EU2lHNC1BREthaENuTnRQbXpnMGg3OHNOdV9SVHVHSDJ3elk2dmt2VnhWSlNKZEw2MTE1QkJGZllVdjNnbF9WSXJVTkRFcnlFY2RKUkpicjJYUzBBSmM?oc=5",
+     "source": "Legal Maestros",
+     "published": "2027-01-01T20:09:09+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
       "APAC"
      ],
      "also": []
@@ -481,7 +483,6 @@
      ],
      "also": [
       "Anadolu Ajansı",
-      "Malay Mail",
       "AsiaOne.com"
      ]
     },
@@ -544,16 +545,31 @@
      "also": []
     },
     {
-     "title": "Cyberattack on Bank of India steals over USD 560,000 crore through 175 fraudulent transactions",
+     "title": "Singapore Police Join Operation Against Akira Ransomware",
      "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5BYTJFc01XWG1FOHJzXzg2NE5mR1NCUHhQMEtjTTdaSkRFUllDVTFrVVZfMVRqVnFobDd5YXNERkFTemNJNEE?oc=5",
-     "source": "Hiru News",
-     "published": "2027-01-01T08:03:29+00:00",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQVM5bV9GRl9CRzliWTdsYkpReHg5WW04VFpXbEtsZlJlbEtzM29vclMwdUVxWHdWWlhXelBGd3FEWmVKRnBtOU9rcEFKQWN3UnJQNjdPNUNTV2xXVWMxYmlwekJ3d1JRQ2NjbnNLbXc3clNleFNOOExtUWc3ak1HS1EycW1mSkNRbVFtU0thS3RSaGpLc0ZwUEFtRkx2Ukw3OHJEcFNPNEdha0RHVVE?oc=5",
+     "source": "Portal ERP",
+     "published": "2027-01-01T07:32:08+00:00",
      "date_only": false,
      "summary": "",
      "extra": "",
      "tags": [
+      "Ransomware",
       "APAC"
+     ],
+     "also": []
+    },
+    {
+     "title": "Personal info of South Korean SNU students, faculties, staff leaked in cyberattack",
+     "subtitle": "",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVGVoR3Q4TUdzaU1zemRFRDJJNlNpdll2V0owdlVBLVNBcURSR0UzbEtXVXlBMDFobUNWTXZEMEg4eUNVekpIYTlyMGlPbGVEVzhVYzFxWExwNzhNbVJ6Q3pkZWNBQ2Y2VlFEZjRpZ2RHMllidy00STRSMUJPWEhjcVp0Q2d3anZBS1ViMzJsLXh2NF9rMWNqWjVKY1B1dmhIaHZlU2lZQk5JQUt5S3NpODRETDg5Zw?oc=5",
+     "source": "The Sun Malaysia",
+     "published": "2027-01-01T06:42:09+00:00",
+     "date_only": false,
+     "summary": "",
+     "extra": "",
+     "tags": [
+      "Breach"
      ],
      "also": []
     },
@@ -597,48 +613,6 @@
      "extra": "",
      "tags": [
       "Breach",
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Why the cyberattack on Maybank Singapore has security experts worried",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTzhHUDI3MldycHlRckR1dEFKNDkyVFFJaWVYa0VyS2d6X21qekRVdGNObEVwYzNMOEtXWk5tU1dzd2N2TjBBUDU3Ni1DcDRDeTY2WFYwTTRUcnpnMGFESDF4S0NLUU5SMXVmZk1NVDE5QW1jZXRKREd2b2phRGxmSXk2eVhNdDI4ZHhQUnJhMVdlX2NQdVJjd1VJWUJqclptMTVORDNZUDZIT0NZUHppQnhzenQ3R2ZCa0FPZDB0aE1YeWpXZk9TUVdqZ3dpMGxZ0gHQAUFVX3lxTE1kV0tCaGNlQTl1a3R2MHRsLVdWb2ItNlFfZ0xVa2lDbjR5cjFfV1E0N2p2R1RRR0s1U1JFQXpMUG4yZ2JPSEEwN19oREMwSkdzeDlXT2ZqYWN1TXVmZkIzcE1jaXpMN2dlWHY0WHFBRlo1ak1hOEUzU2F6X0VMY0FEcE5WT1lkZTNOZDRucEtXb0dMTUpUZjgzeGQ3a2g5LU9ibXRiUU1YSE50WkZ2TE0wVzhaZVBqbTRIb0tiT1p4SFNzZXBQQ1d6dHNZS2NNSFM?oc=5",
-     "source": "South China Morning Post",
-     "published": "2027-01-01T00:00:16+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "GMO Internet cyberattack in Japan: New digital evidence points to a network linked to North Korea",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOb0loeDdlOXcxSlktSWxCT1NNVzJVUnA1WW10OElFYzFtbmhqNUZCQmFZc1N2Mm8wREREb3VZeTdhWGl1Rk1YSTlCc1BqN1N3c1oyTWtYckl0dlk1Z0FmRVF5YUFsdzZCaFNCcGdwMkQyVERpZW5qb3VHbVhzZ252UTFDd0diQzVkVnVmNUhmU1NMN3ZOT25WOWpuQU5Xb2tndTA5SHR4OVFEangtTEpiWGUySGViV2o0c0Fycm9R?oc=5",
-     "source": "KarloBag.eu",
-     "published": "2026-12-31T23:19:57+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
-      "APAC"
-     ],
-     "also": []
-    },
-    {
-     "title": "Australia’s Woolworths reveals massive sales hit after cyberattack",
-     "subtitle": "",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM3RTV1RGcG5GSW1LSlNzYU9fSHZpZllFQ2xWNEFqRmE1QlVIVDc2b0hOREdQeXNlay0tLW9WUWVSaDRxdk91cUEwRXNaY1hrbXNpUC1sb1ZnZERRWDhldWdBdVhnNXRlOXgwWVlEcFhoenBjLXhhREpFbHczbFJ6ZEs2dXpXQjRUcEpSQkd5c2k4MmJQSTljM2VnYkg?oc=5",
-     "source": "Borneo Bulletin",
-     "published": "2026-12-31T21:09:44+00:00",
-     "date_only": false,
-     "summary": "",
-     "extra": "",
-     "tags": [
       "APAC"
      ],
      "also": []
